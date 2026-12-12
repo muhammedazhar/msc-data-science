@@ -1,0 +1,56 @@
+Redis 7.4.12. Each command from Solutions/Redis-Queries.redis, then its reply.
+
+HGETALL event:1
+ 1) "name"
+ 2) "Tech Conference 2024"
+ 3) "date"
+ 4) "2024-05-01"
+ 5) "location"
+ 6) "New York"
+ 7) "tickets_total"
+ 8) "500"
+ 9) "tickets_sold"
+10) "150"
+
+SMEMBERS attendees:1
+1) "John"
+2) "Jane"
+3) "Doe"
+4) "Adam"
+5) "Eve"
+6) "Alice"
+7) "Bob"
+
+ZRANGE ticket_prices:1 0 -1 WITHSCORES
+1) "Standard"
+2) "100"
+3) "Premium"
+4) "150"
+5) "VIP"
+6) "200"
+
+SADD attendees:1 "Charlie"
+(integer) 1
+
+SREM attendees:2 "Chris"
+(integer) 1
+
+INCRBY tickets_sold:1 1
+(integer) 8
+
+SISMEMBER attendees:1 "John"
+(integer) 1
+
+LRANGE schedule:2 0 -1
+1) "Award Ceremony"
+2) "Workshops"
+3) "Lunch Break"
+4) "AI in Finance"
+5) "AI in Healthcare"
+6) "Welcome Speech"
+
+HSET event:1 date "2024-05-05"
+(integer) 0
+
+GET attendee_event:John
+"1"

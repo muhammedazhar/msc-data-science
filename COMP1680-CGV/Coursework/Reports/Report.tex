@@ -31,7 +31,7 @@
 \cwtitle{COMP1680 - Clouds, Grids and Virtualisation Coursework Report}
 \begin{cwauthorlist}
 \cwauthor{Azhar Muhammed - 001364857}
-\cwauthor{Word Count: 3,921}
+\cwauthor{Word Count: 3,921 (as submitted)}
 \end{cwauthorlist}
 
 \part{Parallel Processing using Cloud Computing}
@@ -272,6 +272,10 @@ The modifications made to the original Jacobi 2D code successfully implemented t
 
 In Step 2 of the coursework, the sequential Jacobi 2D heat conductivity program (\texttt{jacobi2d-Step1.c}) was extended into a parallel version using OpenMP (\texttt{jacobi2d-Step2.c}). The objective was to enhance the computation efficiency by parallelizing the code to take advantage of multi-threading, while ensuring correctness across multiple processors. The parallelization focused on both initialization and the iterative computation stages, with modifications to include OpenMP directives for efficient workload distribution.
 
+\begin{callout}[{Correction (December 2026)}]
+The submitted version of \texttt{jacobi2d-Step2.c} and \texttt{jacobi2d-Step3.c} used the \texttt{nowait} clause on three loops. This caused a data race, so the result depended on the number of threads. The clauses have since been removed, and the code listings in this section show the corrected code. The tables, screenshots and plots in Steps 2 and 3 were produced with the submitted version and are kept as the original record. Section~\ref{sec:correction} explains the fault and gives the results of the corrected code.
+\end{callout}
+
 \subsection{Code Modifications for Parallel Execution}
 
 The modifications involved transforming the existing sequential code into a parallel version that utilized OpenMP to distribute computations across multiple threads. Key changes included:
@@ -291,11 +295,11 @@ The modifications involved transforming the existing sequential code into a para
 #pragma omp parallel
 {
     // Initialize interior points to 30.0
-    #pragma omp for collapse(2) schedule(static) nowait
+    #pragma omp for collapse(2) schedule(static)
     // ... [initializing interior points] ...
 
     // Set boundary temperatures
-    #pragma omp for schedule(static) nowait
+    #pragma omp for schedule(static)
     // ... [setting left and right boundary temperatures] ...
 
     #pragma omp for schedule(static)
@@ -305,7 +309,7 @@ The modifications involved transforming the existing sequential code into a para
 
     \begin{itemize}
         \item \textbf{Use of \texttt{collapse(2)}:} This clause was used to collapse the two nested loops, effectively treating them as a single loop for parallel execution. This improved the load balancing among threads, enhancing the efficiency of grid initialization.
-        \item \textbf{Scheduling and \texttt{nowait} Clause:} Static scheduling was chosen for its simplicity, and the \texttt{nowait} clause was used to eliminate unnecessary barriers between threads, reducing synchronization overhead and improving performance.
+        \item \textbf{Scheduling and Barriers:} Static scheduling was chosen for its simplicity. Each loop keeps the implicit barrier at its end, because the boundary loops overwrite cells that the first loop also writes. They must not start until every thread has finished the first loop.
     \end{itemize}
 
     This parallelization ensured that the initialization of the temperature grids was performed simultaneously, enhancing the overall efficiency of the program. Consequently, all grid elements were initialized concurrently, resulting in a substantial reduction in the setup time for extensive grids.
@@ -320,7 +324,7 @@ while (difmax > tol) {
     #pragma omp parallel
     {
         // Compute new temperature values
-        #pragma omp for private(j) schedule(static) nowait
+        #pragma omp for private(j) schedule(static)
         // ... [Compute new temperature values] ...
 
         // Update temperatures and compute maximum difference
@@ -333,7 +337,7 @@ while (difmax > tol) {
     \begin{itemize}
         \item \textbf{Private Variables:} Variables \texttt{j} and \texttt{diff} were declared as private to ensure that each thread maintained its own instance, preventing race conditions and ensuring thread safety.
         \item \textbf{Reduction Clause:} The \texttt{reduction(max:difmax)} clause was used to correctly compute the maximum difference across all threads, ensuring convergence checks were performed accurately.
-        \item \textbf{No Wait Clauses:} The \texttt{nowait} clause was employed to remove unnecessary synchronization points, reducing overhead between consecutive loops.
+        \item \textbf{Barrier Between the Loops:} The first loop keeps its implicit barrier. The second loop overwrites \texttt{t}, and the first loop reads \texttt{t} from rows that belong to neighbouring threads, so every thread must finish the first loop before any thread starts the second.
     \end{itemize}
 
     \item \textbf{Timing with OpenMP Functions:} To accurately measure the parallel execution time, the \texttt{omp\_get\_wtime()} function was used, providing high-resolution wall-clock timing suitable for parallel regions:
@@ -392,7 +396,7 @@ The tests were conducted for a grid size of $20\times20$ using $1$, $2$, $4$, an
 
 \begin{table}[H]
     \centering
-    \caption{Performance Comparison for Different Thread Counts}
+    \caption{Results of the Submitted Version for Different Thread Counts}
     \label{tab:performance_comparison}
     \begin{tabular}{rrrr}
     \toprule
@@ -406,9 +410,9 @@ The tests were conducted for a grid size of $20\times20$ using $1$, $2$, $4$, an
     \end{tabular}
 \end{table}
 
-\textbf{Correctness Across Threads:} The iteration counts and maximum differences were consistent across different thread counts, indicating that the parallel code was working correctly and producing accurate results.
+\textbf{Correctness Across Threads:} The iteration counts and maximum differences in Table~\ref{tab:performance_comparison} differ between thread counts. A Jacobi solver performs the same arithmetic whatever the number of threads, so these values should be identical. The differences were caused by a data race in the submitted version, which is explained and corrected in Section~\ref{sec:correction}.
 
-\textbf{Performance Improvement:} The execution time decreased as the number of threads increased, demonstrating the benefits of parallelization. However, the performance improvement from $4$ to $8$ threads was less significant compared to lower thread counts, likely due to thread management overheads and the small problem size.
+\textbf{Performance Improvement:} The execution time decreased as the number of threads increased, demonstrating the benefits of parallelization. However, the performance improvement from $4$ to $8$ threads was less significant compared to lower thread counts, likely due to thread management overheads and the small problem size. These times were measured with the submitted version, in which each run performed a slightly different number of iterations.
 
 \textbf{Diminishing Returns:} The speedup from 4 to 8 threads is less significant than from 2 to 4 threads, which may be due to overheads associated with thread management and the small problem size. This observation highlights the importance of balancing thread count with problem size to achieve optimal performance.
 
@@ -452,11 +456,51 @@ Here are the of the output grids produced by the Jacobi program is as follows:
     \label{fig:thread8}
 \end{figure}
 
-This outputs confirm that the temperature distribution conforms to the specified boundary conditions, and the program functions correctly for different thread counts.
+The outputs for one and two threads show the specified boundary conditions. In the outputs for four and eight threads (Figures~\ref{fig:thread4} and~\ref{fig:thread8}), part of the bottom boundary row reads $30.0$ where $60.0$ was set. This is the visible effect of the data race described in Section~\ref{sec:correction}.
+
+\subsection{Correction of a Data Race}
+\label{sec:correction}
+
+The submitted version placed the \texttt{nowait} clause on three loops. Two of those clauses allowed threads to read and write the same grid cells at the same time.
+
+\begin{enumerate}
+    \item \textbf{Initialization:} The first loop writes $30.0$ to every cell, including the boundary cells. With \texttt{nowait}, a thread that finished its share of that loop went straight on to set the boundary temperatures. Another thread could still be writing $30.0$ to the same boundary cells, which overwrote the boundary values. Figures~\ref{fig:thread4} and~\ref{fig:thread8} show the result in the bottom row.
+    \item \textbf{Main iteration loop:} The first loop computes \texttt{tnew} from \texttt{t}, reading the rows above and below each point. With \texttt{nowait}, a thread that finished early started the second loop and overwrote its rows of \texttt{t} while a neighbouring thread was still reading them. The solver then mixed old and new values, so the number of iterations changed with the thread count and from run to run.
+\end{enumerate}
+
+The third clause, on the loop for the left and right boundaries, was harmless on its own because the loop after it writes different cells. All three were removed, so that each loop ends with its implicit barrier:
+
+\begin{lstlisting}[style=CStyle, caption={Loops After the Correction}]
+// Submitted: #pragma omp for collapse(2) schedule(static) nowait
+#pragma omp for collapse(2) schedule(static)
+
+// Submitted: #pragma omp for private(j) schedule(static) nowait
+#pragma omp for private(j) schedule(static)
+\end{lstlisting}
+
+The corrected code was run for every grid size used in this report with $1$, $2$, $4$ and $8$ threads. Table~\ref{tab:corrected_results} shows that the iteration count and maximum difference no longer depend on the thread count. They match the single-thread values in Table~\ref{tab:performance_comparison} and in Tables~\ref{tab:performance_150} to~\ref{tab:performance_250}. For the $20\times20$ grid, twenty runs across the four thread counts printed identical temperature grids.
+
+\begin{table}[H]
+    \centering
+    \caption{Results of the Corrected Code, Identical for 1, 2, 4 and 8 Threads}
+    \label{tab:corrected_results}
+    \begin{tabular}{rrr}
+    \toprule
+    \textbf{Grid Size} & \textbf{Iterations} & \textbf{Maximum Difference ($difmax$)} \\
+    \midrule
+    $20\times20$ & $752$ & $9.929954 \times 10^{-5}$ \\
+    $150\times150$ & $20{,}763$ & $9.999041 \times 10^{-5}$ \\
+    $200\times200$ & $32{,}108$ & $9.999248 \times 10^{-5}$ \\
+    $250\times250$ & $44{,}398$ & $9.999424 \times 10^{-5}$ \\
+    \bottomrule
+    \end{tabular}
+\end{table}
+
+These checks were run with GCC 13.3 at \texttt{-O2} on a four-core Linux machine, not on the University HPC system, so the eight-thread runs shared four cores. Execution times are therefore not reported for the corrected code, and the timings elsewhere in this report have not been re-measured.
 
 \subsection{Conclusion}
 
-The OpenMP parallelization of the Jacobi 2D grid problem successfully leveraged multiple threads to reduce execution time while maintaining correct results. The modifications to the code focused on parallelizing the initialization and main computation loops, utilizing OpenMP directives and clauses to manage data dependencies and reductions. The automated testing script facilitated consistent performance measurements across different thread counts, and the results demonstrate both the correctness and scalability of the parallel implementation.
+The OpenMP parallelization of the Jacobi 2D grid problem used multiple threads to reduce execution time. The modifications to the code focused on parallelizing the initialization and main computation loops, utilizing OpenMP directives and clauses to manage data dependencies and reductions. The submitted version did not give the same result at every thread count, because of the \texttt{nowait} clauses. With those clauses removed, the parallel code reproduces the single-thread result exactly at every thread count tested. The automated testing script facilitated consistent measurements across different thread counts.
 
 \rule{\linewidth}{0.5pt}
 \newpage
@@ -529,6 +573,8 @@ The SLURM script facilitated consistent and automated execution across these con
 \subsection{Execution Time Results}
 
 The execution times for different configurations are summarized in the tables below. Results indicate the number of iterations, the maximum difference (\texttt{difmax}), and the execution time for each grid size, thread count, and optimization level.
+
+These measurements were taken on the University HPC system with the submitted version of the code. Because of the data race described in Section~\ref{sec:correction}, the iteration counts in the tables differ between thread counts. With the corrected code the counts are $20{,}763$, $32{,}108$ and $44{,}398$ for the three grid sizes at every thread count (Table~\ref{tab:corrected_results}). The timings have not been re-measured, so the speedup values are indicative. The runs being compared performed slightly different numbers of iterations, and the corrected code keeps one more barrier in each iteration.
 
 \begin{figure}[H]
     \centering

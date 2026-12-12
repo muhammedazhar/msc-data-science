@@ -1,0 +1,48 @@
+{
+  "library": {
+    "name": "Central Library",
+    "address": {
+      "street": "123 Library St.",
+      "city": "Booktown",
+      "state": "BK",
+      "zip": "12345"
+    },
+    "books": [
+      {
+        "id": 1,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "publishedYear": 1925,
+        "genres": ["Novel", "Fiction"],
+        "availability": true,
+        "reviews": [
+          {
+            "user": "Reader123",
+            "rating": 5,
+            "comment": "A timeless masterpiece."
+          },
+          {
+            "user": "Bookworm456",
+            "rating": 4,
+            "comment": "Fascinating exploration of the Jazz Age."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "1984",
+        "author": "George Orwell",
+        "publishedYear": 1949,
+        "genres": ["Science fiction", "Political fiction"],
+        "availability": false,
+        "reviews": [
+          {
+            "user": "OrwellFan789",
+            "rating": 5,
+            "comment": "A chilling prediction of the future."
+          }
+        ]
+      }
+    ]
+  }
+}

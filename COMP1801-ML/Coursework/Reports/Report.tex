@@ -21,12 +21,12 @@
 \cwtitle{COMP1801 - Machine Learning Coursework Report}
 \begin{cwauthorlist}
 \cwauthor{Azhar Muhammed - 001364857}
-\cwauthor{Word Count: 3478}
+\cwauthor{Word Count: 3478 (as submitted)}
 \end{cwauthorlist}
 
 \section{Executive Summary}
 
-The purpose of this report is to develop machine learning models to predict the lifespan of metal parts and determine whether they are defective based on a given dataset. The project addresses two key areas: regression to predict lifespan and classification to determine defect status. Regression was implemented using models like Linear Regression, Random Forest, and an Artificial Neural Network (ANN), with ANN ultimately chosen for its robustness and ability to capture complex relationships. The classification task involved Logistic Regression and ANN to label parts as defective or not based on a lifespan threshold of $1500$ hours. Through careful feature crafting, preprocessing, and evaluation using metrics such as $\text{RMSE}$, $\text{R}^2$, Weighted $\text{F1}$-Score, and Recall, the study concludes that the ANN model is preferable for both regression and classification tasks due to its superior performance in handling complex patterns, class imbalance, and providing accurate predictions.
+The purpose of this report is to develop machine learning models to predict the lifespan of metal parts and determine whether they are defective based on a given dataset. The project addresses two key areas: regression to predict lifespan and classification to determine defect status. Regression was implemented using models like Linear Regression, Random Forest, and an Artificial Neural Network (ANN). Random Forest gave the most accurate predictions on the test set, and the ANN was developed further for its ability to capture complex relationships. The classification task involved Logistic Regression and ANN to label parts as defective or not based on a lifespan threshold of $1500$ hours. Through careful feature crafting, preprocessing, and evaluation using metrics such as $\text{RMSE}$, $\text{R}^2$, Weighted $\text{F1}$-Score, and Recall, the study concludes that Random Forest is the more accurate model for regression, and that the ANN is preferable for classification because it handles the minority classes better than Logistic Regression.
 
 \section{Data Exploration}
 
@@ -72,11 +72,9 @@ To avoid overfitting and ensure that the model generalizes well, \textbf{cross-v
 
 \subsubsection{Hyperparameter Tuning}
 
-Hyperparameter tuning was performed for each model to optimize performance. For Linear Regression, regularization techniques such as Lasso and Ridge regression were considered to improve model stability and prevent overfitting. For the Artificial Neural Network, key hyperparameters including learning rate, number of units per layer, and dropout rates were tuned using RandomSearchCV. After conducting 150 trials, the Sequential Neural Network achieved an optimal validation loss of 12,098.92. The best architecture consisted of two layers, with the first layer containing 64 units and a dropout rate of 0.1, and the second layer containing 112 units with a dropout rate of 0.2. An optimal learning rate of 0.00566 was identified. The evaluation metrics for the Neural Network model on the test set, using a wrapper class, were as follows: RMSE = 113.29, R² = 0.90, and MAE = 90.19. This relatively simple architecture, combined with batch normalization and dropout, effectively balanced model complexity and performance. While a final validation loss of 61,680.13 was recorded in one trial, the configuration with the best observed performance can serve as a strong baseline for future work. The consistent use of batch normalization and moderate dropout rates provided effective regularization, enhancing the model's ability to capture complex interactions without overfitting.
+Hyperparameter tuning was performed for each model to optimize performance. For Linear Regression, regularization techniques such as Lasso and Ridge regression were considered to improve model stability and prevent overfitting. For the Artificial Neural Network, key hyperparameters including learning rate, number of units per layer, and dropout rates were tuned using RandomSearchCV. After conducting 150 trials, the Sequential Neural Network achieved an optimal validation loss of 12,098.92. The best architecture consisted of two layers, with the first layer containing 64 units and a dropout rate of 0.1, and the second layer containing 112 units with a dropout rate of 0.2. An optimal learning rate of 0.00566 was identified. The evaluation metrics for the Neural Network model on the test set, using a wrapper class, were as follows: RMSE = 124.25, R² = 0.88, and MAE = 102.10. This relatively simple architecture, combined with batch normalization and dropout, effectively balanced model complexity and performance. While a final validation loss of 61,680.13 was recorded in one trial, the configuration with the best observed performance can serve as a strong baseline for future work. The consistent use of batch normalization and moderate dropout rates provided effective regularization, enhancing the model's ability to capture complex interactions without overfitting.
 
 \subsection{Evaluation}
-
-The initial comparison of the models highlighted that the Random Forest Regressor outperformed Linear Regression in terms of $\text{RMSE}$ and $\text{R}^2$ Score, capturing the non-linear relationships in the data more effectively. While Linear Regression provided a simple baseline, it struggled with the complex dependencies inherent in the dataset. In contrast, the Random Forest Regressor demonstrated superior flexibility and performance.
 
 \subsubsection{Metrics}
 
@@ -93,11 +91,11 @@ The initial comparison of the models highlighted that the Random Forest Regresso
     \label{fig:neural_network_model_performance}
 \end{figure}
 
-Despite the strong performance of Random Forest, a finely tuned Artificial Neural Network (ANN) was ultimately chosen due to its robustness in considering all features and its ability to model complex relationships comprehensively. The ANN achieved an $\text{RMSE}$ of $113.29$, an $\text{R}^2$ of $0.90$, and an $\text{MAE}$ of $90.19$, indicating a high level of accuracy in lifespan prediction. In comparison, Random Forest and XGBoost models focused primarily on high-importance features but did not achieve the same level of accuracy across all metrics.
+Despite the strong performance of Random Forest, a finely tuned Artificial Neural Network (ANN) was also developed, due to its robustness in considering all features and its ability to model complex relationships comprehensively. The ANN achieved an $\text{RMSE}$ of $124.25$, an $\text{R}^2$ of $0.88$, and an $\text{MAE}$ of $102.10$ on the test set. Random Forest, which focused primarily on high-importance features, was more accurate on all three metrics, as Table~\ref{tab:regression_comparison} shows.
 
 The final step involved integrating all processes into a single pipeline, which combined preprocessing, model training, and hyperparameter tuning. This approach ensured that the resulting model was both efficient to deploy and consistent in performance across various scenarios.
 
-Here's a comparison table in markdown format comparing the regression metrics of the Neural Network, Linear Regression, and Random Forest models on the test set:
+Table~\ref{tab:regression_comparison} compares the regression metrics of the Neural Network, Linear Regression, and Random Forest models on the test set.
 
 \begin{table}[htbp]
     \centering
@@ -190,7 +188,7 @@ The dataset exhibited a class imbalance, particularly with a larger number of pa
 
 \subsection{Methodology}
 
-Two classification models were chosen: \textbf{Logistic Regression} and \textbf{Artificial Neural Network (ANN)}. Logistic Regression was selected due to its effectiveness in handling mixed data types and providing a simple baseline for comparison. The ANN, on the other hand, was chosen due to its robustness in modeling complex relationships and its flexibility, which is beneficial given the mixed nature of the features. The ANN achieved the following evaluation metrics on the test set: Accuracy of $0.70$, Weighted F1-Score of $0.72$, and Recall for the '\textbf{Unacceptable}' class of $0.81$. The per-class precision metrics were: Excellent - $0.46$, Fair - $0.34$, Good - $0.25$, and Unacceptable - $0.95$.
+Two classification models were chosen: \textbf{Logistic Regression} and \textbf{Artificial Neural Network (ANN)}. Logistic Regression was selected due to its effectiveness in handling mixed data types and providing a simple baseline for comparison. The ANN, on the other hand, was chosen due to its robustness in modeling complex relationships and its flexibility, which is beneficial given the mixed nature of the features. The ANN achieved the following evaluation metrics on the test set: Accuracy of $0.74$, Weighted F1-Score of $0.76$, and Recall for the '\textbf{Unacceptable}' class of $0.84$. The per-class precision metrics were: Excellent - $0.50$, Fair - $0.42$, Good - $0.32$, and Unacceptable - $0.97$.
 
 Preprocessing involved \textbf{Ordinal Encoding} for ordinal features and \textbf{One-Hot Encoding} for nominal features. Unlike regression, where \texttt{LabelEncoder} was used for certain columns, the classification task required careful consideration to ensure that the encoded values retained the inherent relationships among categories. \textbf{StandardScaler} was also applied to ensure all features were on a comparable scale, aiding model convergence. The lifespan feature was excluded from modeling to prevent trivial predictions.
 
@@ -202,7 +200,7 @@ The models were trained and evaluated using metrics appropriate for imbalanced c
 
 The initial evaluation indicated that \textbf{Logistic Regression} performed well in terms of overall accuracy and recall for the "Unacceptable" class, effectively identifying defective parts. However, the \textbf{Artificial Neural Network} showed improved performance for the minority classes ("Fair," "Good," and "Excellent"), benefiting from deeper architecture, improved class weighting, and L2 regularization. The ANN also employed a more patient training process with a gradually reduced learning rate, which contributed to its enhanced capability to distinguish between non-defective parts.
 
-The enhanced model also used L2 regularization to prevent overfitting to the majority class, ensuring more balanced learning across all classes. Despite the interpretability of Logistic Regression, the ANN provided a more nuanced classification for the higher-quality parts, supported by higher recall and weighted F1-Score, making it the preferred choice for this particular application.
+The enhanced model also used L2 regularization to prevent overfitting to the majority class, ensuring more balanced learning across all classes. Despite the interpretability of Logistic Regression, the ANN provided a more nuanced classification for the higher-quality parts, supported by higher accuracy and weighted F1-Score, making it the preferred choice for this particular application.
 
 \begin{figure}[htbp]
     \centering
@@ -213,7 +211,7 @@ The enhanced model also used L2 regularization to prevent overfitting to the maj
 
 Overall, the classification task highlighted the importance of both feature crafting and careful model selection to manage class imbalance and enhance prediction accuracy. Moving forward, strategies such as focal loss, further adjusting class weights, or experimenting with data augmentation could be explored to improve performance, especially on the minority classes.
 
-Here's a comparison table in markdown format comparing the performance metrics of the Neural Network and Logistic Regression models on the test set:
+Table~\ref{tab:model_comparison} compares the performance metrics of the Neural Network and Logistic Regression models on the test set.
 
 \begin{table}[htbp]
     \centering
@@ -222,15 +220,15 @@ Here's a comparison table in markdown format comparing the performance metrics o
         \toprule
         \textbf{Metric} & \textbf{Neural Network} & \textbf{Logistic Regression} & \textbf{Difference} \\
         \midrule
-        Accuracy & 0.70 & 0.68 & +0.02 \\
-        Weighted F1-Score & 0.72 & 0.59 & +0.13 \\
-        Unacceptable Recall & 0.81 & 0.97 & -0.16 \\
+        Accuracy & 0.74 & 0.68 & +0.06 \\
+        Weighted F1-Score & 0.76 & 0.59 & +0.17 \\
+        Unacceptable Recall & 0.84 & 0.97 & -0.13 \\
         \midrule
         \multicolumn{4}{l}{\textbf{Per-class Precision}} \\
-        Excellent & 0.46 & 0.00 & +0.46 \\
-        Fair & 0.34 & 0.08 & +0.26 \\
-        Good & 0.25 & 0.00 & +0.25 \\
-        Unacceptable & 0.95 & 0.75 & +0.20 \\
+        Excellent & 0.50 & 0.00 & +0.50 \\
+        Fair & 0.42 & 0.08 & +0.34 \\
+        Good & 0.32 & 0.00 & +0.32 \\
+        Unacceptable & 0.97 & 0.75 & +0.22 \\
         \bottomrule
     \end{tabular}
     \label{tab:model_comparison}
@@ -262,9 +260,11 @@ In conclusion, the classification implementation demonstrated a well-structured 
 
 \section{Conclusions}
 
-The findings from this study highlight significant insights regarding the prediction of metal part lifespan and defect detection. Initial expectations from the data exploration phase, such as linear relationships between some features and lifespan, were met to a certain extent. However, the complexity of interactions was better addressed by non-linear models. The ANN model outperformed others in both regression and classification tasks, achieving lower $\text{RMSE}$ and higher $\text{R}^2$ scores, as well as better recall and F1 scores in classification \parencite{jagtap2022activation, rajan2021regression}.
+The findings from this study highlight significant insights regarding the prediction of metal part lifespan and defect detection. Initial expectations from the data exploration phase, such as linear relationships between some features and lifespan, were met to a certain extent. However, the complexity of interactions was better addressed by non-linear models \parencite{jagtap2022activation, rajan2021regression}. For regression, the Random Forest model gave the best results on the test set, with a lower $\text{RMSE}$ and a higher $\text{R}^2$ score than the ANN and Linear Regression. For classification, the ANN outperformed Logistic Regression on accuracy and weighted F1-Score, while Logistic Regression kept the higher recall for the ``Unacceptable'' class.
 
-Based on model performance, the ANN is recommended for deployment, as it demonstrated reliability, especially in managing class imbalance and accurately predicting metal part quality. Classification, particularly with ANN, is suggested to be more practical for the company's needs when the goal is to distinguish defective parts, while regression offers precise lifespan predictions. Considering accuracy, business context, and practicality, the ANN model stands out as the most suitable solution for both regression and classification requirements, balancing predictive power and model interpretability effectively.
+Based on model performance, the ANN is recommended for the classification task, as it demonstrated reliability, especially in managing class imbalance and predicting metal part quality. For lifespan prediction, Random Forest is the more accurate choice on this dataset. Classification, particularly with ANN, is suggested to be more practical for the company's needs when the goal is to distinguish defective parts, while regression offers precise lifespan predictions. Considering accuracy, business context, and practicality, Random Forest is the most suitable solution for the regression requirement and the ANN for the classification requirement.
+
+\noindent\textit{Revision note (December 2026): the neural network metrics in the text and in Table~\ref{tab:model_comparison} were updated to match the saved output of the notebook and the figures in this report. The summary and conclusions were corrected to agree with Table~\ref{tab:regression_comparison}, in which Random Forest is the most accurate regression model.}
 
 \printbibliography
 

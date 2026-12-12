@@ -2,15 +2,19 @@
 
 pandas
 numpy
+scipy
 matplotlib
 seaborn
 statsmodels
+scikit-learn
+xgboost
+joblib
 
 # Neural Network Libraries
 scikeras         # Keras Wrapper for Scikit-Learn
 tensorflow
-tensorflow-macos  # Accelerated training on Apple Silicon
-tensorflow-metal  # Accelerated training on Apple Silicon
+tensorflow-macos; sys_platform == "darwin"  # Accelerated training on Apple Silicon
+tensorflow-metal; sys_platform == "darwin"  # Accelerated training on Apple Silicon
 keras-tuner
 
 # Feature Crafting

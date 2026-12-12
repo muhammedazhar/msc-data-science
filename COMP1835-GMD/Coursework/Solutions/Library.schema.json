@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "library": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "address": {
+          "type": "object",
+          "properties": {
+            "street": { "type": "string" },
+            "city": { "type": "string" },
+            "state": { "type": "string" },
+            "zip": { "type": "string", "pattern": "^[0-9]{5}$" }
+          },
+          "required": ["street", "city", "state", "zip"]
+        },
+        "books": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "integer" },
+              "title": { "type": "string" },
+              "author": { "type": "string" },
+              "publishedYear": { "type": "integer" },
+              "genres": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "availability": { "type": "boolean" },
+              "reviews": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "user": { "type": "string" },
+                    "rating": { "type": "integer", "minimum": 1, "maximum": 5 },
+                    "comment": { "type": "string" }
+                  },
+                  "required": ["user", "rating", "comment"]
+                }
+              }
+            },
+            "required": ["id", "title", "author", "publishedYear", "genres", "availability", "reviews"]
+          }
+        }
+      },
+      "required": ["name", "address", "books"]
+    }
+  },
+  "required": ["library"]
+}
