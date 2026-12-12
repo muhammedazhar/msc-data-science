@@ -11,7 +11,7 @@ Each folder is one module. The table says what the coursework was about and how 
 | [COMP1252 Master's Project](COMP1252-MP) | Detecting forest clear-cuts in Ukraine from pairs of Sentinel-2 satellite images with a U-Net | Python, PyTorch, rasterio | Work in progress |
 | [COMP1680 Clouds, Grids and Virtualisation](COMP1680-CGV) | A Jacobi heat solver in C, parallelised with OpenMP and timed on an HPC cluster, with a cost comparison of cloud and on-site HPC | C, OpenMP, SLURM | Code, report and weekly labs |
 | [COMP1702 Big Data](COMP1702-BD) | A Hive data warehouse with ten queries, a MapReduce job and a written analysis | Hive, Scala | Hive task only |
-| [COMP1800 Data Visualisation](COMP1800-DV) | A visual exploration of four years of visitor data for a cinema chain, with interactive dashboards | Python, pandas, Plotly, HoloViews | Notebook and all weekly labs |
+| [COMP1800 Data Visualisation](COMP1800-DV) | A visual exploration of four years of visitor data for a cinema chain, with interactive dashboards | Python, pandas, Plotly, HoloViews | Notebook, findings page and all weekly labs |
 | [COMP1801 Machine Learning](COMP1801-ML) | Predicting the lifespan of metal parts and classifying their quality | Python, scikit-learn, Keras | Code, report and weekly labs |
 | [COMP1804 Applied Machine Learning](COMP1804-AML) | Classifying paragraphs of text by topic and by clarity | Python, scikit-learn, Keras | Notebook, report and a re-test of the clarity task |
 | [COMP1832 Programming Fundamentals](COMP1832-PF) | A model of the London Underground built from the TfL API in Python, and an analysis of fraud statistics in R | Python, NetworkX, R | Code and report |
