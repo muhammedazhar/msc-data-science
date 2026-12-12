@@ -61,8 +61,8 @@ This repository contains the machine learning coursework for COMP1801, focused o
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/muhammedazhar/MSc-DataScience
-   cd MSc-DataScience/COMP1801-ML/Coursework/
+   git clone https://github.com/muhammedazhar/msc-data-science
+   cd msc-data-science/COMP1801-ML/Coursework/
    ```
 
 2. Install the required dependencies:
@@ -81,12 +81,13 @@ This repository contains the machine learning coursework for COMP1801, focused o
 
 ## Methods Overview
 
-- **Regression**: Implemented using models such as Linear Regression, Random Forest, and an Artificial Neural Network (ANN). The ANN was chosen due to its robust ability to model complex relationships in the dataset.
-- **Classification**: The Logistic Regression and ANN models were used to determine whether a part is defective, focusing on labeling parts that last less than 1500 hours. The ANN was also preferred here for its improved handling of minority classes.
+- **Regression**: Implemented using Linear Regression, Random Forest, and an Artificial Neural Network (ANN). Random Forest was the most accurate on the test set. The ANN was developed further for its ability to model complex relationships in the dataset.
+- **Classification**: The Logistic Regression and ANN models were used to determine whether a part is defective, focusing on labeling parts that last less than 1500 hours. The ANN was preferred here for its improved handling of minority classes.
 
 ## Key Findings
 
-- The **Artificial Neural Network** model outperformed the others in both regression and classification tasks, demonstrating reliability, better feature capturing, and effective handling of imbalanced data.
+- **Regression**: Random Forest gave the best test results (RMSE 86.74, R² 0.94), ahead of the ANN (RMSE 124.25, R² 0.88) and Linear Regression (RMSE 173.30, R² 0.76).
+- **Classification**: The ANN reached 0.74 accuracy and a 0.76 weighted F1-Score, against 0.68 and 0.59 for Logistic Regression. Logistic Regression kept the higher recall for the "Unacceptable" class (0.97 against 0.84).
 - **Feature Crafting**: Used K-Means clustering for creating non-binary labels to distinguish higher-quality parts.
 - **Evaluation Metrics**: RMSE, R², Weighted F1-Score, and Recall metrics were used to evaluate model performance and determine the most suitable approach.
 
@@ -101,40 +102,40 @@ Example:
 
 ```bash
 # Show help
-python HyperTuner-XGB.py -h
+python T1-HyperTuner-XGB.py -h
 
 # Run with specific arguments
-python HyperTuner-XGB.py --method random --iterations 100 --seed 42
+python T1-HyperTuner-XGB.py --method random --iterations 100 --seed 42
 
 # Run with grid search
-python HyperTuner-XGB.py --method grid
+python T1-HyperTuner-XGB.py --method grid
 
 # Run with verbose output
-python HyperTuner-XGB.py --method random --verbose
+python T1-HyperTuner-XGB.py --method random --verbose
 
 # Run with custom data path
-python HyperTuner-XGB.py --method random --data "/path/to/data.csv"
+python T1-HyperTuner-XGB.py --method random --data "/path/to/data.csv"
 
 # Show help
-python HyperTuner-RF.py -h
+python T1-HyperTuner-RF.py -h
 
 # Run with random search
-python HyperTuner-RF.py --method random --iterations 100
+python T1-HyperTuner-RF.py --method random --iterations 100
 
 # Run with grid search
-python HyperTuner-RF.py --method grid --verbose
+python T1-HyperTuner-RF.py --method grid --verbose
 
 # Show help
-python HyperTuner-NN.py -h
+python T1-HyperTuner-NN.py -h
 
 # Run with random search
-python HyperTuner-NN.py --method random --iterations 100
+python T1-HyperTuner-NN.py --method random --iterations 100
 
 # Run with grid search
-python HyperTuner-NN.py --method grid --verbose
+python T1-HyperTuner-NN.py --method grid --verbose
 ```
 
-This script runs the hyperparameter tuning for the Neural Network.
+Each script tunes one model: `T1-HyperTuner-XGB.py` for XGBoost, `T1-HyperTuner-RF.py` for Random Forest and `T1-HyperTuner-NN.py` for the Neural Network.
 
 ## Report and Documentation
 
