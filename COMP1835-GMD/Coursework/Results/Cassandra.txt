@@ -1,0 +1,124 @@
+Apache Cassandra 5.0.9. Each query from Solutions/Cassandra-Queries.cql, then its output.
+
+-- COMP1835 coursework, Assignment 2: queries on the posts table.
+-- Run after Cassandra.cql and in this order. Queries 5, 6, 8, 9 and 11 change
+-- the table, so what the later queries return depends on the earlier ones.
+--   cqlsh -f Cassandra-Queries.cql
+
+USE blog_platform;
+
+-- 1. Retrieve all columns for 10 posts
+SELECT * FROM posts LIMIT 10;
+
+ post_id | author        | content                                                                                     | likes | publish_date | tags                                                  | title                           | views
+---------+---------------+---------------------------------------------------------------------------------------------+-------+--------------+-------------------------------------------------------+---------------------------------+-------
+      23 | Noah Martinez |                       Strategies and tools for effective remote work in various industries. |    45 |   2024-08-01 |           {'Business', 'Productivity', 'Remote Work'} |          Navigating Remote Work |   175
+      33 | Xavier Santos |                                          Crafting compelling narratives in the digital age. |    30 |   2024-12-20 | {'Content Creation', 'Digital Storytelling', 'Media'} | The Art of Digital Storytelling |   140
+       5 |     Eva Green | How blockchain technology is revolutionizing various industries beyond just cryptocurrency. |    45 |   2024-02-15 |               {'Blockchain', 'Finance', 'Technology'} |       The Blockchain Revolution |   175
+      28 |      Sage Lee |                            What is the metaverse, and how will it shape our digital future? |    65 |   2024-10-18 |            {'Future', 'Metaverse', 'Virtual Reality'} |         Exploring the Metaverse |   195
+      10 |   Jake Carter |             An introduction to machine learning concepts and their real-world applications. |    65 |   2024-05-01 |              {'AI', 'Machine Learning', 'Technology'} |      Exploring Machine Learning |   240
+      16 |    Gina Patel |    Predicting the advancements and applications of augmented reality in various industries. |    55 |   2024-04-15 |         {'Augmented Reality', 'Future', 'Technology'} | The Future of Augmented Reality |   220
+      13 |      Dana Lee |               A beginners guide to the principles of cryptography and secure communication. |    20 |   2024-03-05 |            {'Cryptography', 'Security', 'Technology'} |      Understanding Cryptography |    95
+      30 |     Uma Patel |                    Tracing the history and evolution of mobile applications over the years. |    30 |   2024-11-15 |              {'History', 'Mobile Apps', 'Technology'} |    The Evolution of Mobile Apps |   135
+      11 |     Alex Reed |                          Exploring the basics of data science and its impact on technology. |    30 |   2024-02-01 |           {'Analytics', 'Data Science', 'Technology'} |        Diving into Data Science |   120
+       1 |  Alice Martin |              Exploring various cloud services and their applications in modern development. |    20 |   2024-01-01 |                {'Cloud', 'Development', 'Technology'} |       Journey Through the Cloud |   100
+
+(10 rows)
+
+-- 2. Find posts by a specific author
+--    The author column is not part of the primary key, so Cassandra needs
+--    ALLOW FILTERING and scans the whole table.
+SELECT * FROM posts WHERE author = 'Bob Smith' ALLOW FILTERING;
+
+ post_id | author    | content                                                                   | likes | publish_date | tags                                        | title                         | views
+---------+-----------+---------------------------------------------------------------------------+-------+--------------+---------------------------------------------+-------------------------------+-------
+       2 | Bob Smith | A look at the latest trends in web development and what the future holds. |    30 |   2024-01-10 | {'Technology', 'Trends', 'Web Development'} | Modern Web Development Trends |   150
+
+(1 rows)
+
+-- 3. Count the number of posts
+SELECT COUNT(*) FROM posts;
+
+ count
+-------
+    40
+
+(1 rows)
+
+Warnings :
+Aggregation query used without partition key
+
+
+-- 4. Retrieve posts published after a specific date
+SELECT * FROM posts WHERE publish_date > '2024-04-15' ALLOW FILTERING;
+
+ post_id | author         | content                                                                              | likes | publish_date | tags                                                   | title                                    | views
+---------+----------------+--------------------------------------------------------------------------------------+-------+--------------+--------------------------------------------------------+------------------------------------------+-------
+      23 |  Noah Martinez |                Strategies and tools for effective remote work in various industries. |    45 |   2024-08-01 |            {'Business', 'Productivity', 'Remote Work'} |                   Navigating Remote Work |   175
+      33 |  Xavier Santos |                                   Crafting compelling narratives in the digital age. |    30 |   2024-12-20 |  {'Content Creation', 'Digital Storytelling', 'Media'} |          The Art of Digital Storytelling |   140
+      28 |       Sage Lee |                     What is the metaverse, and how will it shape our digital future? |    65 |   2024-10-18 |             {'Future', 'Metaverse', 'Virtual Reality'} |                  Exploring the Metaverse |   195
+      10 |    Jake Carter |      An introduction to machine learning concepts and their real-world applications. |    65 |   2024-05-01 |               {'AI', 'Machine Learning', 'Technology'} |               Exploring Machine Learning |   240
+      30 |      Uma Patel |             Tracing the history and evolution of mobile applications over the years. |    30 |   2024-11-15 |               {'History', 'Mobile Apps', 'Technology'} |             The Evolution of Mobile Apps |   135
+      19 | Jasmine Flores |               Exploring the growth of IoT devices and their impact on everyday life. |    70 |   2024-06-01 |                 {'IoT', 'Smart Devices', 'Technology'} |                  The Rise of IoT Devices |   250
+      18 |     Isaiah Kim |                   The importance of cybersecurity and how to protect digital assets. |    35 |   2024-05-15 |          {'Cybersecurity', 'Protection', 'Technology'} |        Cybersecurity in the Modern World |   140
+      22 |      Mia Chang |          A comprehensive guide to cloud computing and its advantages for businesses. |    50 |   2024-07-15 |          {'Business', 'Cloud Computing', 'Technology'} |              Cloud Computing Demystified |   200
+      27 |   Riley Taylor |         Understanding the principles and benefits of DevOps in software development. |    25 |   2024-10-01 |       {'DevOps', 'Software Development', 'Technology'} |                   Introduction to DevOps |   120
+      20 |       Kai Zhou |                  An overview of APIs and how they facilitate software communication. |    25 |   2024-06-15 |         {'APIs', 'Software Development', 'Technology'} |                       Understanding APIs |   130
+      36 |     Amelia Sun |            Analyzing the growth of e-commerce and its effects on the global economy. |    60 |   2025-02-01 |          {'Business', 'Digital Economy', 'E-commerce'} |       E-commerce and the Digital Economy |   190
+      40 |    Elise Grant |         Discussing the impact of social media usage on mental health and well-being. |    90 |   2025-04-01 |        {'Mental Health', 'Social Media', 'Well-being'} |           Social Media and Mental Health |   250
+      38 |      Carmen Li |                   A beginners guide to the essentials of game development and design |    70 |   2025-03-01 |           {'Design', 'Game Development', 'Technology'} |              Game Development Essentials |   230
+      39 |       Derek Yu |     Exploring the latest innovations in financial technology and their implications. |    80 |   2025-03-15 |                   {'FinTech', 'Finance', 'Innovation'} |                   Innovations in FinTech |   200
+      29 |    Tyler Davis |        The latest trends in digital marketing and how they are shaping the industry. |    80 |   2024-11-01 |            {'Business', 'Digital Marketing', 'Trends'} |                 Digital Marketing Trends |   250
+      37 | Brian O Connor |   An overview of the top cybersecurity threats facing individuals and organizations. |    45 |   2025-02-18 |             {'Cybersecurity', 'Technology', 'Threats'} |           Cybersecurity Threats to Watch |   210
+      26 |  Quinn Johnson |                A look into wearable technology and its impact on health and fitness. |    70 |   2024-09-15 |           {'Fitness', 'Health', 'Wearable Technology'} |               The World of Wearable Tech |   230
+      21 |     Liam Scott |              Navigating the ethical considerations of AI development and deployment. |    22 |   2024-07-01 | {'AI Ethics', 'Artificial Intelligence', 'Philosophy'} |    The Ethics of Artificial Intelligence |   110
+      17 |  Harper Nguyen |                      Understanding big data: How its collected, processed, and used. |    60 |   2024-05-01 |                {'Analytics', 'Big Data', 'Technology'} |                       Exploring Big Data |   180
+      35 |  Zane Abdullah |                    Examining the resurgence of virtual reality and its applications. |    55 |   2025-01-15 |            {'Gaming', 'Technology', 'Virtual Reality'} |       The Renaissance of Virtual Reality |   180
+      31 |      Vince Kim |                    How smart city technologies are transforming urban living spaces. |    40 |   2024-12-01 |    {'Smart Cities', 'Technology', 'Urban Development'} | Smart Cities: The Future of Urban Living |   160
+      24 |  Olivia Hughes |             Exploring how psychological principles influence user experience design. |    60 |   2024-08-16 |              {'Psychology', 'Technology', 'UX Design'} |        The Psychology of User Experience |   190
+      32 |     Wendy Chen |                    Exploring the capabilities and potential impact of 5G technology. |    65 |   2024-12-10 |                   {'5G', 'Connectivity', 'Technology'} |              The Impact of 5G Technology |   250
+      25 |    Peyton Wong | Investigating sustainable technologies and their role in environmental conservation. |    55 |   2024-09-01 |    {'Environment', 'Future', 'Sustainable Technology'} |    Sustainable Technology for the Future |   215
+      34 |      Yara Shah |          The revolutionary impact of machine learning on healthcare and diagnostics. |    50 |   2025-01-05 |       {'Healthcare', 'Innovation', 'Machine Learning'} |           Machine Learning in Healthcare |   220
+
+(25 rows)
+
+-- 5. Update the view count
+UPDATE posts SET views = 568 WHERE post_id = 28;
+
+-- 6. Add a new tag to an existing post
+UPDATE posts SET tags = tags + {'Education'} WHERE post_id = 11;
+
+-- 7. Retrieve posts with a specific tag
+SELECT * FROM posts WHERE tags CONTAINS 'AI' ALLOW FILTERING;
+
+ post_id | author       | content                                                                         | likes | publish_date | tags                                       | title                                 | views
+---------+--------------+---------------------------------------------------------------------------------+-------+--------------+--------------------------------------------+---------------------------------------+-------
+      10 |  Jake Carter | An introduction to machine learning concepts and their real-world applications. |    65 |   2024-05-01 |   {'AI', 'Machine Learning', 'Technology'} |            Exploring Machine Learning |   240
+       6 | Frank Wright |  Examining the role of AI in transforming healthcare services and patient care. |    50 |   2024-03-01 |         {'AI', 'Healthcare', 'Innovation'} | Artificial Intelligence in Healthcare |   220
+      12 |  Casey Smith |          An introductory guide to machine learning techniques and applications. |    45 |   2024-02-15 | {'AI', 'Data Science', 'Machine Learning'} |           The Art of Machine Learning |   150
+
+(3 rows)
+
+-- 8. Delete a post
+DELETE FROM posts WHERE post_id = 18;
+
+-- 9. Modifying the table schema
+ALTER TABLE posts ADD comments_count int;
+
+-- 10. Selecting specific posts
+--     Posts 41 and 42 do not exist until query 11 has run.
+SELECT * FROM posts WHERE post_id IN (41, 42, 3);
+
+ post_id | author      | comments_count | content                                                                   | likes | publish_date | tags                                       | title                    | views
+---------+-------------+----------------+---------------------------------------------------------------------------+-------+--------------+--------------------------------------------+--------------------------+-------
+       3 | Carol Jones |           null | Breaking down complex data science concepts into understandable elements. |    40 |   2024-01-20 | {'Analytics', 'Data Science', 'Education'} | Data Science Demystified |   200
+
+(1 rows)
+
+-- 11. Batch operations
+--     Inserts two posts and deletes a third in one batch.
+BEGIN BATCH
+    INSERT INTO posts (post_id, title, author, content, tags, publish_date, views, likes) VALUES (41, 'Introduction to Cassandra', 'Tim Yen', 'Content about Cassandra...', {'Cassandra', 'Database'}, '2024-01-01', 100, 20);
+    INSERT INTO posts (post_id, title, author, content, tags, publish_date, views, likes) VALUES (42, 'Cassandra vs. SQL Databases', 'Joe Joseph', 'Comparing Cassandra to other databases...', {'Cassandra', 'Comparison'}, '2024-01-02', 150, 30);
+    DELETE from posts WHERE post_id = 3;
+APPLY BATCH;
