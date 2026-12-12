@@ -1,4 +1,23 @@
+-- COMP1835 coursework, Assignment 2: a blog platform in Apache Cassandra.
+-- Creates the keyspace and the posts table, then loads 40 posts.
+-- Run it once on a database that does not have the blog_platform keyspace yet.
+
+CREATE KEYSPACE blog_platform WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
+
 USE blog_platform;
+
+CREATE TABLE posts (
+    post_id int,
+    title text,
+    author text,
+    content text,
+    tags set<text>,
+    publish_date date,
+    views int,
+    likes int,
+    PRIMARY KEY (post_id)
+);
+
 BEGIN BATCH
     INSERT INTO posts (post_id, title, author, content, tags, publish_date, views, likes) VALUES (1, 'Journey Through the Cloud', 'Alice Martin', 'Exploring various cloud services and their applications in modern development.', {'Cloud', 'Technology', 'Development'}, '2024-01-01', 100, 20);
     INSERT INTO posts (post_id, title, author, content, tags, publish_date, views, likes) VALUES (2, 'Modern Web Development Trends', 'Bob Smith', 'A look at the latest trends in web development and what the future holds.', {'Web Development', 'Trends', 'Technology'}, '2024-01-10', 150, 30);

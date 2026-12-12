@@ -1,0 +1,19 @@
+HGETALL event:1
+
+SMEMBERS attendees:1
+
+ZRANGE ticket_prices:1 0 -1 WITHSCORES
+
+SADD attendees:1 "Charlie"
+
+SREM attendees:2 "Chris"
+
+INCRBY tickets_sold:1 1
+
+SISMEMBER attendees:1 "John"
+
+LRANGE schedule:2 0 -1
+
+HSET event:1 date "2024-05-05"
+
+GET attendee_event:John

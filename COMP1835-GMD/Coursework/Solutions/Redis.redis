@@ -1,0 +1,14 @@
+HMSET event:1 name "Tech Conference 2024" date "2024-05-01" location "New York" tickets_total 500 tickets_sold 150
+HMSET event:2 name "AI Summit" date "2024-06-15" location "San Francisco" tickets_total 300 tickets_sold 80
+SADD attendees:1 John Jane Doe Adam Eve Alice Bob
+SADD attendees:2 Mike Anna Karen Chris
+ZADD ticket_prices:1 100 Standard 150 Premium 200 VIP
+ZADD ticket_prices:2 80 Standard 120 Premium 180 VIP
+LPUSH schedule:1 "Registration" "Opening Ceremony" "Keynote Speech" "Networking Lunch" "Panel Discussion" "Closing Ceremony"
+LPUSH schedule:2 "Welcome Speech" "AI in Healthcare" "AI in Finance" "Lunch Break" "Workshops" "Award Ceremony"
+SET attendee_event:John 1
+SET attendee_event:Jane 1
+SET attendee_event:Doe 1
+SET attendee_event:Mike 2
+INCRBY tickets_sold:1 7
+INCRBY tickets_sold:2 5
