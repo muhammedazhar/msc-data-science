@@ -48,8 +48,10 @@ int main(int argc, char *argv[]) {
     // Initialize parallel region for setting up initial conditions
     #pragma omp parallel
     {
-        // Initialize interior points to 30.0
-        #pragma omp for collapse(2) schedule(static) nowait
+        // Initialize every point to 30.0
+        // The implicit barrier at the end of this loop is required: the two loops
+        // below overwrite the boundary cells, so no thread may start them early.
+        #pragma omp for collapse(2) schedule(static)
         for (i = 0; i <= m + 1; i++) {
             for (j = 0; j <= n + 1; j++) {
                 t[i][j] = 30.0;
@@ -58,7 +60,7 @@ int main(int argc, char *argv[]) {
         }
 
         // Set left and right boundary temperatures
-        #pragma omp for schedule(static) nowait
+        #pragma omp for schedule(static)
         for (i = 1; i <= m; i++) {
             t[i][0] = LEFT_TEMP;
             t[i][n + 1] = RIGHT_TEMP;
@@ -89,8 +91,10 @@ int main(int argc, char *argv[]) {
         // Using OpenMP to parallelize the following array operations
         #pragma omp parallel
         {
-            // Parallelizes the loop with OpenMP, using static scheduling and no wait clause
-            #pragma omp for private(j) schedule(static) nowait
+            // Parallelizes the loop with OpenMP, using static scheduling.
+            // The implicit barrier is required: the next loop overwrites t, and this
+            // loop reads t from rows that belong to other threads.
+            #pragma omp for private(j) schedule(static)
             for (i = 1; i <= m; i++) {
                 for (j = 1; j <= n; j++) {
                     tnew[i][j] = (t[i-1][j] + t[i+1][j] + t[i][j-1] + t[i][j+1]) / 4.0;
