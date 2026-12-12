@@ -15,7 +15,7 @@ Each folder is one module. The table says what the coursework was about and how 
 | [COMP1801 Machine Learning](COMP1801-ML) | Predicting the lifespan of metal parts and classifying their quality | Python, scikit-learn, Keras | Code, report and weekly labs |
 | [COMP1804 Applied Machine Learning](COMP1804-AML) | Classifying paragraphs of text by topic and by clarity | Python, scikit-learn, Keras | Notebook |
 | [COMP1832 Programming Fundamentals](COMP1832-PF) | A model of the London Underground built from the TfL API in Python, and an analysis of fraud statistics in R | Python, NetworkX, R | Code and report |
-| [COMP1835 Graph and Modern Databases](COMP1835-GMD) | Sample databases for Cassandra, MongoDB and Neo4j | CQL, MongoDB, Cypher | Sample data only |
+| [COMP1835 Graph and Modern Databases](COMP1835-GMD) | Five small NoSQL systems with their queries: events in Redis, a blog in Cassandra, a library document with a JSON Schema, a bookstore in MongoDB and a social network in Neo4j | Redis, Cassandra, MongoDB, Neo4j, Docker | Data, queries and saved output |
 | [STAT1050 Statistical Methods for Time Series Analysis](STAT1050-SM) | ARIMA modelling of the S&P 500 from 2000 to 2023 | R | Notebook and weekly labs |
 
 ## Layout
