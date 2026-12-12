@@ -13,7 +13,7 @@ Each folder is one module. The table says what the coursework was about and how 
 | [COMP1702 Big Data](COMP1702-BD) | A Hive data warehouse with ten queries, a MapReduce job and a written analysis | Hive, Scala | Hive task only |
 | [COMP1800 Data Visualisation](COMP1800-DV) | A visual exploration of four years of visitor data for a cinema chain, with interactive dashboards | Python, pandas, Plotly, HoloViews | Notebook and all weekly labs |
 | [COMP1801 Machine Learning](COMP1801-ML) | Predicting the lifespan of metal parts and classifying their quality | Python, scikit-learn, Keras | Code, report and weekly labs |
-| [COMP1804 Applied Machine Learning](COMP1804-AML) | Classifying paragraphs of text by topic and by clarity | Python, scikit-learn, Keras | Notebook |
+| [COMP1804 Applied Machine Learning](COMP1804-AML) | Classifying paragraphs of text by topic and by clarity | Python, scikit-learn, Keras | Notebook, report and a re-test of the clarity task |
 | [COMP1832 Programming Fundamentals](COMP1832-PF) | A model of the London Underground built from the TfL API in Python, and an analysis of fraud statistics in R | Python, NetworkX, R | Code and report |
 | [COMP1835 Graph and Modern Databases](COMP1835-GMD) | Five small NoSQL systems with their queries: events in Redis, a blog in Cassandra, a library document with a JSON Schema, a bookstore in MongoDB and a social network in Neo4j | Redis, Cassandra, MongoDB, Neo4j, Docker | Data, queries and saved output |
 | [STAT1050 Statistical Methods for Time Series Analysis](STAT1050-SM) | ARIMA modelling of the S&P 500 from 2000 to 2023 | R | Notebook and weekly labs |
