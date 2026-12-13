@@ -1,0 +1,20 @@
+{
+ "labelled earlier": {
+  "clear_cuts": 6873,
+  "median_ndvi_fall_inside": 0.005,
+  "median_ndvi_fall_in_ring": -0.004,
+  "share_inside_exceeds_ring_by_0_05": 0.186
+ },
+ "labelled for the pair": {
+  "clear_cuts": 845,
+  "median_ndvi_fall_inside": 0.118,
+  "median_ndvi_fall_in_ring": 0.0,
+  "share_inside_exceeds_ring_by_0_05": 0.802
+ },
+ "labelled later": {
+  "clear_cuts": 4276,
+  "median_ndvi_fall_inside": 0.001,
+  "median_ndvi_fall_in_ring": -0.003,
+  "share_inside_exceeds_ring_by_0_05": 0.164
+ }
+}

@@ -8,7 +8,7 @@ Each folder is one module. The table says what the coursework was about and how 
 
 | Module | Coursework | Tools | In this repository |
 | --- | --- | --- | --- |
-| [COMP1252 Master's Project](COMP1252-MP) | Detecting forest clear-cuts in Ukraine from pairs of Sentinel-2 satellite images with a U-Net | Python, PyTorch, rasterio | Work in progress |
+| [COMP1252 Master's Project](COMP1252-MP) | Detecting forest clear-cuts in Ukraine from pairs of Sentinel-2 satellite images with a U-Net | Python, PyTorch, rasterio | Work in progress, with a [baseline scored on unseen locations](COMP1252-MP/Baseline) |
 | [COMP1680 Clouds, Grids and Virtualisation](COMP1680-CGV) | A Jacobi heat solver in C, parallelised with OpenMP and timed on an HPC cluster, with a cost comparison of cloud and on-site HPC | C, OpenMP, SLURM | Code, report and weekly labs |
 | [COMP1702 Big Data](COMP1702-BD) | A Hive data warehouse with ten queries, a MapReduce job for a bibliography file, and an analysis of a big data platform for a bank | Hive, Java, Hadoop MapReduce | Code, report and saved output |
 | [COMP1800 Data Visualisation](COMP1800-DV) | A visual exploration of four years of visitor data for a cinema chain, with interactive dashboards | Python, pandas, Plotly, HoloViews | Notebook, findings page and all weekly labs |
