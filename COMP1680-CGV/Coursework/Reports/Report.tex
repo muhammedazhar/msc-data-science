@@ -498,7 +498,32 @@ The corrected code was run for every grid size used in this report with $1$, $2$
     \end{tabular}
 \end{table}
 
-These checks were run with GCC 13.3 at \texttt{-O2} on a four-core Linux machine, not on the University HPC system, so the eight-thread runs shared four cores. Execution times are therefore not reported for the corrected code, and the timings elsewhere in this report have not been re-measured.
+These checks were run with GCC 13.3 at \texttt{-O2} on a four-core Linux machine, not on the University HPC system, so the eight-thread runs shared four cores.
+
+The corrected code was also timed on that machine with $1$, $2$ and $4$ threads, at all four optimization levels, with each configuration run three times. Table~\ref{tab:corrected_timings} gives the best times at \texttt{-O2}, and the file \texttt{timings-corrected.txt} holds the full set. With four threads the speedup at \texttt{-O2} is between $2.9$ and $3.4$, and it is highest for the largest grid. Across all four levels it ranges from $2.5$ to $3.4$. These times come from a different processor on a shared machine, so they should not be compared with the HPC timings in Step 3. Eight threads could not be timed on four cores.
+
+\begin{table}[H]
+    \centering
+    \caption{Timings of the Corrected Code at \texttt{-O2} on a Four-Core Machine (Best of Three Runs)}
+    \label{tab:corrected_timings}
+    \begin{tabular}{rrrrrr}
+    \toprule
+    \textbf{Grid Size} & \textbf{Threads} & \textbf{Iterations} & \textbf{Time (s)} & \textbf{Speedup} & \textbf{Efficiency} \\
+    \midrule
+    $150\times150$ & 1 & 20,763 & 0.921 & 1.00 & 100\% \\
+        & 2 & 20,763 & 0.494 & 1.86 & 93\% \\
+        & 4 & 20,763 & 0.322 & 2.86 & 71\% \\
+    \midrule
+    $200\times200$ & 1 & 32,108 & 2.605 & 1.00 & 100\% \\
+        & 2 & 32,108 & 1.424 & 1.83 & 91\% \\
+        & 4 & 32,108 & 0.876 & 2.97 & 74\% \\
+    \midrule
+    $250\times250$ & 1 & 44,398 & 5.623 & 1.00 & 100\% \\
+        & 2 & 44,398 & 3.031 & 1.85 & 93\% \\
+        & 4 & 44,398 & 1.676 & 3.36 & 84\% \\
+    \bottomrule
+    \end{tabular}
+\end{table}
 
 \subsection{Conclusion}
 
@@ -576,7 +601,7 @@ The SLURM script facilitated consistent and automated execution across these con
 
 The execution times for different configurations are summarized in the tables below. Results indicate the number of iterations, the maximum difference (\texttt{difmax}), and the execution time for each grid size, thread count, and optimization level.
 
-These measurements were taken on the University HPC system with the submitted version of the code. Because of the data race described in Section~\ref{sec:correction}, the iteration counts in the tables differ between thread counts. With the corrected code the counts are $20{,}763$, $32{,}108$ and $44{,}398$ for the three grid sizes at every thread count (Table~\ref{tab:corrected_results}). The timings have not been re-measured, so the speedup values are indicative. The runs being compared performed slightly different numbers of iterations, and the corrected code keeps one more barrier in each iteration.
+These measurements were taken on the University HPC system with the submitted version of the code. Because of the data race described in Section~\ref{sec:correction}, the iteration counts in the tables differ between thread counts. With the corrected code the counts are $20{,}763$, $32{,}108$ and $44{,}398$ for the three grid sizes at every thread count (Table~\ref{tab:corrected_results}). The timings were not re-measured on the HPC system, so the speedup values in these tables are indicative. Table~\ref{tab:corrected_timings} gives timings of the corrected code on a different machine. The runs being compared performed slightly different numbers of iterations, and the corrected code keeps one more barrier in each iteration.
 
 \begin{figure}[H]
     \centering
