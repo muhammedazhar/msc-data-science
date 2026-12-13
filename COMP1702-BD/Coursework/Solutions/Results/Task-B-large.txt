@@ -1,0 +1,54 @@
+Task B: three designs on 1,000,000 generated records (Hadoop 2.4.1)
+Input: bibliography.py generate 1000000, 64253467 bytes
+
+submitted  AuthorAverageCalculator:    OK: 34 years agree with a direct count of big.txt
+combiner   AuthorAverage combiner:     OK: 34 years agree with a direct count of big.txt
+in-mapper  AuthorAverage inmapper:     OK: 34 years agree with a direct count of big.txt
+
+Input splits (map tasks): 2
+
+Counter                           submitted     combiner    in-mapper
+Map input records                   1000000      1000000      1000000
+Map output records                  1000000      1000000           68
+Map output bytes                    9000000     20000000         1360
+Combine input records                     0      1000000            0
+Combine output records                    0           68            0
+Reduce shuffle bytes               11000012         1508         1508
+Reduce input records                1000000           68           68
+Reduce output records                    34           34           34
+
+Average authors per paper for each year (AuthorAverage, in-mapper combining)
+1990	1.5849733497334972
+1991	1.6514559180372068
+1992	1.7294587127801084
+1993	1.7913489485382117
+1994	1.8635696988301103
+1995	1.9509617345204922
+1996	2.0105859348661586
+1997	2.072607594936709
+1998	2.1725316023231978
+1999	2.2294259333600963
+2000	2.307273729163797
+2001	2.3843618631242642
+2002	2.4721258463300435
+2003	2.522383430402867
+2004	2.595198308495038
+2005	2.675436522678915
+2006	2.734245286189628
+2007	2.823327037236913
+2008	2.889203075968137
+2009	2.96644226497625
+2010	3.0334378985831982
+2011	3.1083056928179786
+2012	3.1870921696574226
+2013	3.249624470845282
+2014	3.322073841319717
+2015	3.4142489154013016
+2016	3.4757010618023414
+2017	3.5257795615930845
+2018	3.580014924360627
+2019	3.692841277977106
+2020	3.7681003100984225
+2021	3.8357512600463153
+2022	3.9114296338866166
+2023	3.9858279547860533
