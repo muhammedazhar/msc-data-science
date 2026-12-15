@@ -295,3 +295,9 @@ for the preflight inventory and guard limits.
 V38 complete. Both 7 May and 2 May passed full control QA and 27-channel
 replay against 1 June. The 17 and 22 May rejections remain. Next is
 model-blind Stage 3 review on this one exposed group. No classes approved.
+
+V39 model-blind visual review complete. A new opening is visible in the
+June pair and persists in the 30 July Landsat view. The alternate control
+looks stable across both May and both June observations. Use the V39
+handoff for the provisional optical bracket and pending independent
+class review. No new exposure group, approved labels or evaluation.

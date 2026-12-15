@@ -1,0 +1,44 @@
+{
+  "artifact_sha256": {
+    "packet/control-ndvi.png": "df80aad5c080f47262d4390fe88a7c373608d4a6549c6767b68f8bfa0b2fc331",
+    "packet/control-rgb-outlined.png": "d5a8a3c215f3f38e0f0284814dc2a11984493c67acbd43c49081704e7a95cfe3",
+    "packet/control-rgb-plain.png": "a7eb237ffa9af364e375384fdaf3a2cae211a525f2664792636cd7a399022fb2",
+    "packet/metadata.json": "9834ddb98cdda8ad698c885c9bd65f65d791b9f7d839620b3f46c273c0d11bb1",
+    "packet/packet.json": "960fb327b7cba1c1549b240b87d6627c388072fd7513bf735b4eaf5871b378aa",
+    "packet/target-ndvi.png": "75d8e0e29332b018c27abed03e676eb063b622534de1499bba3f786c6f82da89",
+    "packet/target-rgb-outlined.png": "94cf5993d18505d8ea17966bcac618ed681ee6081f28a2d5185c371eac4b7f2d",
+    "packet/target-rgb-plain.png": "3059fb7924f5af4ad9d84d3ca6847acae14737584835ca340e2db8cfc7427ae1",
+    "reviews.json": "5f416c5095d44c04ef5b945beec87541faec3b79e97a453eb05bff8ab4dbcf92",
+    "verification/metadata.json": "003c16df78320758f89215f67e2f57cc78ba0b67d17c6e463c00663f828efcbd",
+    "visual_protocol.json": "0fb667b46d9005e40ad5bb99101337f5f32884dea97d58deced31c7f0a84ed3a",
+    "visual_review.md": "95382966fd256ac3910a022920f9a2a065708e476d21327661c139e779cb2ea4"
+  },
+  "tests": {
+    "tests_run": 396,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "resources": {
+      "logical_cpu_count": 10,
+      "machine_ram_gib": 16.0,
+      "worker_peak_rss_mib_sampled": 383.2,
+      "worker_high_water_rss_mib": 383.23,
+      "minimum_available_gib_sampled": 5.66,
+      "elapsed_seconds": 3.57,
+      "worker_limit_mib": 512,
+      "minimum_available_gib_limit": 1.5,
+      "runtime_limit_seconds": 120,
+      "workers": 1,
+      "native_thread_limit": 1,
+      "nice_increment": 10,
+      "gdal_cache_mib": 16,
+      "warp_memory_mib": 0,
+      "gpu_used": false,
+      "monitor_interval_seconds": 0.25
+    }
+  },
+  "test_log_sha256": "c64fe0c5cdf9ef576717e295e1c527291a4eeed5c8a8cdea19b687614a7cc9f3",
+  "archive_and_replay_match": true,
+  "reference_board_hashes_verified": true,
+  "visual_class_certified": false
+}

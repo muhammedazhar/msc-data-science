@@ -119,9 +119,20 @@ examined and no candidate from that shortlist has approved held-out
 labels or a new first-visible interval.
 [Site-02 reference review](Reviews/ValidationSite02ReferenceV34/visual_review.md)
 
-## Observational case study
+### Site-09 June opening
 
-Area B provides the strongest observation in the supplementary 2018 reviews.
+A model-blind inspection found a hooked opening across both parts of
+the eroded interior on 21 June 2018. The same area looked vegetated
+on 1 June. Landsat shows a broad opening there on 30 July. The
+provisional bracket **(1 June, 21 June] 2018** describes the visible
+change in this pair. Earlier canopy and mixed edges remain uncertain.
+The fixed control appeared stable on 2 and 7 May and both June dates.
+These are repeated views in one exposed group. Class confirmation and
+a label lock remain pending.
+[Stage 3 review](Reviews/ValidationSite09ReviewV39/visual_review.md)
+
+## Area B observational case study
+
 The broad lower opening expanded after 6 July and by 31 July 2018 and remained
 visible on 10 August.
 Landsat independently shows a broad opening by 30 July. The 5 July Landsat
@@ -147,7 +158,7 @@ evidence for the comparison dates. [Area B input and control audit](Reviews/Vali
 
 The pipeline delivers reproducible acquisition, crop preparation, QA and a
 verified fit on reviewed training pixels. The supplementary evidence supports
-the Area B lower-opening expansion interval. The held-out measurement remains
+the Area B expansion and the site-09 optical change brackets. The held-out measurement remains
 open because the review produced zero approved validation labels. An evaluation
 would require independent clear pairs, finite model inputs across each required
 context, verified forest-to-clearing and stable-forest labels, and a locked

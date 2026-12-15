@@ -1,0 +1,122 @@
+{
+  "schema_version": 39,
+  "site_id": "site-09",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "status": "model_blind_review_complete_pending_class_confirmation",
+  "reviewers": 1,
+  "reviewer_type": "assistant",
+  "manual_exposed_group_ids": [
+    "group-0d4c6841d965abf62969",
+    "group-0dd86fabc23ecd52c606",
+    "group-31678e7ebbac75b69d80",
+    "group-45f0c39e787ca8622918",
+    "group-594ecdcf428fc819f662",
+    "group-646504159ec8034a1565",
+    "group-649475dd5c798f778987",
+    "group-6bef49e5258e9f579324",
+    "group-96c27871459d03c08bcc",
+    "group-a177948c08d55f377549",
+    "group-a85fa2022a25e1a72e2c",
+    "group-c1c9dc8e308782fcc260",
+    "group-c4f441ae55f683f915fa",
+    "group-d75dc0544bf1a0e519ad",
+    "group-faa31cc6bc71cba37762",
+    "group-fc6c1169dafd8f14645f",
+    "group-fcc40a27555bfbdb9f67"
+  ],
+  "new_manual_exposed_group_ids": [],
+  "forest_model_predictions_seen": false,
+  "view_order": [
+    "target-rgb-plain.png",
+    "control-rgb-plain.png",
+    "target-rgb-outlined.png",
+    "control-rgb-outlined.png",
+    "target-ndvi.png",
+    "control-ndvi.png"
+  ],
+  "view_sha256": {
+    "target-rgb-plain.png": "3059fb7924f5af4ad9d84d3ca6847acae14737584835ca340e2db8cfc7427ae1",
+    "control-rgb-plain.png": "a7eb237ffa9af364e375384fdaf3a2cae211a525f2664792636cd7a399022fb2",
+    "target-rgb-outlined.png": "94cf5993d18505d8ea17966bcac618ed681ee6081f28a2d5185c371eac4b7f2d",
+    "control-rgb-outlined.png": "d5a8a3c215f3f38e0f0284814dc2a11984493c67acbd43c49081704e7a95cfe3",
+    "target-ndvi.png": "75d8e0e29332b018c27abed03e676eb063b622534de1499bba3f786c6f82da89",
+    "control-ndvi.png": "df80aad5c080f47262d4390fe88a7c373608d4a6549c6767b68f8bfa0b2fc331"
+  },
+  "target": {
+    "dates": [
+      "2018-06-01",
+      "2018-06-21"
+    ],
+    "earlier": "forest_like_with_mixed_edges",
+    "later": "coherent_hooked_opening_including_both_interior_components",
+    "provisional_opening_interval": "(2018-06-01, 2018-06-21]",
+    "class_approved": false
+  },
+  "control": {
+    "dates": [
+      "2018-05-02",
+      "2018-05-07",
+      "2018-06-01",
+      "2018-06-21"
+    ],
+    "geometry": {
+      "row": 2,
+      "col": 46,
+      "width": 12,
+      "height": 12,
+      "pixels": 144,
+      "bounds": [
+        622420.0,
+        5564080.0,
+        622540.0,
+        5564200.0
+      ],
+      "crs": "EPSG:32636",
+      "context_bounds": [
+        622400.0,
+        5564060.0,
+        622560.0,
+        5564220.0
+      ],
+      "context_width": 16,
+      "context_height": 16,
+      "context_pixels": 256,
+      "context_radius_pixels": 2,
+      "catalogue_exclusion_margin_metres": 20,
+      "control_class_status": "unreviewed",
+      "pixel_qa_status": "unassessed",
+      "independent_site": false,
+      "evaluation_approved": false
+    },
+    "disposition": "stable_forest_like_with_broad_7_May_brightening",
+    "excluded_cloud_dates": [
+      "2018-05-17",
+      "2018-05-22"
+    ],
+    "class_approved": false
+  },
+  "independent_reference": {
+    "view_order": [
+      "landsat-plain.png",
+      "landsat-outlined.png"
+    ],
+    "view_sha256": {
+      "landsat-plain.png": "653f5e23f39c324e9cb91817d2bb8085f9d7bd7c56792af56a6588224e9f99d2",
+      "landsat-outlined.png": "ef193ebfe987f42b26034a5ba3eb5f8fec4dd026ebeaca468daa0ed2900fb503"
+    },
+    "dates": [
+      "2018-05-27",
+      "2018-07-30"
+    ],
+    "persistence": "broad opening visible 39 days later",
+    "boundary_uncertainty": true
+  },
+  "labels_approved": 0,
+  "label_lock": false,
+  "validation_eligible": false,
+  "first_visible_deforestation_interval": null,
+  "forest_model_executions": 0,
+  "accuracy": null,
+  "review_sha256": "95382966fd256ac3910a022920f9a2a065708e476d21327661c139e779cb2ea4"
+}
