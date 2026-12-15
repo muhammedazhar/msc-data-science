@@ -14,3 +14,4 @@
   current checkout and activated project Python. Resolve historical V37
   product paths with `verify_site09_migration.local_product` in new work.
   Leave archived paths and hash-pinned workers unchanged.
+- Use the V38 offline control search replay to check the fixed May inventory.

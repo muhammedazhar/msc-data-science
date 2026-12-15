@@ -285,3 +285,7 @@ Completed output directories have `metadata.json`; never overwrite or duplicate
 a completed/active worker. Source repair's persistent transaction/backups live
 outside report staging and must be retained for recovery/provenance. Source data
 and full cache collection remain local; code and bounded evidence are on GitHub.
+
+V38 verified the migrated archive and replayed the site-09 metadata search.
+The fixed follow-up dates are 17, 7 and 2 May 2018. See the latest handoff
+for the preflight inventory and guard limits.

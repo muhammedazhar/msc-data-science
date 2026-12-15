@@ -1,0 +1,694 @@
+{
+  "item_id": "S2B_36UXA_20180507_0_L1C",
+  "scene_id": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016",
+  "acquisition_date": "2018-05-07",
+  "tile": "36UXA",
+  "processing_baseline": "02.06",
+  "relative_orbit": 64,
+  "sequence": "0",
+  "tile_prefix": "tiles/36/U/XA/2018/5/7/0/",
+  "product_key": "products/2018/5/7/S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016/metadata.xml",
+  "raw_item_sha256": "ebe49a94c3fda16b50928c8662d08abc170941a62134e7497c4654a8db5ae3fb",
+  "plots": [
+    {
+      "code": "site-09-core",
+      "status": "original held-out crop",
+      "bbox": [
+        34.70932494852343,
+        50.21168438582086,
+        34.7184972755251,
+        50.217570080381165
+      ]
+    },
+    {
+      "code": "site-09-qa-context",
+      "status": "full QA source margin",
+      "bbox": [
+        34.692132641068575,
+        50.20064697285176,
+        34.73570119706185,
+        50.22860402024805
+      ]
+    }
+  ],
+  "status": "remote_metadata_and_asset_listing_passed",
+  "issues": [],
+  "assets": [
+    {
+      "key": "products/2018/5/7/S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016/metadata.xml",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/products/2018/5/7/S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016/metadata.xml",
+      "size": 44140,
+      "etag": "\"5b1a51b4d3f1ad3f4ff249975ae893ed\"",
+      "role": "product_xml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/MTD_MSIL1C.xml",
+      "availability_evidence": "HEAD_and_verified_XML_GET",
+      "payload_integrity_verified": true
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/metadata.xml",
+      "size": 551573,
+      "etag": "\"a98013e55af2089167de8f2f272a1440\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/metadata.xml",
+      "role": "tile_xml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/MTD_TL.xml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": true
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_CLOUDS_B00.gml",
+      "size": 572159,
+      "etag": "\"c61471ea1d7e95d071021c2f95a8b376\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_CLOUDS_B00.gml",
+      "role": "cloud_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_CLOUDS_B00.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B01.jp2",
+      "size": 3698518,
+      "etag": "\"963d2913225d02bfbfb6025317aafd70\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B01.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B01.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B01.gml",
+      "size": 1691,
+      "etag": "\"9d93bf4721f3669fd7beb143630eb3cd\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B01.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B01.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B01.gml",
+      "size": 428,
+      "etag": "\"f27f1ffb4bbbf71f5758a8424d0a6c62\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B01.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B01.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B01.gml",
+      "size": 428,
+      "etag": "\"de5dc07151568469457ed5a3870720f5\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B01.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B01.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B01.gml",
+      "size": 428,
+      "etag": "\"7c29be4efeff347814538910c2de4b71\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B01.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B01.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B02.jp2",
+      "size": 97160780,
+      "etag": "\"6bd4bbae1e2dac7ac8e7bc72279bb7f4\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B02.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B02.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B02.gml",
+      "size": 1822,
+      "etag": "\"f28eb7acafc9f8d8efbd2588e2398199\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B02.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B02.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B02.gml",
+      "size": 428,
+      "etag": "\"69d16d6a764478847d4e404373fc2e37\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B02.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B02.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B02.gml",
+      "size": 428,
+      "etag": "\"3210a4eaebcd6b1c31cc06ea0b08a5f6\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B02.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B02.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B02.gml",
+      "size": 428,
+      "etag": "\"5ef4085313718708eba7182b3a00d631\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B02.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B02.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B03.jp2",
+      "size": 97704592,
+      "etag": "\"7b65cfe5f50fb13fb687f91b6a71ed92\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B03.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B03.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B03.gml",
+      "size": 1823,
+      "etag": "\"b13e332a003d7c96036c5ea34ae7f5e7\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B03.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B03.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B03.gml",
+      "size": 428,
+      "etag": "\"419aa107ffd9019912e53d35a8f6f1e9\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B03.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B03.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B03.gml",
+      "size": 428,
+      "etag": "\"b94d3f9483e069b34d1e6914fc7b340f\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B03.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B03.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B03.gml",
+      "size": 428,
+      "etag": "\"cdd14cbd5bcbd81cfbc15d854febb9be\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B03.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B03.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B04.jp2",
+      "size": 101476017,
+      "etag": "\"ddb24d9dee0ef4b183aa569d633d6c2a\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B04.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B04.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B04.gml",
+      "size": 1823,
+      "etag": "\"d40fb031c785925f321c8460904ad17c\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B04.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B04.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B04.gml",
+      "size": 428,
+      "etag": "\"760dd0115b71454063c1617e9247d6ea\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B04.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B04.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B04.gml",
+      "size": 428,
+      "etag": "\"cb6d1590bd3658e13359a9db9762bb3d\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B04.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B04.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B04.gml",
+      "size": 428,
+      "etag": "\"787ddd0a38de09073c4f2dae23858769\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B04.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B04.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B05.jp2",
+      "size": 29672023,
+      "etag": "\"f59f617f1fffdaa5f9db58d7cd83f992\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B05.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B05.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B05.gml",
+      "size": 428,
+      "etag": "\"0400cd02742eb851b1fbf34749cb0296\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B05.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B05.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B05.gml",
+      "size": 428,
+      "etag": "\"3e00fb45ede1fdfe32630651e06af59b\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B05.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B05.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B05.gml",
+      "size": 428,
+      "etag": "\"68f8f08e869f917c1838b8486177f49c\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B05.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B05.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B05.gml",
+      "size": 428,
+      "etag": "\"2f882b191995006451929b485f282544\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B05.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B05.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B08.jp2",
+      "size": 118957682,
+      "etag": "\"c42debe71c2e6cd8bc193df967868873\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B08.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B08.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B08.gml",
+      "size": 1821,
+      "etag": "\"861daf7e9b7f26f19762268f85980779\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B08.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B08.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B08.gml",
+      "size": 428,
+      "etag": "\"113f2ffbc41b0df5fa389b153c017006\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B08.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B08.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B08.gml",
+      "size": 428,
+      "etag": "\"4eaf2d7ae093541d86b0dbd9252e3426\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B08.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B08.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B08.gml",
+      "size": 428,
+      "etag": "\"2e42ef25d3ad2e48b44f3d8219fe1705\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B08.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B08.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B8A.jp2",
+      "size": 33830909,
+      "etag": "\"146e47c46205c2652f2a866e23c0ab50\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B8A.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B8A.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B8A.gml",
+      "size": 428,
+      "etag": "\"5bb8a45eed4dd2c75a13a0b0dbed4546\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B8A.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B8A.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B8A.gml",
+      "size": 428,
+      "etag": "\"2eba0ca5104ac194fd14d4ea8b503d09\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B8A.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B8A.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B8A.gml",
+      "size": 428,
+      "etag": "\"76d7d14a7d18b7e1eeb9fa7a81fa4bbc\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B8A.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B8A.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B8A.gml",
+      "size": 428,
+      "etag": "\"6683f1717e723fd6ab37490614b5d12e\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B8A.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B8A.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B09.jp2",
+      "size": 3753598,
+      "etag": "\"0ffce89fe2e4643b10fb54a661cdb643\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B09.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B09.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B09.gml",
+      "size": 1690,
+      "etag": "\"75b5afc2deb2924e4683f34d66c083f3\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B09.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B09.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B09.gml",
+      "size": 428,
+      "etag": "\"b0cc5f3a30b89c8ac644bd5ff8853545\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B09.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B09.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B09.gml",
+      "size": 428,
+      "etag": "\"1248cb5878399d92341cb59957e35999\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B09.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B09.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B09.gml",
+      "size": 428,
+      "etag": "\"2ae6b5b6ebf0118d96be66ea96fa71a5\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B09.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B09.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B10.jp2",
+      "size": 2143928,
+      "etag": "\"0ff1285f45ff8d7a799fe8bd380ffef9\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B10.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B10.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B10.gml",
+      "size": 1823,
+      "etag": "\"47bff42076da252cc1ceb0d495e3299a\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B10.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B10.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B10.gml",
+      "size": 428,
+      "etag": "\"96961f674eb89144e5cf44a13380aecf\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B10.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B10.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B10.gml",
+      "size": 428,
+      "etag": "\"1a3e83cbc91e581c8983f2583697b383\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B10.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B10.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B10.gml",
+      "size": 428,
+      "etag": "\"0804cad91524e32979c28b03de146063\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B10.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B10.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B11.jp2",
+      "size": 31535100,
+      "etag": "\"edab6bd7f7cd120370d50041ca773191\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B11.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B11.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B11.gml",
+      "size": 428,
+      "etag": "\"c04801d1b9789e328624b844655ffe79\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B11.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B11.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B11.gml",
+      "size": 428,
+      "etag": "\"184d8d2f5eaee86a584aaefc571b9b38\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B11.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B11.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B11.gml",
+      "size": 428,
+      "etag": "\"140c31c7796513c2733124fe5c22401b\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B11.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B11.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B11.gml",
+      "size": 428,
+      "etag": "\"27054f84e86e2f43053666d9f3da95a5\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B11.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B11.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/B12.jp2",
+      "size": 31660177,
+      "etag": "\"da15c66615ac00e9fe310f671364ee8f\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/B12.jp2",
+      "role": "jp2",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B12.jp2",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B12.gml",
+      "size": 428,
+      "etag": "\"937a8fab8eed980bd3ae33502228ea0f\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_NODATA_B12.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_NODATA_B12.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B12.gml",
+      "size": 428,
+      "etag": "\"f6933f2983b17d9abc8b1d7f872871d7\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_SATURA_B12.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_SATURA_B12.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B12.gml",
+      "size": 1594,
+      "etag": "\"7456d98c4e8e6d56478cc20a8495347c\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_DEFECT_B12.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_DEFECT_B12.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    },
+    {
+      "key": "tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B12.gml",
+      "size": 428,
+      "etag": "\"280164e29504fc02f04e46c813bef8ca\"",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/5/7/0/qi/MSK_TECQUA_B12.gml",
+      "role": "quality_gml",
+      "target_relpath": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE/GRANULE/L1C_T36UXA_A006096_20180507T083659/QI_DATA/MSK_TECQUA_B12.gml",
+      "availability_evidence": "complete_provider_listing",
+      "payload_integrity_verified": false
+    }
+  ],
+  "measured_payload_bytes": 552790691,
+  "metadata": {
+    "identity": {
+      "PRODUCT_URI": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016.SAFE",
+      "PROCESSING_LEVEL": "Level-1C",
+      "PROCESSING_BASELINE": "02.06",
+      "SPACECRAFT_NAME": "Sentinel-2B",
+      "SENSING_ORBIT_NUMBER": "64",
+      "QUANTIFICATION_VALUE": "10000",
+      "PRODUCT_START_TIME": "2018-05-07T08:35:59.027Z",
+      "GENERATION_TIME": "2018-05-07T10:50:16.000000Z"
+    },
+    "actual_relative_orbit": 64,
+    "quantification_value": 10000.0,
+    "radio_add_offsets": {},
+    "xml_offset_elements_present": false,
+    "tile_id": "S2B_OPER_MSI_L1C_TL_MTI__20180507T105016_A006096_T36UXA_N02.06",
+    "datastrip_id": "S2B_OPER_MSI_L1C_DS_MTI__20180507T105016_S20180507T083659_N02.06",
+    "datastrip_timestamp": "20180507T083659",
+    "tile_sensing_time": "2018-05-07T08:36:59.789Z",
+    "catalogue_datetime": "2018-05-07T08:36:59.789000Z",
+    "catalogue_minus_native_seconds": 0.0,
+    "crs": "EPSG:32636",
+    "grid_10m": {
+      "ulx": 600000.0,
+      "uly": 5600040.0,
+      "xdim": 10.0,
+      "ydim": -10.0,
+      "width": 10980,
+      "height": 10980,
+      "transform": [
+        10.0,
+        0.0,
+        600000.0,
+        0.0,
+        -10.0,
+        5600040.0
+      ],
+      "bounds": [
+        600000.0,
+        5490240.0,
+        709800.0,
+        5600040.0
+      ]
+    },
+    "plot_coverage": {
+      "site-09-core": {
+        "catalogue_footprint": true,
+        "native_grid": true
+      },
+      "site-09-qa-context": {
+        "catalogue_footprint": true,
+        "native_grid": true
+      }
+    },
+    "solar_zenith_deg": 34.6701603460029,
+    "solar_azimuth_deg": 158.829077725535,
+    "granule_folder": "L1C_T36UXA_A006096_20180507T083659",
+    "image_paths": {
+      "B01": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B01.jp2",
+      "B02": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B02.jp2",
+      "B03": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B03.jp2",
+      "B04": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B04.jp2",
+      "B05": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B05.jp2",
+      "B06": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B06.jp2",
+      "B07": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B07.jp2",
+      "B08": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B08.jp2",
+      "B8A": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B8A.jp2",
+      "B09": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B09.jp2",
+      "B10": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B10.jp2",
+      "B11": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B11.jp2",
+      "B12": "GRANULE/L1C_T36UXA_A006096_20180507T083659/IMG_DATA/T36UXA_20180507T083559_B12.jp2"
+    },
+    "issues": []
+  },
+  "plan_sha256": "12b2307fa32f535d28fa8693302bbf85c24d4670b9955ea807067803396c5432"
+}

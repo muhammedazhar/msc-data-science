@@ -120,3 +120,8 @@ From `COMP1252-MP` in the activated project environment, use
 with an unused output directory. This streams the V37 archive checksums
 and validates local product paths against the original receipts.
 See the [V38 handoff](Docs/Handoffs/2026-12-15-site09-control.md) for coverage.
+
+The V38 search uses `Solutions/search_site09_control.py` and the existing
+downloader's preflight command. From the module root replay the saved
+catalogue and native reports offline with
+`python Solutions/verify_site09_control_search.py --output Datasets/ValidationPilot/new-control-replay`.

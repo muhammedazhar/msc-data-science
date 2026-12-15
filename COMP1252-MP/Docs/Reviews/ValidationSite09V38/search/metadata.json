@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "command": "plan",
+  "artifact_sha256": {
+    "catalogue/catalogue/site-09/raw/page-01.json": "7c3a973ae595394ecce420815691085913f6e765da2314eb8f14749b3bbeb1af",
+    "catalogue/catalogue/site-09/raw/page-02.json": "1828eb0cf5b3258488b54640dcc1c08af095f1f7f7badacdd6aba9b9b6572fc5",
+    "catalogue/catalogue/site-09/raw/request-01.json": "2ec1c6659d471aefe7a65c0e3b88572a74c6962c2cd621dc288972bbc3bea54a",
+    "catalogue/catalogue/site-09/raw/request-02.json": "6f362b120fa03d0d63da14a31b01414476eab214c736c0d90f8854d8cae1dace",
+    "catalogue/metadata.json": "f31c1ceb8c3e0d625f754336a5a3b2750d89ad660868f9c2a5b18b842ddd081b",
+    "catalogue/sentinel.json": "b99afaef6fed61c57abf677834ccb90ed81bc212a2de19a295d62cac0aa2d39f",
+    "plan.json": "12b2307fa32f535d28fa8693302bbf85c24d4670b9955ea807067803396c5432",
+    "protocol.json": "f79927b6c48991f44a9e8cafaa7b2c269e7d0cadb616898d8f361aaf54d5648b",
+    "verification.json": "663e1a340ae6a9db78c60313509349e90f720ce1c2018160b46e2e685bf6a44c"
+  },
+  "satellite_pixel_reads": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 77.7,
+    "worker_high_water_rss_mib": 95.98,
+    "minimum_available_gib_sampled": 4.4,
+    "elapsed_seconds": 2.03,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "start": "2018-05-02",
+  "end": "2018-05-27",
+  "v37_result_sha256": "38cf5d2e05a8f17951723f63612c4601ad9960f3e605e8121df660a576c88126",
+  "control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "worker_sha256": "1f8a8c1dade09ce2ee1422aa789b7b44837e13d013027bae7bc560bed8702f9b"
+}

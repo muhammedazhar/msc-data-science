@@ -1,0 +1,12 @@
+{
+  "mode": "sentinel",
+  "execution_status": "completed",
+  "protocol_sha256": "f79927b6c48991f44a9e8cafaa7b2c269e7d0cadb616898d8f361aaf54d5648b",
+  "artifact_sha256": {
+    "catalogue/site-09/raw/page-01.json": "7c3a973ae595394ecce420815691085913f6e765da2314eb8f14749b3bbeb1af",
+    "catalogue/site-09/raw/page-02.json": "1828eb0cf5b3258488b54640dcc1c08af095f1f7f7badacdd6aba9b9b6572fc5",
+    "catalogue/site-09/raw/request-01.json": "2ec1c6659d471aefe7a65c0e3b88572a74c6962c2cd621dc288972bbc3bea54a",
+    "catalogue/site-09/raw/request-02.json": "6f362b120fa03d0d63da14a31b01414476eab214c736c0d90f8854d8cae1dace",
+    "sentinel.json": "b99afaef6fed61c57abf677834ccb90ed81bc212a2de19a295d62cac0aa2d39f"
+  }
+}

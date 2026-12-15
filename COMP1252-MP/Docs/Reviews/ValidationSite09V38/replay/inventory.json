@@ -1,0 +1,33 @@
+{
+  "verified": [
+    {
+      "item_id": "S2B_36UXA_20180517_0_L1C",
+      "scene_id": "S2B_MSIL1C_20180517T083559_N0206_R064_T36UXA_20180517T113030",
+      "preflight_sha256": "04fe3032a6d6e544ea1ff8051cabca7bb73d6cf8eff432aed8ecd5adc16a9463",
+      "files": 58,
+      "listed_bytes": 529067834
+    },
+    {
+      "item_id": "S2B_36UXA_20180507_0_L1C",
+      "scene_id": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016",
+      "preflight_sha256": "ad9e5be837e85825c7deab9fee8ac470f618e1ea9d9ba764ebdfc2b7c98f140b",
+      "files": 58,
+      "listed_bytes": 552790691
+    },
+    {
+      "item_id": "S2A_36UXA_20180502_0_L1C",
+      "scene_id": "S2A_MSIL1C_20180502T083601_N0206_R064_T36UXA_20180502T122811",
+      "preflight_sha256": "9eee8d3f7a6307ebe7bbf3078be7a48d1fb19e969562d58eb0ae52f9c74455ca",
+      "files": 58,
+      "listed_bytes": 547155673
+    }
+  ],
+  "listed_bytes": 1629014198,
+  "disk_free_bytes": 932293316608,
+  "conservative_budget_bytes": 5539729772,
+  "network_requests": 0,
+  "native_requests_replayed": 12,
+  "satellite_pixel_reads": 0,
+  "labels_approved": 0,
+  "plan_sha256": "12b2307fa32f535d28fa8693302bbf85c24d4670b9955ea807067803396c5432"
+}

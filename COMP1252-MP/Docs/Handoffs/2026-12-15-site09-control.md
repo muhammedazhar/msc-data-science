@@ -35,3 +35,20 @@ order with the existing downloader. Stop at the metadata inventory
 before fixing any acquisition roster. No adaptive screening. Keep the
 V36 alternate square at row 2, column 46 and both June dates unchanged.
 Use the existing one-worker guard and disk reserve throughout.
+
+## Metadata search and replay complete
+
+The [search](../Reviews/ValidationSite09V38/search/plan.json) retained
+nine items. Besides the rejected 22 May, matches are 17 May (75.5614%
+catalogue cloud), 7 May (13.1948%) and 2 May (0%). The
+[offline replay](../Reviews/ValidationSite09V38/replay/inventory.json)
+reproduced the catalogue and all 12 native requests. Each date has 58
+assets, exact alignment and full coverage. The 5,539,729,772-byte
+staging budget including the 2 GiB reserve fits.
+
+For the next acquisition take all three verified rows in inventory order,
+1,629,014,198 bytes total. Keep every outcome. Use one guarded downloader
+at a time. For each new source check the same 256-pixel context on the
+unchanged V37 grid, then check 27 channels against 1 June only for
+clear baselines. Reuse the verified June observations. No model scoring,
+class approval or timing inference. Stop after this finite set.
