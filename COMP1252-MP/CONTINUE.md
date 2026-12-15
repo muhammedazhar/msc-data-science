@@ -5,7 +5,9 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Latest V37 site-09 Sentinel-2 acquisition, QA and feature result:
+Latest V38 migration and earlier-control search:
+**`Docs/Handoffs/2026-12-15-site09-control.md`**.
+Completed V37 site-09 Sentinel-2 acquisition, QA and feature result:
 **`Docs/Handoffs/2026-12-04-site09-stage2.md`**.
 Completed V36 candidate selection for Stage 2:
 **`Docs/Handoffs/2026-11-27-stage1-site15-follow-up.md`**.
@@ -69,10 +71,9 @@ Earlier handoffs (historical claims qualified by the review):
 `2026-11-17-validation-context.md`, and linked 16 November training/validation and
 15 November dataset/provenance handoffs under `Docs/Handoffs/`.
 
-Project root:
-`/Users/muhammedazhar/Developer/Learning/MSc-DataScience/COMP1252-MP`.
-Git root is its parent MSc-DataScience directory. Python:
-`/Users/muhammedazhar/.miniconda3/envs/COMP1252-MP/bin/python`.
+Run from the `COMP1252-MP` directory of the current checkout using
+`python` in the activated `COMP1252-MP` environment. Git root is its
+parent. Use the V38 migration adapter for historical product paths.
 
 The project locates forest loss and aims to estimate when it first becomes
 visible in Sentinel-2 images. Annotation image dates are not exact felling dates.

@@ -112,3 +112,11 @@ In the `earthaccess.search_data()` function, the count parameter specifies the m
 **Low Values**: Retrieve fewer files. Useful if you only need a small sample or if you want to limit the amount of data processed.
 
 **High Values**: Retrieve more files. Useful for getting a comprehensive dataset but might lead to larger downloads and more data to process.
+
+## Resuming after migration
+
+From `COMP1252-MP` in the activated project environment, use
+`python Solutions/verify_site09_migration.py --output Datasets/ValidationPilot/new-migration-check`
+with an unused output directory. This streams the V37 archive checksums
+and validates local product paths against the original receipts.
+See the [V38 handoff](Docs/Handoffs/2026-12-15-site09-control.md) for coverage.

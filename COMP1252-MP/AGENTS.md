@@ -10,3 +10,7 @@
   continuing, then the linked prior handoffs for provenance and frozen QA constraints.
 - Preserve the user's Mac capacity limits documented in that handoff. Use one
   low-priority worker for pixel/model processing and bounded smoke checks.
+- For V38 onwards read the latest handoff in CONTINUE.md first. Use the
+  current checkout and activated project Python. Resolve historical V37
+  product paths with `verify_site09_migration.local_product` in new work.
+  Leave archived paths and hash-pinned workers unchanged.

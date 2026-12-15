@@ -1,0 +1,41 @@
+{
+  "protocol_sha256": "23e52906582ec59999c6d0223684f6f80770c9ec9182d756bbf59a0e531e2c52",
+  "prior_fingerprints": 2494,
+  "annotation_sources": 4,
+  "phases_verified": [
+    "prepare",
+    "screen",
+    "verify-screen",
+    "features",
+    "verify-features"
+  ],
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "products": [
+    "Datasets/Sentinel-2/S2A_MSIL1C_20180522T083601_N0206_R064_T36UXA_20180522T105656",
+    "Datasets/Sentinel-2/S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+    "Datasets/Sentinel-2/S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649"
+  ],
+  "original_manifest_md5": 4753,
+  "published_sha256": 1218,
+  "verified_bytes": 47583263152,
+  "archived_cache_sha256": 26,
+  "worker_sha256": "425c8cd7aab72ca1921d83a45409bc14301f76301496abe46aa5d15df6e734ff",
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 137.9,
+    "worker_high_water_rss_mib": 155.39,
+    "minimum_available_gib_sampled": 3.34,
+    "elapsed_seconds": 75.54,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}
