@@ -1,6 +1,6 @@
 # COMP1832 - Programming Fundamentals Coursework
 
-The coursework is a portfolio of two tasks, one in Python and one in R. Both are written up in [Reports/Report.pdf](Reports/Report.pdf). The PDF is about 217 MB and is stored with Git LFS.
+The coursework is a portfolio of two tasks, one in Python and one in R. Both are written up in [Reports/Report.pdf](Reports/Report.pdf). The PDF is stored with Git LFS.
 
 ## Part 1: London Underground network in Python
 

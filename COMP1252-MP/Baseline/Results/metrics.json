@@ -1,0 +1,470 @@
+{
+ "samples": 442,
+ "location_groups": 76,
+ "clear_cut_parts": 901,
+ "labelled_hectares": 192.9,
+ "scored_area_km2": 41171,
+ "labelled_share_of_pixels": 4.7e-05,
+ "model": {
+  "pixels": {
+   "precision": 0.3233,
+   "recall": 0.1864,
+   "f1": 0.2365,
+   "iou": 0.1341,
+   "tp": 3596,
+   "fp": 7527,
+   "fn": 15696
+  },
+  "interval_95": {
+   "precision": [
+    0.2506,
+    0.3985
+   ],
+   "recall": [
+    0.1435,
+    0.233
+   ],
+   "f1": [
+    0.1909,
+    0.2851
+   ],
+   "iou": [
+    0.1055,
+    0.1662
+   ]
+  },
+  "pixels_near_clear_cuts": {
+   "precision": 0.6098,
+   "recall": 0.1864,
+   "f1": 0.2855,
+   "iou": 0.1665,
+   "tp": 3596,
+   "fp": 2301,
+   "fn": 15696
+  },
+  "clear_cuts": {
+   "all": {
+    "clear_cuts": 901,
+    "touched": 289,
+    "outlined": 183,
+    "touched_share": 0.3208,
+    "outlined_share": 0.2031
+   },
+   "under 0.1 ha": {
+    "clear_cuts": 364,
+    "touched": 66,
+    "outlined": 37,
+    "touched_share": 0.1813,
+    "outlined_share": 0.1016
+   },
+   "0.1 to 0.5 ha": {
+    "clear_cuts": 434,
+    "touched": 204,
+    "outlined": 137,
+    "touched_share": 0.47,
+    "outlined_share": 0.3157
+   },
+   "0.5 to 1 ha": {
+    "clear_cuts": 76,
+    "touched": 17,
+    "outlined": 7,
+    "touched_share": 0.2237,
+    "outlined_share": 0.0921
+   },
+   "over 1 ha": {
+    "clear_cuts": 27,
+    "touched": 2,
+    "outlined": 2,
+    "touched_share": 0.0741,
+    "outlined_share": 0.0741
+   }
+  },
+  "false_alarm_regions_per_100_km2": 0.9
+ },
+ "baseline": {
+  "pixels": {
+   "precision": 0.0004,
+   "recall": 0.0192,
+   "f1": 0.0008,
+   "iou": 0.0004,
+   "tp": 370,
+   "fp": 959906,
+   "fn": 18922
+  },
+  "pixels_near_clear_cuts": {
+   "precision": 0.0148,
+   "recall": 0.0192,
+   "f1": 0.0167,
+   "iou": 0.0084,
+   "tp": 370,
+   "fp": 24547,
+   "fn": 18922
+  },
+  "interval_95": {
+   "precision": [
+    0.0002,
+    0.0008
+   ],
+   "recall": [
+    0.0067,
+    0.0397
+   ],
+   "f1": [
+    0.0003,
+    0.0015
+   ],
+   "iou": [
+    0.0002,
+    0.0008
+   ]
+  },
+  "clear_cuts": {
+   "all": {
+    "clear_cuts": 901,
+    "touched": 55,
+    "outlined": 16,
+    "touched_share": 0.061,
+    "outlined_share": 0.0178
+   },
+   "under 0.1 ha": {
+    "clear_cuts": 364,
+    "touched": 10,
+    "outlined": 4,
+    "touched_share": 0.0275,
+    "outlined_share": 0.011
+   },
+   "0.1 to 0.5 ha": {
+    "clear_cuts": 434,
+    "touched": 42,
+    "outlined": 11,
+    "touched_share": 0.0968,
+    "outlined_share": 0.0253
+   },
+   "0.5 to 1 ha": {
+    "clear_cuts": 76,
+    "touched": 0,
+    "outlined": 0,
+    "touched_share": 0.0,
+    "outlined_share": 0.0
+   },
+   "over 1 ha": {
+    "clear_cuts": 27,
+    "touched": 3,
+    "outlined": 1,
+    "touched_share": 0.1111,
+    "outlined_share": 0.037
+   }
+  },
+  "false_alarm_regions_per_100_km2": 33.2
+ },
+ "by_fold": [
+  {
+   "fold": 0,
+   "samples": 135,
+   "threshold_probability": 0.9047,
+   "best_step": 2000,
+   "baseline_rule": {
+    "ndvi_before_at_least": 0.9,
+    "ndvi_drop_at_least": 0.925
+   },
+   "model": {
+    "precision": 0.3107,
+    "recall": 0.1593,
+    "f1": 0.2106,
+    "iou": 0.1177,
+    "tp": 1121,
+    "fp": 2487,
+    "fn": 5917
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "iou": 0.0,
+    "tp": 0,
+    "fp": 193,
+    "fn": 7038
+   }
+  },
+  {
+   "fold": 1,
+   "samples": 81,
+   "threshold_probability": 0.9526,
+   "best_step": 3000,
+   "baseline_rule": {
+    "ndvi_before_at_least": 0.9,
+    "ndvi_drop_at_least": 0.92
+   },
+   "model": {
+    "precision": 0.4337,
+    "recall": 0.2011,
+    "f1": 0.2747,
+    "iou": 0.1592,
+    "tp": 687,
+    "fp": 897,
+    "fn": 2730
+   },
+   "baseline": {
+    "precision": 0.0012,
+    "recall": 0.0006,
+    "f1": 0.0008,
+    "iou": 0.0004,
+    "tp": 2,
+    "fp": 1607,
+    "fn": 3415
+   }
+  },
+  {
+   "fold": 2,
+   "samples": 81,
+   "threshold_probability": 0.2942,
+   "best_step": 3000,
+   "baseline_rule": {
+    "ndvi_before_at_least": 0.9,
+    "ndvi_drop_at_least": 0.88
+   },
+   "model": {
+    "precision": 0.4185,
+    "recall": 0.2321,
+    "f1": 0.2986,
+    "iou": 0.1755,
+    "tp": 863,
+    "fp": 1199,
+    "fn": 2855
+   },
+   "baseline": {
+    "precision": 0.0016,
+    "recall": 0.0013,
+    "f1": 0.0015,
+    "iou": 0.0007,
+    "tp": 5,
+    "fp": 3068,
+    "fn": 3713
+   }
+  },
+  {
+   "fold": 3,
+   "samples": 88,
+   "threshold_probability": 0.7058,
+   "best_step": 3000,
+   "baseline_rule": {
+    "ndvi_before_at_least": 0.8,
+    "ndvi_drop_at_least": 0.315
+   },
+   "model": {
+    "precision": 0.5041,
+    "recall": 0.1891,
+    "f1": 0.2751,
+    "iou": 0.1595,
+    "tp": 616,
+    "fp": 606,
+    "fn": 2641
+   },
+   "baseline": {
+    "precision": 0.0004,
+    "recall": 0.0341,
+    "f1": 0.0009,
+    "iou": 0.0004,
+    "tp": 111,
+    "fp": 253196,
+    "fn": 3146
+   }
+  },
+  {
+   "fold": 4,
+   "samples": 57,
+   "threshold_probability": 0.6514,
+   "best_step": 2000,
+   "baseline_rule": {
+    "ndvi_before_at_least": 0.7,
+    "ndvi_drop_at_least": 0.205
+   },
+   "model": {
+    "precision": 0.1167,
+    "recall": 0.166,
+    "f1": 0.1371,
+    "iou": 0.0736,
+    "tp": 309,
+    "fp": 2338,
+    "fn": 1553
+   },
+   "baseline": {
+    "precision": 0.0004,
+    "recall": 0.1353,
+    "f1": 0.0007,
+    "iou": 0.0004,
+    "tp": 252,
+    "fp": 701842,
+    "fn": 1610
+   }
+  }
+ ],
+ "by_tile": {
+  "36UXA": {
+   "samples": 305,
+   "model": {
+    "precision": 0.3823,
+    "recall": 0.1981,
+    "f1": 0.261,
+    "iou": 0.1501,
+    "tp": 3032,
+    "fp": 4898,
+    "fn": 12273
+   },
+   "baseline": {
+    "precision": 0.0012,
+    "recall": 0.018,
+    "f1": 0.0022,
+    "iou": 0.0011,
+    "tp": 275,
+    "fp": 233046,
+    "fn": 15030
+   }
+  },
+  "36UYA": {
+   "samples": 137,
+   "model": {
+    "precision": 0.1766,
+    "recall": 0.1415,
+    "f1": 0.1571,
+    "iou": 0.0852,
+    "tp": 564,
+    "fp": 2629,
+    "fn": 3423
+   },
+   "baseline": {
+    "precision": 0.0001,
+    "recall": 0.0238,
+    "f1": 0.0003,
+    "iou": 0.0001,
+    "tp": 95,
+    "fp": 726860,
+    "fn": 3892
+   }
+  }
+ },
+ "by_season": {
+  "May to September": {
+   "samples": 364,
+   "model": {
+    "precision": 0.3875,
+    "recall": 0.2469,
+    "f1": 0.3016,
+    "iou": 0.1776,
+    "tp": 3477,
+    "fp": 5495,
+    "fn": 10608
+   },
+   "baseline": {
+    "precision": 0.0005,
+    "recall": 0.023,
+    "f1": 0.0009,
+    "iou": 0.0005,
+    "tp": 324,
+    "fp": 697434,
+    "fn": 13761
+   },
+   "clear_cuts": {
+    "all": {
+     "clear_cuts": 774,
+     "touched": 280,
+     "outlined": 180,
+     "touched_share": 0.3618,
+     "outlined_share": 0.2326
+    },
+    "under 0.1 ha": {
+     "clear_cuts": 332,
+     "touched": 66,
+     "outlined": 37,
+     "touched_share": 0.1988,
+     "outlined_share": 0.1114
+    },
+    "0.1 to 0.5 ha": {
+     "clear_cuts": 381,
+     "touched": 197,
+     "outlined": 134,
+     "touched_share": 0.5171,
+     "outlined_share": 0.3517
+    },
+    "0.5 to 1 ha": {
+     "clear_cuts": 47,
+     "touched": 15,
+     "outlined": 7,
+     "touched_share": 0.3191,
+     "outlined_share": 0.1489
+    },
+    "over 1 ha": {
+     "clear_cuts": 14,
+     "touched": 2,
+     "outlined": 2,
+     "touched_share": 0.1429,
+     "outlined_share": 0.1429
+    }
+   }
+  },
+  "October to April": {
+   "samples": 78,
+   "model": {
+    "precision": 0.0553,
+    "recall": 0.0229,
+    "f1": 0.0323,
+    "iou": 0.0164,
+    "tp": 119,
+    "fp": 2032,
+    "fn": 5088
+   },
+   "baseline": {
+    "precision": 0.0002,
+    "recall": 0.0088,
+    "f1": 0.0003,
+    "iou": 0.0002,
+    "tp": 46,
+    "fp": 262472,
+    "fn": 5161
+   },
+   "clear_cuts": {
+    "all": {
+     "clear_cuts": 127,
+     "touched": 9,
+     "outlined": 3,
+     "touched_share": 0.0709,
+     "outlined_share": 0.0236
+    },
+    "under 0.1 ha": {
+     "clear_cuts": 32,
+     "touched": 0,
+     "outlined": 0,
+     "touched_share": 0.0,
+     "outlined_share": 0.0
+    },
+    "0.1 to 0.5 ha": {
+     "clear_cuts": 53,
+     "touched": 7,
+     "outlined": 3,
+     "touched_share": 0.1321,
+     "outlined_share": 0.0566
+    },
+    "0.5 to 1 ha": {
+     "clear_cuts": 29,
+     "touched": 2,
+     "outlined": 0,
+     "touched_share": 0.069,
+     "outlined_share": 0.0
+    },
+    "over 1 ha": {
+     "clear_cuts": 13,
+     "touched": 0,
+     "outlined": 0,
+     "touched_share": 0.0,
+     "outlined_share": 0.0
+    }
+   }
+  }
+ },
+ "settings": {
+  "near_window_pixels": 128,
+  "detected_share": 0.5,
+  "min_false_alarm_pixels": 5,
+  "bootstrap_draws": 2000
+ }
+}

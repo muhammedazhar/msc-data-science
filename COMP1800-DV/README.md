@@ -19,11 +19,27 @@ The solution is one notebook, [Coursework/Solutions/Notebook.ipynb](Coursework/S
 
 Eight of the charts are saved as images in [Coursework/Plots](Coursework/Plots).
 
+The conclusions are collected in [Coursework/Reports/Findings.md](Coursework/Reports/Findings.md). That page was written in December 2026. Its numbers and three of its charts come from [Coursework/Solutions/findings.py](Coursework/Solutions/findings.py), which works from the data files alone, and it lists four places where it differs from the notebook.
+
+| Finding | Detail |
+| --- | --- |
+| Ten cinemas bring in 71% of the visits | The top four alone account for 43% |
+| Size and marketing go with volume | Seating capacity and marketing spend both correlate with total visits at about 0.9, and with each other at 0.7 |
+| The seasonal pattern is small | December is 2.6% above the annual average. The large swings in the monthly chart come from months having four or five weekly counts |
+| Six cinemas opened and two closed | Five of the six new cinemas now draw as many visitors a week as the established medium volume cinemas |
+
 ### Running it
 
 ```bash
 pip install -r Coursework/Docs/requirements.txt
 jupyter notebook Coursework/Solutions/Notebook.ipynb
+```
+
+The findings script needs only pandas, NumPy and Matplotlib:
+
+```bash
+cd Coursework/Solutions
+python findings.py
 ```
 
 The datasets are already in [Coursework/Datasets](Coursework/Datasets). The interactive charts need a running notebook, so they do not appear in the GitHub preview.

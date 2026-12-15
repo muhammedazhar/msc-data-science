@@ -1,0 +1,20 @@
+Labelled data
+  rule-labelled rows:   100 (50 clear, 50 not clear)
+  client-labelled rows: 9
+  the labelling rule agrees with the client on 5 of 9 rows
+
+Cross-validation on the 100 rule-labelled rows (5 folds, repeated 10 times)
+  model                                                train acc  test acc    std  macro F1
+  Majority class (baseline)                                0.500     0.500  0.000     0.333
+  TF-IDF + logistic regression                             1.000     0.605  0.092     0.599
+  GloVe mean vector + logistic regression                  1.000     0.769  0.089     0.766
+  GloVe mean vector + regularised logistic regression      0.910     0.779  0.087     0.777
+  Difficult-word ratio only (the rule's own input)         0.979     0.977  0.033     0.977
+
+Regularised GloVe model, out-of-fold predictions for the 100 rows (one pass of 5 folds)
+                             predicted clear  predicted not clear
+  actual clear_enough                     39                   11
+  actual not_clear_enough                 11                   39
+
+Regularised GloVe model trained on the 100 rule-labelled rows, tested on the client's own labels
+  correct on 5 of 9 rows

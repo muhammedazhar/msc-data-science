@@ -8,6 +8,36 @@
 **Module Leader:** Dr. Konstantinos Skindilias  
 **Module Instructor:** Dr. Richard Quibell  
 
+## Coursework
+
+The coursework fits ARIMA models in R to the daily S&P 500 index from January 2000 to December 2023, compares them, checks the assumptions behind them and forecasts from the selected model.
+
+| Step | Result |
+| --- | --- |
+| Stationarity | The price level has a unit root (ADF p = 0.835). The log series is stationary after one difference (p < 0.01) |
+| Model comparison | ARIMA(2,1,2) has the lowest AIC, BIC and in-sample error of the three models tried. The model picked by `auto.arima()`, ARIMA(1,2,0), has one-step errors 25% larger than repeating the previous day's value |
+| Residual checks | Little autocorrelation is left (Ljung-Box p = 0.067), but the residuals are not normal and their variance changes over time |
+| Out-of-sample error | An RMSE of 50.67 index points up to 12 days ahead with an expanding window. Cross-validation does not separate ARIMA(2,1,2) from ARIMA(1,1,1) |
+
+The write-up is [Coursework/Reports/Report.pdf](Coursework/Reports/Report.pdf), four pages built from [Report.tex](Coursework/Reports/Report.tex). It was written in December 2026 from the notebook's saved output, without re-running the code. Its last section lists where it differs from the commentary inside the notebook.
+
+| File | Contents |
+| --- | --- |
+| `Coursework/Solutions/Notebook.ipynb` | The coursework notebook in R, with its saved output. `Notebook.pdf` is an export of it |
+| `Coursework/Reports` | The report source, its figures and the built PDF |
+| `Coursework/Testing` | Earlier working notebooks and notes. `Testing.ipynb` saves the figures used in the report |
+
+### Running it
+
+The notebook needs R, the IRkernel and the packages listed in its first cell. [Docs/GUIDE.md](Docs/GUIDE.md) covers the setup. It downloads the index from Yahoo Finance each time it runs.
+
+The report builds with LaTeX:
+
+```bash
+cd Coursework/Reports
+latexmk -pdf Report.tex
+```
+
 ## Overview
 
 The *Statistical Methods for Time Series Analysis (STAT1050)* module provides foundational knowledge of statistical techniques to analyze time series data, crucial for computer science students. Time series data, characterized by observations recorded sequentially over time, introduces unique challenges in statistical modeling and inference. This module aims to equip students with the skills to apply various statistical techniques, model time-dependent data, and understand the implications of their analyses in fields such as quantitative finance and automated securities trading.

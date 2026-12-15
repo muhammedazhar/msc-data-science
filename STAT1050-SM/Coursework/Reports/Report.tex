@@ -20,22 +20,134 @@
 \renewcommand{\theHalgorithm}{\arabic{algorithm}}
 \usepackage{accessibility}
 \usepackage{Coursework}
+% The accessibility package turns PDF compression off, which made this file 46 MB.
+\pdfcompresslevel=9
 
 \begin{document}
 \cwtitle{STAT1050 - Statistical Methods for Time Series Analysis Coursework Report}
 \begin{cwauthorlist}
 \cwauthor{Azhar Muhammed - 001364857}
-\cwauthor{Word Count: }
+\cwauthor{Word Count: 1612}
 \end{cwauthorlist}
 
 \section{Data Retrieval and Preprocessing}
 
+\begin{figure}[b]
+    \begin{minipage}[t]{0.44\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{./Images/Plot1.png}
+        \caption{S\&P 500 adjusted close, 2000 to 2023. The dashed lines mark 15 September 2008 and 11 March 2020.}
+        \label{fig:series}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.53\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{./Images/Plot2.png}
+        \caption{ACF and PACF of the differenced log series.}
+        \label{fig:acf}
+    \end{minipage}
+\end{figure}
+
+The data are the daily values of the S\&P 500 index (ticker \texttt{\^{}GSPC}) from Yahoo Finance, retrieved in R with \texttt{getSymbols()} from the \texttt{quantmod} package \parencite{ryan2024quantmod}. The sample runs from 3 January 2000 to 29 December 2023 and holds 6,037 trading days. The analysis uses the adjusted close, which for an index is the same as the close.
+
+No values were missing, so the interpolation step written into the notebook never ran. The adjusted close ranges from 676.5 (March 2009) to 4,796.6 (January 2022), with a mean of 1,973.6 and a median of 1,457.3. The mean sits well above the median because of the long climb after 2013 (Figure~\ref{fig:series}).
+
+The interquartile-range rule flagged 43 observations, 0.71\% of the sample. With quartiles of 1,191.4 and 2,584.8 the upper fence is 4,674.9 and the lower fence is negative, so all 43 are simply the highest closes in the sample, from late 2021, early 2022 and December 2023. They are real prices and were kept. Two further checks raised warnings. One looks for gaps of more than three calendar days between observations, which every Monday holiday produces. The other looks for daily log returns above 10\% in size, which occurred in October 2008 and March 2020. Neither points to an error in the data.
+
 \section{Preliminary Analysis and Model Identification}
+
+An ARIMA$(p,d,q)$ model \parencite{box2015time} writes the series $X_t$ as
+\begin{equation}
+    \phi(B)(1-B)^d X_t = \theta(B)\epsilon_t ,
+\end{equation}
+where $B$ is the backshift operator, $\phi(B)$ and $\theta(B)$ are the autoregressive and moving-average polynomials of orders $p$ and $q$, and $\epsilon_t$ is white noise. The differenced series $(1-B)^d X_t$ has to be stationary.
+
+The Augmented Dickey-Fuller test \parencite{said1984testing} on the price level gave $p = 0.835$, so a unit root cannot be rejected. After a log transformation and one difference, which turns prices into daily log returns, the same test gave $p < 0.01$. One difference is therefore enough to remove the trend.
+
+Figure~\ref{fig:acf} shows the autocorrelation and partial autocorrelation of the log returns. With 6,036 observations the 95\% band sits at only $\pm 0.025$, so very small correlations cross it. The one clear spike in both plots is at lag 1, at about $-0.10$. A few others reach about $\pm 0.05$, for example lags 15, 16 and 34 of the PACF. Extending both plots to lag 100 showed no spike that repeats at a fixed interval, so there is no sign of seasonality. The dependence is weak and short-lived, which points to low autoregressive and moving-average orders after one difference. The plots do not single out one specification, so orders up to 2 were carried forward and compared in Section 3.
+
+As a second opinion, \texttt{auto.arima()} \parencite{hyndman2008automatic} was run on the price level. It chose ARIMA(1,2,0) with $\hat{\phi}_1 = -0.5575$ (standard error 0.0107) and $\hat{\sigma}^2 = 959.8$. The fit is poor. Its mean absolute scaled error on the training data is 1.25, which means its one-step errors are on average 25\% larger than those of a forecast that repeats the previous day's value, and its residuals keep a lag-1 autocorrelation of $-0.19$. A second difference over-differences this series.
+
+One limitation applies from here on. The stationarity evidence above is for the log series, but every model below was fitted to the price level, as \texttt{auto.arima()} was. The models therefore describe daily changes in index points, not log returns.
 
 \section{ARIMA Model Fitting and Comparison}
 
+Three models were fitted to the adjusted close: the automatic choice, ARIMA(1,2,0), and two models with a single difference, ARIMA(1,1,1) and ARIMA(2,1,2). Table~\ref{tab:models} gives their Akaike and Bayesian information criteria \parencite{akaike1974new, schwarz1978estimating}, in-sample root mean squared error (RMSE), residual variance and the cross-validated RMSE described in Section 5.
+
+\begin{table}[h]
+    \centering
+    \caption{Fit of the three candidate models. RMSE values are in index points.}
+    \label{tab:models}
+    \small
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        Model & AIC & BIC & RMSE & $\hat{\sigma}^2$ & CV RMSE \\
+        \midrule
+        ARIMA(1,2,0) & 58,571 & 58,584 & 31.0 & 960 & 108 \\
+        ARIMA(1,1,1) & 56,067 & 56,088 & 25.2 & 633 & 47.2 \\
+        ARIMA(2,1,2) & 55,940 & 55,974 & 24.9 & 619 & 47.2 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+ARIMA(2,1,2) has the lowest AIC, BIC and in-sample RMSE. Against ARIMA(1,1,1) its AIC is lower by 127 for two extra parameters, and BIC, which penalises parameters more heavily, agrees. The information criteria of ARIMA(1,2,0) are not strictly comparable with the other two, because a different order of differencing changes the data on which the likelihood is computed \parencite{hyndman2021forecasting}. Its RMSE is comparable, and at 31.0 it is clearly the worst of the three.
+
+\begin{figure}[t]
+    \begin{minipage}[b]{0.41\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{./Images/Plot4.png}
+        \caption{Residuals and their ACF for the three candidate models.}
+        \label{fig:residuals}
+    \end{minipage}\hfill
+    \begin{minipage}[b]{0.52\textwidth}
+        \centering
+        \includegraphics[width=0.66\linewidth]{./Images/Plot7.png}
+        \caption{Normal Q-Q plot of the ARIMA(2,1,2) residuals.}
+        \label{fig:qq}
+        \vspace{0.6em}
+        \includegraphics[width=\linewidth]{./Images/Plot8.png}
+        \caption{ARIMA(2,1,2) forecast for the 24 trading days after 29 December 2023, with 80\% and 95\% prediction intervals.}
+        \label{fig:forecast}
+    \end{minipage}
+\end{figure}
+
+The residual autocorrelations in Figure~\ref{fig:residuals} tell the same story. ARIMA(1,2,0) leaves large negative spikes at lags 1 and 2. ARIMA(1,1,1) removes those but leaves smaller spikes near lags 7 and 9. For ARIMA(2,1,2) almost every lag is inside the band.
+
+A seasonal model was also attempted by calling \texttt{auto.arima()} with seasonal terms allowed. It returned the same ARIMA(1,2,0), because a daily series with no declared period gives the search nothing seasonal to fit. No seasonal model therefore enters the comparison, which is consistent with the absence of seasonal spikes in Section 2.
+
+ARIMA(2,1,2) was selected for the diagnostics and the forecast.
+
 \section{Residual Diagnostics and Assumption Validation}
 
+ARIMA inference assumes that the residuals are uncorrelated, have constant variance and, for the prediction intervals, are normally distributed. The three assumptions fare differently.
+
+\textbf{Independence.} The Ljung-Box test \parencite{ljung1978measure} at lag 20 gave $Q = 30.18$ and $p = 0.067$, so independence is not rejected at the 5\% level. The margin is thin. The test was run on 20 degrees of freedom, without deducting the four estimated ARMA coefficients. On 16 degrees of freedom the same statistic gives $p = 0.017$. The remaining autocorrelation is small, as Figure~\ref{fig:residuals} shows, but it is not clearly absent.
+
+\textbf{Constant variance.} The residual series in Figure~\ref{fig:residuals} is quiet from 2003 to 2007 and bursts in late 2008, in March 2020, where the largest residual is about $-270$ points, and through 2022. This is volatility clustering. Because the model works on the price level, the residuals also grow with the index itself. The assumption fails.
+
+\textbf{Normality.} The Q-Q plot in Figure~\ref{fig:qq} bends away from the reference line in both tails. The residuals reach about $-270$ and $+195$, where the reference line through the quartiles stays within about $\pm 55$. The Shapiro-Wilk test \parencite{shapiro1965analysis} on a random sample of 5,000 residuals, the largest the R function accepts, gave $W = 0.856$ and $p < 2.2\times10^{-16}$. Normality is rejected.
+
+The consequence is practical. The model's prediction intervals assume normal errors of constant variance, so they are too wide in calm markets and too narrow in turbulent ones. The point forecasts are less affected.
+
 \section{Model Evaluation and Performance Comparison}
+
+In-sample fit favours the more flexible model by construction, so two out-of-sample checks were run.
+
+The first is the CV RMSE column of Table~\ref{tab:models}. The series was cut into ten consecutive blocks. Within each block \texttt{tsCV()} from the \texttt{forecast} package produced forecast errors for horizons of 1 to 10 days from every origin, and the block RMSEs were averaged. ARIMA(1,2,0) scored 108 points, more than twice the 47.2 of the other two. The check confirms that one difference is right. It does not separate ARIMA(1,1,1) from ARIMA(2,1,2), which tie at the printed precision.
+
+The second check is an expanding-window evaluation of ARIMA(2,1,2) on the whole series. Starting with one trading year of 252 days, the model was refitted at every origin and asked for the next 12 days. The RMSE over horizons of 1 to 12 days, averaged across ten stretches of the sample, was 50.67 points. That is about twice the one-step in-sample error of 24.9, which is the expected direction as the horizon lengthens.
+
+Figure~\ref{fig:forecast} shows the forecast from the end of the sample. The point forecast is flat at about the last close of 4,770, and after 24 trading days the 95\% interval spans roughly 4,540 to 5,000. The flatness is a property of the model: without a drift term the forecast of an ARIMA(2,1,2) settles to a constant within a few steps. In effect the model says that the best guess for the index over the next few weeks is its current level. That is close to what a random walk says, and the ARMA terms add only a small short-lag correction.
+
+\textbf{Limitations and further work.} The evaluation has no naive benchmark. The scaled error of the automatic model in Section 2 shows that an ARIMA model can lose to a random walk on this series, so a random walk with drift should be run through the same cross-validation before any claim of forecasting skill. Modelling the log of the index would make errors proportional to the level and line the models up with the identification in Section 2. The changing variance calls for a conditional variance model of the ARCH family \parencite{engle1982autoregressive, bollerslev1986generalized}. The number of cross-validation blocks was set from the number of processor cores on the machine, which ties the result to the hardware and should be a fixed number.
+
+\textbf{Conclusion.} Among the models tried, ARIMA(2,1,2) fits the S\&P 500 from 2000 to 2023 best: it has the lowest information criteria and in-sample error and leaves the least residual autocorrelation. Cross-validation supports a single difference but not the extra parameters over ARIMA(1,1,1). The residuals are neither normal nor of constant variance, so the forecast is usable as a central estimate and its intervals should be read with caution.
+
+\section*{About this report}
+
+This report was written in December 2026. Its source is the saved output of the coursework notebook, \texttt{Solutions/Notebook.ipynb}, which dates from December 2024. Until this version, the report file in the repository was an empty template. No code was re-run. Every number comes from the notebook's printed output or is read from its figures, apart from the fences in Section 1, the confidence band in Section 2 and the 16-degree-of-freedom $p$-value in Section 4, which are calculated from printed values. The months given for market events in Section 1 are from the public record.
+
+Where the commentary in the notebook disagrees with its own printed output, this report follows the output. The differences are that the commentary quotes Ljung-Box $p$-values of 0.45 and 0.47 where the output is 0.067; a Shapiro-Wilk $p$-value of 0.08 where the output is below $2.2\times10^{-16}$; and a cross-validated RMSE of 55.0 for ARIMA(2,1,2), described as the lowest, where the output is 47.2, tied with ARIMA(1,1,1). The commentary also describes the forecast as covering 12 months and trending upward, where the horizon is in trading days and the forecast is flat. The row labelled SARIMA in the notebook's results table repeats ARIMA(1,2,0), and the cross-validation figure beside it comes from a model with no differencing, so it is left out of Table~\ref{tab:models}. Figure~\ref{fig:forecast} was saved by \texttt{Testing/Testing.ipynb} with a 24-day horizon; the main notebook uses 12 days.
+
+\printbibliography
 
 \end{document}

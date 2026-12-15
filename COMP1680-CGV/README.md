@@ -49,7 +49,22 @@ cd Coursework/Solutions
 ./verify-threads.sh
 ```
 
-The `.txt` logs and the timing tables in the report come from the submitted version. They have not been measured again with the corrected code. The report explains the fault in its section "Correction of a Data Race".
+The `.txt` logs and the timing tables in the report come from the submitted version, measured on the University HPC system. The report explains the fault in its section "Correction of a Data Race".
+
+The corrected code was timed in December 2026 on a different machine with four cores, so the table stops at four threads. Each time is the best of three runs at `-O2`. These times should not be compared with the HPC timings in the report.
+
+| Grid | 1 thread | 2 threads | 4 threads | Speedup at 4 threads |
+| --- | ---: | ---: | ---: | ---: |
+| 150 by 150 | 0.921 s | 0.494 s | 0.322 s | 2.86 |
+| 200 by 200 | 2.605 s | 1.424 s | 0.876 s | 2.97 |
+| 250 by 250 | 5.623 s | 3.031 s | 1.676 s | 3.36 |
+
+[timings-corrected.txt](Coursework/Solutions/timings-corrected.txt) has all four optimisation levels, and `time-corrected.sh` repeats the measurement.
+
+```bash
+cd Coursework/Solutions
+./time-corrected.sh > timings-corrected.txt
+```
 
 ## Weekly labs
 

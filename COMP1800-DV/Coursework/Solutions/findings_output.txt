@@ -1,0 +1,101 @@
+
+== Data ==
+30 cinemas, 209 weekly counts from 2019-01-01 to 2022-12-27
+Total visits: 1,839,537
+
+== Volume groups (the notebook's rule: 33rd and 66th percentiles of total visits) ==
+Low up to 28,922 visits, Medium up to 61,590, High above
+     Age  Seats  Marketing  Overheads  Spend      Opened   Last week   Total  Weekly, open  Zero weeks  Throughout   Group
+Id
+YBS   36    332         35         56     19  2019-01-01  2022-12-27  221902        1061.7           0        True    High
+WVA   45    181         24         58     15  2019-01-01  2022-12-27  191783         917.6           0        True    High
+VJV   41    449         13         87     15  2019-01-01  2022-12-27  191476         916.2           0        True    High
+VPG   36    261          8         97     15  2019-01-01  2022-12-27  187858         898.8           0        True    High
+WBK   36    128         11         76     11  2019-01-01  2022-12-27  102793         491.8           0        True    High
+TJN   30    255         13         81     13  2019-01-01  2022-12-27   98587         471.7           0        True    High
+TPY   26    222          6         78     10  2019-01-01  2022-12-27   91155         436.1           0        True    High
+UVQ   41    169         11         81     20  2019-01-01  2022-12-27   79766         381.7           0        True    High
+UDD   27    163          5         65     15  2019-01-01  2022-12-27   73168         350.1           0        True    High
+SJE   39    157          6         19     23  2019-01-01  2022-12-27   64466         308.4           0        True    High
+RPQ   26    100          7         79     13  2019-01-01  2022-12-27   61122         292.4           0        True  Medium
+TVJ   44     79          8         84     25  2019-01-01  2022-12-27   57284         274.1           0        True  Medium
+ACQ   26     68          3         98      8  2019-01-01  2022-12-27   37303         178.5           0        True  Medium
+WQW   44     55          2         99     13  2019-01-01  2022-12-27   36578         175.0           0        True  Medium
+XWO   38     97          6         90     13  2019-01-01  2022-12-27   35564         170.2           0        True  Medium
+XEZ   31    111          3         88     17  2019-01-01  2022-12-27   34487         165.0           0        True  Medium
+YKT   28    111          5         86     15  2019-01-01  2022-12-27   33747         161.5           0        True  Medium
+JJQ   37    105          3         17     14  2019-01-01  2022-12-27   31346         150.0           0        True  Medium
+XQE   27     36          4         66     12  2019-01-01  2022-12-27   31295         149.7           0        True  Medium
+ZWY   42     50          2         35     17  2019-01-01  2022-12-27   29609         141.7           0        True  Medium
+YCI   45     47          5         23     25  2019-01-01  2022-12-27   28012         134.0           0        True     Low
+WKL   43     58          5         62     21  2019-01-01  2022-12-27   24861         119.0           0        True     Low
+BWF   29     30          2         22     13  2019-01-01  2020-12-29   19756         188.2           0       False     Low
+ZQL   41     30          2         93     22  2019-01-01  2020-12-29   12908         122.9           0       False     Low
+AKA   26     43          2         13     12  2020-01-07  2022-12-20   12758          82.3          29       False     Low
+BQV   33     36          2         69     21  2020-01-07  2022-12-27   12729          81.6          27       False     Low
+BKK   39     30          2         47     24  2021-01-05  2022-12-27   12539         120.6           0       False     Low
+CCX   38     30          2         18     19  2021-01-05  2022-12-27   11936         114.8          12       False     Low
+SDT   33     30          1         63     21  2022-01-11  2022-12-27    6972         136.7           2       False     Low
+CWN   33     30          1         62      9  2022-01-11  2022-12-27    5777         113.3           5       False     Low
+
+== Group summary ==
+        Cinemas   Visits  Seats  Marketing  Overheads  Spend  Open_throughout  Share of visits %
+Group
+Low          10   148248   36.4        2.4       47.2   18.7                2                8.1
+Medium       10   388335   81.2        4.3       74.2   14.7               10               21.1
+High         10  1302954  231.7       13.2       69.8   15.6               10               70.8
+Top four cinemas: 43.1% of all visits
+Medium cinemas open throughout: 142 to 292 visitors a week
+
+== Correlations (Pearson) ==
+            Age  Seats  Marketing  Overheads  Spend  Total
+Age        1.00   0.04       0.20      -0.07   0.60   0.16
+Seats      0.04   1.00       0.70       0.29  -0.14   0.89
+Marketing  0.20   0.70       1.00       0.12   0.02   0.86
+Overheads -0.07   0.29       0.12       1.00  -0.23   0.26
+Spend      0.60  -0.14       0.02      -0.23   1.00  -0.11
+Total      0.16   0.89       0.86       0.26  -0.11   1.00
+
+== Marketing spend outliers ==
+Above Q3 + 1.5 IQR: ['WVA', 'YBS']
+z-score above 3: ['YBS']
+Weekly visitors per seat, highest five: {'BWF': 6.3, 'WVA': 5.1, 'SDT': 4.6, 'XQE': 4.2, 'ZQL': 4.1}
+
+== Seasonality and trend ==
+Monthly totals by number of weekly counts in the month:
+   count     mean    min    max
+4     31  35222.0  33476  39559
+5     17  43980.0  42601  47873
+Correlation of monthly total with weeks in month: 0.95
+Calendar month index, 22 cinemas open throughout (annual average = 100):
+{1: 101.9, 2: 101.4, 3: 100.2, 4: 98.3, 5: 98.8, 6: 98.9, 7: 99.1, 8: 98.4, 9: 99.2, 10: 100.2, 11: 101.0, 12: 102.6}
+Weekly total by year, all cinemas: {2019: 8625.0, 2020: 8731.0, 2021: 8631.0, 2022: 9223.0}
+Weekly total by year, open throughout: {2019: 8318.0, 2020: 8316.0, 2021: 8351.0, 2022: 8397.0}
+
+== Openings and closures ==
+AKA opened 2020-01-07: first 13 weeks 77 a week, last 13 weeks 90, zero weeks 29 of 156
+BQV opened 2020-01-07: first 13 weeks 39 a week, last 13 weeks 152, zero weeks 27 of 156
+CCX opened 2021-01-05: first 13 weeks 38 a week, last 13 weeks 236, zero weeks 12 of 104
+BKK opened 2021-01-05: first 13 weeks 22 a week, last 13 weeks 218, zero weeks 0 of 104
+SDT opened 2022-01-11: first 13 weeks 41 a week, last 13 weeks 238, zero weeks 2 of 51
+CWN opened 2022-01-11: first 13 weeks 43 a week, last 13 weeks 197, zero weeks 5 of 51
+AKA last week with visitors 2022-12-20: last 13 weeks 93 a week, before that 81
+ZQL last week with visitors 2020-12-29: last 13 weeks 128 a week, before that 122
+BWF last week with visitors 2020-12-29: last 13 weeks 189 a week, before that 188
+
+== Unusual weeks in the cinemas open throughout ==
+Weeks more than 2 standard deviations from a cinema's mean: 4.2%
+More than 3: 16 of 4598
+  RPQ 2020-02-18: 478 visitors against a mean of 292
+  XWO 2021-03-02: 120 visitors against a mean of 170
+  YCI 2019-05-28: 115 visitors against a mean of 134
+  SJE 2022-12-06: 356 visitors against a mean of 308
+  JJQ 2021-02-16: 124 visitors against a mean of 150
+
+== Checks on two charts in the notebook ==
+Pair plot of 'high volume' cinemas: labels match the cinema for 11 of 30
+  cinemas it plots: ['BQV', 'BWF', 'CWN', 'TPY', 'UVQ', 'WBK', 'XEZ', 'XWO', 'YKT', 'ZQL']
+Anomaly chart for CCX: 12 weeks flagged, 2022-06-21 to 2022-12-13, all at 232 visitors or more
+
+== Charts ==
+Wrote Findings-1.png, Findings-2.png and Findings-3.png to Reports/Images

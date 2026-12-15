@@ -1,0 +1,60 @@
+{
+ "fold": 1,
+ "steps": 3000,
+ "batch": 16,
+ "crop": 128,
+ "parameters": 486247,
+ "train_samples": 280,
+ "validation_samples": 81,
+ "test_samples": 81,
+ "best_step": 3000,
+ "threshold_level": 152,
+ "threshold_probability": 0.9526,
+ "validation_f1": 0.2806,
+ "seconds": 777,
+ "torch": "2.15.0+cu132",
+ "log": [
+  {
+   "step": 500,
+   "train_loss": 1.3464,
+   "validation_f1": 0.0008,
+   "mined_false_alarms": 0,
+   "seconds": 108
+  },
+  {
+   "step": 1000,
+   "train_loss": 0.987,
+   "validation_f1": 0.036,
+   "mined_false_alarms": 689,
+   "seconds": 227
+  },
+  {
+   "step": 1500,
+   "train_loss": 0.8691,
+   "validation_f1": 0.25,
+   "mined_false_alarms": 1952,
+   "seconds": 349
+  },
+  {
+   "step": 2000,
+   "train_loss": 0.759,
+   "validation_f1": 0.2008,
+   "mined_false_alarms": 1717,
+   "seconds": 476
+  },
+  {
+   "step": 2500,
+   "train_loss": 0.721,
+   "validation_f1": 0.2989,
+   "mined_false_alarms": 1168,
+   "seconds": 603
+  },
+  {
+   "step": 3000,
+   "train_loss": 0.6821,
+   "validation_f1": 0.3148,
+   "mined_false_alarms": 1466,
+   "seconds": 731
+  }
+ ]
+}

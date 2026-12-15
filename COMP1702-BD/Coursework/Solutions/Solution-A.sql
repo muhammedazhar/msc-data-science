@@ -1,3 +1,11 @@
+-- Task A: a small retail data warehouse in Hive, with ten queries.
+--
+-- The CSV files must be in the user's Hadoop home folder before this runs:
+--     hdfs dfs -put Customers.csv Products.csv Sales.csv
+--
+-- Each CSV file starts with a header row. The tables skip it, so that the
+-- column names are not loaded as a row of data.
+
 CREATE DATABASE IF NOT EXISTS `Task_A`;
 
 USE `Task_A`;
@@ -10,7 +18,8 @@ CREATE TABLE Customers (
     Age INT,
     Email STRING,
     JoinDate DATE
-) ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE;
+) ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE
+TBLPROPERTIES ("skip.header.line.count"="1");
 
 LOAD DATA INPATH 'Customers.csv' OVERWRITE INTO TABLE Customers;
 
@@ -21,7 +30,8 @@ CREATE TABLE Products (
     Price DECIMAL(10,2),
     Category STRING,
     SupplierID INT
-) ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE;
+) ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE
+TBLPROPERTIES ("skip.header.line.count"="1");
 
 LOAD DATA INPATH 'Products.csv' OVERWRITE INTO TABLE Products;
 
@@ -32,7 +42,8 @@ CREATE TABLE Sales (
     CustomerID INT,
     Quantity INT,
     SaleDate DATE
-) ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE;
+) ROW FORMAT DELIMITED FIELDS TERMINATED BY ',' STORED AS TEXTFILE
+TBLPROPERTIES ("skip.header.line.count"="1");
 
 LOAD DATA INPATH 'Sales.csv' OVERWRITE INTO TABLE Sales;
 
