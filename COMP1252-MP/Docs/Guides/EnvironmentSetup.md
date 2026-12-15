@@ -15,18 +15,30 @@ conda activate COMP1252-MP
 
 ## 3. Install the required packages
 
-To install the required packages, navigate to `Docs/` directory run the following command:
+From the `COMP1252-MP` directory, use the activated environment's Python:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r Docs/requirements.txt
+python -m pip check
+python - <<'PY'
+import rasterio
+with rasterio.Env() as env:
+    assert 'JP2OpenJPEG' in env.drivers(), 'Missing Sentinel-2 JPEG 2000 driver'
+    print('Rasterio', rasterio.__version__, 'GDAL', rasterio.__gdal_version__)
+PY
 ```
 
-## 4. Install the required Jupyter GPU Kernel
+The project uses the GDAL runtime bundled with the Rasterio wheel. Installing
+the separate GDAL Python bindings can trigger a source build that requires
+`gdal-config`. The pinned numerical and geospatial versions preserve the
+saved pixel quality policy.
+
+## 4. Register the Jupyter kernel for notebook use
 
 To install the required Jupyter GPU Kernel, run the following command:
 
 ```bash
-python -m ipykernel install --user --name=COMP1252-MP --display-name "COMP1252-MP(GPU)"
+python -m ipykernel install --user --name=COMP1252-MP --display-name "COMP1252-MP"
 ```
 
 The confirm the installation of the Jupyter Kernel, check the available kernels in the Jupyter Notebook kernel selection menu or by running the following command:
