@@ -125,3 +125,9 @@ The V38 search uses `Solutions/search_site09_control.py` and the existing
 downloader's preflight command. From the module root replay the saved
 catalogue and native reports offline with
 `python Solutions/verify_site09_control_search.py --output Datasets/ValidationPilot/new-control-replay`.
+
+`Solutions/run_site09_controls.py` uses the prepared May sources and
+verified V37 June archives. The modes are `prepare`, `screen`, `features`
+and `verify`. Keep completed outputs. For a separate offline replay from
+the module root after feature extraction use
+`python Solutions/run_site09_controls.py --mode verify --output Datasets/ValidationPilot/new-baseline-replay`.

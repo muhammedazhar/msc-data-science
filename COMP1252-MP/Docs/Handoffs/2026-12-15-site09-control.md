@@ -52,3 +52,15 @@ at a time. For each new source check the same 256-pixel context on the
 unchanged V37 grid, then check 27 channels against 1 June only for
 clear baselines. Reuse the verified June observations. No model scoring,
 class approval or timing inference. Stop after this finite set.
+
+## Three sources published and verified
+
+All 174 native files were transferred serially and rechecked against
+provider MD5, size and archived SHA-256. The
+[portable receipts and baseline identities](../Reviews/ValidationSite09V38/prepare/prepare.json)
+pin each source, the exact June comparison and unchanged control before
+pixel work. The original download reports with absolute paths remain
+local in `ValidationSite09V38/publication`. The guarded preparation peaked
+at 170.27 MiB. Next run screen, features and verify in sequence. Use
+the frozen V37 QA policy, 33 maximum new QA band windows and 14 feature
+windows per clear baseline. Stage 3 remains pending.

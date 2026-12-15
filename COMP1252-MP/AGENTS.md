@@ -15,3 +15,4 @@
   product paths with `verify_site09_migration.local_product` in new work.
   Leave archived paths and hash-pinned workers unchanged.
 - Use the V38 offline control search replay to check the fixed May inventory.
+- Retain local V38 publication reports and the portable prepare archive. Use a fresh directory for verification.
