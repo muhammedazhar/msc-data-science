@@ -131,3 +131,5 @@ verified V37 June archives. The modes are `prepare`, `screen`, `features`
 and `verify`. Keep completed outputs. For a separate offline replay from
 the module root after feature extraction use
 `python Solutions/run_site09_controls.py --mode verify --output Datasets/ValidationPilot/new-baseline-replay`.
+
+For macOS cloud screening see the [OpenMP setup](Docs/Guides/EnvironmentSetup.md#macos-cloud-qa-runtime).

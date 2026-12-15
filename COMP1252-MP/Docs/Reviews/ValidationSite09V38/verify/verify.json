@@ -1,0 +1,12 @@
+{
+  "verified_features_sha256": "189d066face274fd6c0f7783c0ab566c42f4172c44247ec21b33d7431836959c",
+  "qa_observations_replayed": 3,
+  "feature_baselines_replayed": 2,
+  "source_windows": 0,
+  "ready_for_review": [
+    "2018-05-07",
+    "2018-05-02"
+  ],
+  "validation_eligible": false,
+  "labels_approved": 0
+}

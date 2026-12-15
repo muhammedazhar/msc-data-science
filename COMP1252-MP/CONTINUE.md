@@ -289,3 +289,7 @@ and full cache collection remain local; code and bounded evidence are on GitHub.
 V38 verified the migrated archive and replayed the site-09 metadata search.
 The fixed follow-up dates are 17, 7 and 2 May 2018. See the latest handoff
 for the preflight inventory and guard limits.
+
+V38 complete. Both 7 May and 2 May passed full control QA and 27-channel
+replay against 1 June. The 17 and 22 May rejections remain. Next is
+model-blind Stage 3 review on this one exposed group. No classes approved.

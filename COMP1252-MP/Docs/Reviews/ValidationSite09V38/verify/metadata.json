@@ -1,0 +1,27 @@
+{
+  "mode": "verify",
+  "worker_sha256": "389232c4eb06bacdaf6e554f41d7841bf7cb4e2ffe1cd65c6c649ce7a0430e48",
+  "artifact_sha256": {
+    "verify.json": "637747d3edb65764dfc60d3275b1ad2c22deb70b90f9147c46c88421ec003a15"
+  },
+  "forest_model_executions": 0,
+  "labels_approved": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 161.7,
+    "worker_high_water_rss_mib": 161.81,
+    "minimum_available_gib_sampled": 4.5,
+    "elapsed_seconds": 1.8,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

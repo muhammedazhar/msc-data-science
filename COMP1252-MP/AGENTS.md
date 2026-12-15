@@ -16,3 +16,4 @@
   Leave archived paths and hash-pinned workers unchanged.
 - Use the V38 offline control search replay to check the fixed May inventory.
 - Retain local V38 publication reports and the portable prepare archive. Use a fresh directory for verification.
+- On macOS check the OpenMP dependency in the environment guide before live cloud QA.

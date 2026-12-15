@@ -64,3 +64,35 @@ local in `ValidationSite09V38/publication`. The guarded preparation peaked
 at 170.27 MiB. Next run screen, features and verify in sequence. Use
 the frozen V37 QA policy, 33 maximum new QA band windows and 14 feature
 windows per clear baseline. Stage 3 remains pending.
+
+## V38 complete. Two earlier observations pass
+
+The [screen](../Reviews/ValidationSite09V38/screen/screen.json)
+used three new cache observations and 33 band windows. All 256 control
+context pixels were cloud flagged on 17 May and 204 also had suspected
+haze. Both 7 and 2 May had zero unusable context pixels. The V37
+22 May exclusion remains in force.
+
+Both the 25-day and 30-day [control baselines](../Reviews/ValidationSite09V38/features/features.json)
+ending 1 June have 27 finite channels at all 4,096 pixels. All shared
+1 June inputs match the frozen June tensor. The [offline replay](../Reviews/ValidationSite09V38/verify/verify.json)
+verified all three observations, both tensors and the omission of 17 May
+without reading original pixels. These are two views of one control
+in one exposed group. They supply no independent validation labels.
+
+On this Mac the first cloud reader import stopped before pixel work
+because LightGBM lacked OpenMP. Homebrew libomp 23.1.7 resolved it
+without changing the pinned QA policy or Python packages. The Shapely
+distance warning recurred. A guarded cross-check found all 4,001
+distances finite, minimum 118.97 m. The full control context buffered by
+20 m was disjoint from every projected geometry. The
+[final checks](../Reviews/ValidationSite09V38/result.json) include 396
+passing tests. QA peaked at 284.55 MiB. Checkpoint 1664, threshold 0.5,
+the split, masks and training sources are unchanged.
+
+Next prepare a model-blind Stage 3 review of the fixed June target
+and the same alternate control on both clear May dates and the two
+June dates. Retain all failed baselines and the V36 independent views.
+Check earlier forest, later opening, persistence and control stability.
+Class approval and a label lock must precede scoring. Zero labels are
+approved and no first-visible interval or accuracy is established.

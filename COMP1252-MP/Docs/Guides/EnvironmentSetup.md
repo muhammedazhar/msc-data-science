@@ -49,3 +49,11 @@ jupyter kernelspec list
 
 Alternatively, you can also run the [`kernel_check.py`](../../Solutions/kernel_check.py) script to check the installation of the Jupyter Kernel.
 Look at the top-right corner of the notebook interface. The name of the currently selected kernel is displayed there.
+
+## macOS cloud QA runtime
+
+LightGBM needs the OpenMP runtime for the frozen cloud classifier. If
+the loader reports missing `libomp.dylib`, run `brew install libomp`
+from the project directory. A passing unit suite alone does not exercise
+this native import. Check it in the project environment with
+`OMP_NUM_THREADS=1 python -c "from s2cloudless import S2PixelCloudDetector"`.

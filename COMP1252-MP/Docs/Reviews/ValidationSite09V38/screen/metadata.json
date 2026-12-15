@@ -1,0 +1,30 @@
+{
+  "mode": "screen",
+  "worker_sha256": "389232c4eb06bacdaf6e554f41d7841bf7cb4e2ffe1cd65c6c649ce7a0430e48",
+  "artifact_sha256": {
+    "cache_evidence/11015117f37f2c959e1e518d88d696c6b1f911771355c160087c69cbb39ef3a5.npz": "520b21c18d13c5dec78a46d4865a00e87d76262070ff9ca34ba0929c2a17a329",
+    "cache_evidence/72bef3f2f0e6e581aa6476ecfcab89e47310eb3fb2ade8122e5c01e1bba7979b.npz": "9907a85ded9e8a55e47c0c14d3f27f5a3a7888146a69646df62a0c18b163203c",
+    "cache_evidence/a8aab152aff89500221b1f400a0339d4d90d6cd781d297fa9d3a5c041d6a1a8f.npz": "b165468f0a44b95e93eb4cc81032c8a3fd0322a3daffd50ca65728a77ab829d3",
+    "screen.json": "cd24fac70ab1a3345f73f746e2f757e550fd7a500eeb57a9d25cd01f468aca0d"
+  },
+  "forest_model_executions": 0,
+  "labels_approved": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 284.5,
+    "worker_high_water_rss_mib": 284.55,
+    "minimum_available_gib_sampled": 4.52,
+    "elapsed_seconds": 10.43,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

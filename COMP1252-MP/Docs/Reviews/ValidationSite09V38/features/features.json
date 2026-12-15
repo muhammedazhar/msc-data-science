@@ -1,0 +1,165 @@
+{
+  "baselines": {
+    "2018-05-07": {
+      "metrics": {
+        "pre_date": "2018-05-07",
+        "post_date": "2018-06-01",
+        "pre_scene_id": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016",
+        "post_scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+        "feature_values_sha256": "a7838b3b6ed03e98e698eca0801eddc32aefede8d18f01112a639c15cd62ca76",
+        "feature_valid_sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9",
+        "finite_crop_pixels": 4096,
+        "contexts": {
+          "control": {
+            "roi_pixels": 144,
+            "context_pixels": 256,
+            "full_context_inside_grid": true,
+            "dates": {
+              "pre": {
+                "roi_unusable_pixels": 0,
+                "context_unusable_pixels": 0,
+                "context_components": {
+                  "cloud": 0,
+                  "cloud_buffer": 0,
+                  "shadow_risk": 0,
+                  "haze_risk": 0,
+                  "invalid": 0
+                }
+              },
+              "post": {
+                "roi_unusable_pixels": 0,
+                "context_unusable_pixels": 0,
+                "context_components": {
+                  "cloud": 0,
+                  "cloud_buffer": 0,
+                  "shadow_risk": 0,
+                  "haze_risk": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "invalid_or_nonfinite_context_pixels": 0,
+            "context_clear": true,
+            "nonfinite_by_channel": {
+              "pre_B02": 0,
+              "pre_B03": 0,
+              "pre_B04": 0,
+              "pre_B08": 0,
+              "pre_B8A": 0,
+              "pre_B11": 0,
+              "pre_B12": 0,
+              "pre_NDVI": 0,
+              "pre_NDMI": 0,
+              "post_B02": 0,
+              "post_B03": 0,
+              "post_B04": 0,
+              "post_B08": 0,
+              "post_B8A": 0,
+              "post_B11": 0,
+              "post_B12": 0,
+              "post_NDVI": 0,
+              "post_NDMI": 0,
+              "difference_B02": 0,
+              "difference_B03": 0,
+              "difference_B04": 0,
+              "difference_B08": 0,
+              "difference_B8A": 0,
+              "difference_B11": 0,
+              "difference_B12": 0,
+              "difference_NDVI": 0,
+              "difference_NDMI": 0
+            }
+          }
+        },
+        "channels_checked": 27
+      },
+      "tensor_sha256": "fd4141a761cb0c99c6d8e0dde7f5c9d34a06088455a0dd52261a8980c9b86f4f",
+      "inputs_ready": true,
+      "common_pixels": 4096
+    },
+    "2018-05-02": {
+      "metrics": {
+        "pre_date": "2018-05-02",
+        "post_date": "2018-06-01",
+        "pre_scene_id": "S2A_MSIL1C_20180502T083601_N0206_R064_T36UXA_20180502T122811",
+        "post_scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+        "feature_values_sha256": "6ff7bf3efde8b0e499fdf3d329148f81d6a7d0a65ac1283a8882c9b625cc9306",
+        "feature_valid_sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9",
+        "finite_crop_pixels": 4096,
+        "contexts": {
+          "control": {
+            "roi_pixels": 144,
+            "context_pixels": 256,
+            "full_context_inside_grid": true,
+            "dates": {
+              "pre": {
+                "roi_unusable_pixels": 0,
+                "context_unusable_pixels": 0,
+                "context_components": {
+                  "cloud": 0,
+                  "cloud_buffer": 0,
+                  "shadow_risk": 0,
+                  "haze_risk": 0,
+                  "invalid": 0
+                }
+              },
+              "post": {
+                "roi_unusable_pixels": 0,
+                "context_unusable_pixels": 0,
+                "context_components": {
+                  "cloud": 0,
+                  "cloud_buffer": 0,
+                  "shadow_risk": 0,
+                  "haze_risk": 0,
+                  "invalid": 0
+                }
+              }
+            },
+            "invalid_or_nonfinite_context_pixels": 0,
+            "context_clear": true,
+            "nonfinite_by_channel": {
+              "pre_B02": 0,
+              "pre_B03": 0,
+              "pre_B04": 0,
+              "pre_B08": 0,
+              "pre_B8A": 0,
+              "pre_B11": 0,
+              "pre_B12": 0,
+              "pre_NDVI": 0,
+              "pre_NDMI": 0,
+              "post_B02": 0,
+              "post_B03": 0,
+              "post_B04": 0,
+              "post_B08": 0,
+              "post_B8A": 0,
+              "post_B11": 0,
+              "post_B12": 0,
+              "post_NDVI": 0,
+              "post_NDMI": 0,
+              "difference_B02": 0,
+              "difference_B03": 0,
+              "difference_B04": 0,
+              "difference_B08": 0,
+              "difference_B8A": 0,
+              "difference_B11": 0,
+              "difference_B12": 0,
+              "difference_NDVI": 0,
+              "difference_NDMI": 0
+            }
+          }
+        },
+        "channels_checked": 27
+      },
+      "tensor_sha256": "410b796b1872a59711c90ed74f09544a354a116d5d17b77f59e7dcba19984877",
+      "inputs_ready": true,
+      "common_pixels": 4096
+    }
+  },
+  "omitted_for_qa": [
+    "2018-05-17"
+  ],
+  "qa_sha256": "73bcd1d3d94c524844eb5e1eed789e781326f17210c6809ad0c9ed74ec2b4d90",
+  "labels_approved": 0,
+  "first_visible_interval": null,
+  "forest_model_executions": 0
+}

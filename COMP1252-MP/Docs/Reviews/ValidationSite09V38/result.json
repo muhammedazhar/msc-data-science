@@ -1,0 +1,86 @@
+{
+  "site": "site-09",
+  "positive_pair": [
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "target_pair_id": "derived-site09-66a58879a1929d691a75",
+  "retained_cloud_rejection": "2018-05-22",
+  "control_context_unusable_pixels": {
+    "2018-05-17": 256,
+    "2018-05-07": 0,
+    "2018-05-02": 0
+  },
+  "replay": {
+    "verified_features_sha256": "189d066face274fd6c0f7783c0ab566c42f4172c44247ec21b33d7431836959c",
+    "qa_observations_replayed": 3,
+    "feature_baselines_replayed": 2,
+    "source_windows": 0,
+    "ready_for_review": [
+      "2018-05-07",
+      "2018-05-02"
+    ],
+    "validation_eligible": false,
+    "labels_approved": 0
+  },
+  "first_visible_interval": null,
+  "regression": {
+    "tests_run": 396,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "resources": {
+      "logical_cpu_count": 10,
+      "machine_ram_gib": 16.0,
+      "worker_peak_rss_mib_sampled": 390.7,
+      "worker_high_water_rss_mib": 391.05,
+      "minimum_available_gib_sampled": 4.49,
+      "elapsed_seconds": 4.61,
+      "worker_limit_mib": 512,
+      "minimum_available_gib_limit": 1.5,
+      "runtime_limit_seconds": 120,
+      "workers": 1,
+      "native_thread_limit": 1,
+      "nice_increment": 10,
+      "gdal_cache_mib": 16,
+      "warp_memory_mib": 0,
+      "gpu_used": false,
+      "monitor_interval_seconds": 0.25
+    },
+    "log_sha256": "a2667312c36d4bbf72dffb9231b5ef45a5a4f1a95a5041d820e06091029017f2"
+  },
+  "control_exclusion_check": {
+    "count": 4001,
+    "min_metres": 118.96955689396951,
+    "all_finite": true,
+    "buffer_disjoint": true,
+    "resources": {
+      "logical_cpu_count": 10,
+      "machine_ram_gib": 16.0,
+      "worker_peak_rss_mib_sampled": 117.9,
+      "worker_high_water_rss_mib": 119.328125,
+      "minimum_available_gib_sampled": 4.55,
+      "elapsed_seconds": 0.77,
+      "worker_limit_mib": 512,
+      "minimum_available_gib_limit": 1.5,
+      "runtime_limit_seconds": 300,
+      "workers": 1,
+      "native_thread_limit": 1,
+      "nice_increment": 10,
+      "gdal_cache_mib": 32,
+      "warp_memory_mib": 16,
+      "gpu_used": false,
+      "monitor_interval_seconds": 0.25
+    }
+  },
+  "archive_pins": {
+    "migration": "259f39e8266ea92ae83cdbf8c5af0c041af77ebc8f0ffb253a5ea62bf3468037",
+    "search": "d9e84f90f1e1afeb0ead52748b55f06d53f1a3bd19580927888c84e7083c96d9",
+    "replay": "98a0e6e4528382796cded72cb5cdcd6ae4266dda6f7ed4bed291f2a1f53b9541",
+    "prepare": "b28fc92cf7f0427a27ae2ab4c02221efe27b7212c57e00cb179cd0dd46670f46",
+    "screen": "73bcd1d3d94c524844eb5e1eed789e781326f17210c6809ad0c9ed74ec2b4d90",
+    "features": "189d066face274fd6c0f7783c0ab566c42f4172c44247ec21b33d7431836959c",
+    "verify": "567928769f85e95a70a9aa61069c1c0abca4bc3f0e245badc0117ba450a9ae01"
+  }
+}
