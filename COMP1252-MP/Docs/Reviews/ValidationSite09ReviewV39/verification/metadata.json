@@ -1,0 +1,37 @@
+{
+  "schema_version": 39,
+  "protocol_sha256": "0fb667b46d9005e40ad5bb99101337f5f32884dea97d58deced31c7f0a84ed3a",
+  "execution_status": "completed",
+  "mode": "verify",
+  "source_jp2_reads": 0,
+  "model_executions": 0,
+  "labels_approved": 0,
+  "verified_artifact_sha256": {
+    "control-ndvi.png": "df80aad5c080f47262d4390fe88a7c373608d4a6549c6767b68f8bfa0b2fc331",
+    "control-rgb-outlined.png": "d5a8a3c215f3f38e0f0284814dc2a11984493c67acbd43c49081704e7a95cfe3",
+    "control-rgb-plain.png": "a7eb237ffa9af364e375384fdaf3a2cae211a525f2664792636cd7a399022fb2",
+    "packet.json": "960fb327b7cba1c1549b240b87d6627c388072fd7513bf735b4eaf5871b378aa",
+    "target-ndvi.png": "75d8e0e29332b018c27abed03e676eb063b622534de1499bba3f786c6f82da89",
+    "target-rgb-outlined.png": "94cf5993d18505d8ea17966bcac618ed681ee6081f28a2d5185c371eac4b7f2d",
+    "target-rgb-plain.png": "3059fb7924f5af4ad9d84d3ca6847acae14737584835ca340e2db8cfc7427ae1"
+  },
+  "verified_packet_metadata_sha256": "9834ddb98cdda8ad698c885c9bd65f65d791b9f7d839620b3f46c273c0d11bb1",
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 152.5,
+    "worker_high_water_rss_mib": 153.02,
+    "minimum_available_gib_sampled": 5.48,
+    "elapsed_seconds": 1.28,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 16,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

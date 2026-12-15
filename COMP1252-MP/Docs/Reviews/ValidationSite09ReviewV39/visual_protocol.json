@@ -1,0 +1,116 @@
+{
+  "schema_version": 39,
+  "site_id": "site-09",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "target_dates": [
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "control_dates": [
+    "2018-05-02",
+    "2018-05-07",
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "display": {
+    "rgb_reflectance": [
+      0,
+      0.3
+    ],
+    "ndvi": [
+      -0.1,
+      0.9
+    ],
+    "ndvi_difference": [
+      -0.5,
+      0.5
+    ],
+    "resampling": "nearest",
+    "control_display_box_col_row": [
+      38,
+      0,
+      64,
+      26
+    ]
+  },
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "nice_increment": 10,
+    "gpu_used": false,
+    "worker_rss_mib": 512,
+    "available_memory_reserve_gib": 1.5,
+    "max_seconds_per_worker": 300
+  },
+  "view_order": [
+    "target-rgb-plain.png",
+    "control-rgb-plain.png",
+    "target-rgb-outlined.png",
+    "control-rgb-outlined.png",
+    "target-ndvi.png",
+    "control-ndvi.png"
+  ],
+  "decision_rule": {
+    "prerequisite": "Check finite frozen feature inputs in all fixed required contexts.",
+    "target": "Review earlier cover, coherent localized opening, changed boundary, vegetation response and alternative explanations (field management, phenology, illumination or mixed edges).",
+    "control": "Review the same entire square and context for continuous forest-like cover and stable edges on each date; stable colour alone is insufficient.",
+    "independent_reference": "Use a dated, traceable, adequately resolved and covering source when class needs corroboration; keep coarse imagery and scene access as separate evidence.",
+    "record": "Record report and all unresolved outcomes before any external model or evaluation. Preserve the frozen split, labels and approval gate."
+  },
+  "reference_review": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/review.json",
+  "reference_order": "After Sentinel-2, inspect the V36 alternate plain then outlined Landsat boards for corroboration and later persistence.",
+  "labels_approved": 0,
+  "input_and_code_sha256": {
+    "Solutions/prepare_site09_visual_review.py": "52adfb5d73999141e8c5a359a16f580dd3425d13f6a0f5908d24fe09a47472b7",
+    "Solutions/prepare_july_visual_review.py": "6650036b87ecfa8f7eaeb2820746cfeb203b6fbe0def06c1bf68bf2e3aa30568",
+    "Solutions/run_site09_controls.py": "389232c4eb06bacdaf6e554f41d7841bf7cb4e2ffe1cd65c6c649ce7a0430e48",
+    "Solutions/verify_site09_migration.py": "425c8cd7aab72ca1921d83a45409bc14301f76301496abe46aa5d15df6e734ff",
+    "Solutions/run_site03_input_check.py": "d5def9bda99028dd37aa9bfcd6438f7ce903b74576612b1b9c73f5ba8782e8f3",
+    "Solutions/prepare_validation_manual.py": "dc8e008ae86705fb45b6b04cb3b7d3cdc220f17416271e1efc9a57b7020d6919",
+    "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/review.json": "47e553849bda8c40da997553539044ecc52701eb61c2b299e561103db71430b0",
+    "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/verification.json": "e62afc0476cab0f5960090cf88b717204f20731a2e069dc2bc3577126c3826b4",
+    "Docs/Reviews/ValidationStage1SearchV35/result-v36.json": "852602b4ac56199ffdb8b91dea76a86b711f423b0ad2cbf1731b793539eec168",
+    "Docs/Reviews/ValidationSite09Stage2V37/protocol.json": "23e52906582ec59999c6d0223684f6f80770c9ec9182d756bbf59a0e531e2c52",
+    "Docs/Reviews/ValidationSite09Stage2V37/result.json": "38cf5d2e05a8f17951723f63612c4601ad9960f3e605e8121df660a576c88126",
+    "Docs/Reviews/ValidationSite09V38/result.json": "009b43713bb3d1f559f84e5a462ba12dca6d54873ea0e7175ff78bce74ce3e94",
+    "Docs/Reviews/ValidationSite09V38/prepare/metadata.json": "b28fc92cf7f0427a27ae2ab4c02221efe27b7212c57e00cb179cd0dd46670f46",
+    "Docs/Reviews/ValidationSite09V38/screen/metadata.json": "73bcd1d3d94c524844eb5e1eed789e781326f17210c6809ad0c9ed74ec2b4d90",
+    "Docs/Reviews/ValidationSite09V38/features/metadata.json": "189d066face274fd6c0f7783c0ab566c42f4172c44247ec21b33d7431836959c",
+    "Docs/Reviews/ValidationSite09V38/verify/metadata.json": "567928769f85e95a70a9aa61069c1c0abca4bc3f0e245badc0117ba450a9ae01",
+    "Docs/Reviews/ValidationSite09Stage2V37/lineage/metadata.json": "d4fefb09689008b85586999997fc4016ac5efa4f9fe7cf4138367e142415070e",
+    "Docs/Reviews/ValidationSite09Stage2V37/screen/metadata.json": "b9aa374ef54683a3956d62b843f880cb9d3c723145e7e182711bbff5453c9538",
+    "Docs/Reviews/ValidationSite09Stage2V37/features/metadata.json": "9ae5a322a18f552681ff18c2c3fd158806f5b3ec3a8b08e702a8894988f389e8",
+    "Docs/Reviews/ValidationSite09Stage2V37/screen_verification/metadata.json": "9d678bb21d58e23be2e0be5538713e97e1b3ce34765bd4a65760ff0d26186012",
+    "Docs/Reviews/ValidationSite09Stage2V37/feature_verification/metadata.json": "cb50752be5c1656521ac0699848e162f6473473035fdf3b9134b2b95fb76c732"
+  }
+}

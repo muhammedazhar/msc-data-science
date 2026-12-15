@@ -17,3 +17,4 @@
 - Use the V38 offline control search replay to check the fixed May inventory.
 - Retain local V38 publication reports and the portable prepare archive. Use a fresh directory for verification.
 - On macOS check the OpenMP dependency in the environment guide before live cloud QA.
+- For V39 use the model-blind packet and viewing order in the visual protocol. Keep class approval and evaluation separate.

@@ -1,0 +1,114 @@
+{
+  "site_id": "site-09",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "grid": {
+    "crs": "EPSG:32636",
+    "transform": [
+      10.0,
+      0.0,
+      621960.0,
+      0.0,
+      -10.0,
+      5564220.0
+    ],
+    "width": 64,
+    "height": 64,
+    "bounds": [
+      621960.0,
+      5563580.0,
+      622600.0,
+      5564220.0
+    ]
+  },
+  "target_dates": [
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "control_dates": [
+    "2018-05-02",
+    "2018-05-07",
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "scene_ids": {
+    "2018-05-02": "S2A_MSIL1C_20180502T083601_N0206_R064_T36UXA_20180502T122811",
+    "2018-05-07": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016",
+    "2018-06-01": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+    "2018-06-21": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649"
+  },
+  "source_cache_sha256_by_date": {
+    "2018-05-02": "b165468f0a44b95e93eb4cc81032c8a3fd0322a3daffd50ca65728a77ab829d3",
+    "2018-05-07": "520b21c18d13c5dec78a46d4865a00e87d76262070ff9ca34ba0929c2a17a329",
+    "2018-06-01": "b5007c541bff057334fa6a144be348b8bc34bd5cb74058e4d505dcda55d7468f",
+    "2018-06-21": "ca01a0a791acaf8b000f0f9631a9e35b27a63f0842a58b4754de47ab36464abd"
+  },
+  "mask_sha256": {
+    "cumulative_pre": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+    "cumulative_post": "0a1ecfafbc50f169182472131872de280233f4632d5ce176b32ebd0a6d1fb01b",
+    "reference_new_loss": "0a1ecfafbc50f169182472131872de280233f4632d5ce176b32ebd0a6d1fb01b",
+    "anchor": "709aff7748a0ab9bcf3a4ad4e767546589343773410b45e63af3eb3ed090c481",
+    "anchor_target": "709aff7748a0ab9bcf3a4ad4e767546589343773410b45e63af3eb3ed090c481",
+    "anchor_interior": "e97e67b715b189da40b3c7a119c3010c728140ddb4e068fd1c099e4cd1ebd64e",
+    "control": "b2316b1a2063d4418026f4444919a045287782e0dae56339b618caa11bfdafb6",
+    "control_context": "6a227abbb7e2b594225d970f3f388d3f6858841cba32fa869fb2e2c6d14e64a9",
+    "anchor_context": "e7d66364bede2cd3d55ef18ee9a6bd5b0df85032cbe3c0746dae5d5a7100921f",
+    "interior_context": "927358fdb318036312cd0bd91202663f0b231f11bf0a2c7ee5b73e4fdce389ab"
+  },
+  "ndvi_descriptive_only": {
+    "anchor_target": {
+      "pixels": 120,
+      "median_by_date": {
+        "2018-06-01": 0.8200228214263916,
+        "2018-06-21": 0.376156210899353
+      },
+      "pair_median_change": -0.43113070726394653,
+      "pair_pixels_decreased": 120
+    },
+    "anchor_interior": {
+      "pixels": 49,
+      "median_by_date": {
+        "2018-06-01": 0.8156795501708984,
+        "2018-06-21": 0.3296445906162262
+      },
+      "pair_median_change": -0.48311105370521545,
+      "pair_pixels_decreased": 49
+    },
+    "anchor_context": {
+      "pixels": 289,
+      "median_by_date": {
+        "2018-06-01": 0.8234443068504333,
+        "2018-06-21": 0.6908614039421082
+      },
+      "pair_median_change": -0.12480849027633667,
+      "pair_pixels_decreased": 285
+    },
+    "control": {
+      "pixels": 144,
+      "median_by_date": {
+        "2018-05-02": 0.7388619184494019,
+        "2018-05-07": 0.6579610109329224,
+        "2018-06-01": 0.8174071311950684,
+        "2018-06-21": 0.8020923137664795
+      },
+      "pair_median_change": -0.015573471784591675,
+      "pair_pixels_decreased": 141
+    },
+    "control_context": {
+      "pixels": 256,
+      "median_by_date": {
+        "2018-05-02": 0.7447589635848999,
+        "2018-05-07": 0.6660727262496948,
+        "2018-06-01": 0.8224434852600098,
+        "2018-06-21": 0.8074113130569458
+      },
+      "pair_median_change": -0.015000462532043457,
+      "pair_pixels_decreased": 251
+    }
+  },
+  "source_jp2_reads": 0,
+  "forest_model_executions": 0,
+  "cloud_classifier_calls": 0,
+  "labels_approved": 0,
+  "validation_eligible": false
+}

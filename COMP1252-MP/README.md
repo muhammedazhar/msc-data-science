@@ -133,3 +133,15 @@ the module root after feature extraction use
 `python Solutions/run_site09_controls.py --mode verify --output Datasets/ValidationPilot/new-baseline-replay`.
 
 For macOS cloud screening see the [OpenMP setup](Docs/Guides/EnvironmentSetup.md#macos-cloud-qa-runtime).
+
+## Site-09 Stage 3
+
+The [V39 handoff](Docs/Handoffs/2026-12-15-site09-stage3.md) records
+the model-blind review. To verify the archived boards from `COMP1252-MP`
+with a fresh output directory, run
+
+```bash
+python Solutions/prepare_site09_visual_review.py --mode verify \
+  --packet Docs/Reviews/ValidationSite09ReviewV39/packet \
+  --output Datasets/ValidationPilot/new-site09-visual-replay
+```
