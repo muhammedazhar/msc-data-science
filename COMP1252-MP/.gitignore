@@ -164,6 +164,7 @@ cython_debug/
 #.idea/
 
 # Project datasets
+/Datasets/CloudSEN12/
 /Datasets/Validation/
 /Datasets/AnnotationAudit/
 /Datasets/PixelQA/

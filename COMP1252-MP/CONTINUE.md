@@ -5,6 +5,9 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
+External CloudSEN12+ benchmark and downloader status:
+**`Docs/Handoffs/2026-12-22-cloudsen12.md`**. The V40 forest work remains separate.
+
 Completed V40 assessment, reference search and [results](Docs/DissertationResults.md):
 **`Docs/Handoffs/2026-12-22-independent-review.md`**.
 Completed V39 model-blind site-09 review:
