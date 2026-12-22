@@ -17,7 +17,9 @@ source provenance, duplicate handling, geographic splits and candidate manifests
 The [pixel-quality guide](./Docs/Guides/PixelQuality.md) documents bounded cloud,
 shadow-risk and invalid-pixel checks, resumable batches and review requirements.
 The [CloudSEN12+ guide](Docs/Guides/CloudSEN12.md) covers the public API
-downloader for expert-labelled Sentinel-2 cloud validation patches.
+downloader and offline s2cloudless benchmark on expert-labelled Sentinel-2 patches.
+The [results](Docs/Reviews/CloudSEN12V1/README.md) cover 535 validation patches
+and show where the existing detector missed cloud or raised false alarms.
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

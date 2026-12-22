@@ -3,7 +3,8 @@
 This external dataset lets us check whether the existing cloud detector agrees
 with human annotations. It is separate from the Ukrainian forest annotations.
 Keep the forest checkpoint, quality policy, site-09 decision and both projects'
-test splits unchanged.
+test splits unchanged. See the [validation results](../Reviews/CloudSEN12V1/README.md)
+for the scores and per-patch counts.
 
 ## Download
 
@@ -48,3 +49,65 @@ one native thread, no GPU, a 512 MiB worker limit, a 1.5 GiB available-memory
 reserve and at most 300 seconds per worker. Each completed batch has its
 own `metadata.json`. The data hashes record what was downloaded. They do
 not replace publisher-supplied checksums for individual images.
+
+## Run the frozen cloud detector offline
+
+```bash
+python -B Solutions/benchmark_cloudsen12.py --batches 1
+python -B Solutions/benchmark_cloudsen12.py
+```
+
+The first command is a smoke run. The second includes all batches. Use
+`--dataset PATH` for a different download root and `--output PATH` for a
+fresh scoring directory. A matching completed batch is verified and reused.
+A different source roster, input digest, worker implementation or model
+fingerprint prevents reuse. The final full report lives under
+`Datasets/CloudSEN12/v1/benchmark/summary-11/`. It includes a CSV of per-patch
+counts and a JSON report. Smaller runs have their own summary number.
+A fresh scoring directory reruns inference from the same local data.
+
+### What is measured
+
+* The classifier comes from the existing [screen](../../Solutions/assess_pixel_quality.py).
+  It uses the same s2cloudless weights and ten bands in the same order,
+  with no smoothing or dilation. The CloudSEN12+ input is already aligned
+  at 10 m. Average each 2 × 2 cell and divide by 10,000 to obtain Level-1C
+  reflectance at 20 m, following the [detector's input specification](https://github.com/sentinel-hub/sentinel2-cloud-detector#input-sentinel-2-scenes).
+  Only pre-04 baselines are accepted. A probability
+  of at least 0.4 counts as cloud.
+* Return each 20 m decision to its four 10 m locations. Score the original
+  labels. Thick (1) and thin (2) cloud are positives. Clear (0) and shadow
+  (3) are negatives. Count shadow false alarms separately. A cut-off of 0.4
+  was fixed before this dataset was examined.
+* Ignore missing labels (99 or 255). Exclude an entire model cell if any
+  input DN is zero or 65535 or the probability is invalid. Blank margins
+  can carry a clear label. These must not earn credit. This follows the
+  project's conservative validity rule on the delivered grid.
+* Pool confusion counts across valid labelled pixels. A zero metric
+  denominator gives JSON null. Compute cover error as predicted minus
+  expert cloud fraction on the same valid pixels, in percentage points.
+  Mean absolute error and bias give each scored patch equal weight.
+
+This evaluates the cloud classifier alone. These patches do not supply the
+original SAFE quality polygons or the project's acquisition and resampling
+steps. No product cloud flags, safety buffers, haze checks or shadow
+projection are included. The ground truth comes from the human target,
+never the automated masks in the extra collection. The benchmark cannot
+establish forest accuracy. Pixels in one scene and repeat dates at a
+location are correlated.
+
+### Verify the results
+
+Run the two commands without `--batches` again to check the local files,
+batch identities, per-patch counts and final report. Complete batches need
+no network requests or further model predictions. Use these commands from
+`COMP1252-MP` to compare with the published counts or test the scoring code
+without a local copy of the imagery. Only the first command needs local data.
+
+```bash
+cmp Datasets/CloudSEN12/v1/benchmark/summary-11/patches.csv Docs/Reviews/CloudSEN12V1/patches.csv
+python -B Solutions/run_pilot_checks.py --mode tests --pattern 'test_*cloudsen12.py' --output Datasets/CloudSEN12/v1/checks/review
+```
+
+Use a new output directory for each test run. The tests include rebuilding
+the summary from the published counts.

@@ -26,3 +26,6 @@
 - Keep CloudSEN12+ separate from forest evaluation. Use the pinned Level-1C
   validation selection in `Docs/Guides/CloudSEN12.md`. Retain local data under
   `Datasets/CloudSEN12/` and run sequential guarded batches. Never tune on these labels.
+- Run `Solutions/benchmark_cloudsen12.py` offline with the existing detector
+  and its 0.4 threshold. Report this as cloud classification only. Keep
+  unknown pixels, shadows and buffers distinct and never overwrite a run.

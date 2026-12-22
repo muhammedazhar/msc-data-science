@@ -1,0 +1,82 @@
+{
+  "source": "https://huggingface.co/datasets/tacofoundation/cloudsen12/resolve/f9490f7de11b4f387f72ef800e73ccbb754711de/cloudsen12-l1c.0004.part.taco",
+  "index_sha256": "4a17cfcfa35a34707c569e8752800edf5689e2e69a2336f42c24053cc10f97be",
+  "source_batch_sha256": [
+    "3ea7a045c2bcd780691f86eba99eedd205e2ef01cd3981727fe44fc3703b6d3e",
+    "f1264c255a16c14d7531f787dc076497ade194a24455e6fe8c449a465c674271",
+    "4f67c7f8b2fb94e9eaa08a1f0377cdd115cb62db4f230de0776b5417249dcc9a",
+    "499cedbdbbe7567a537901531161005d2c99ec9b6ad5b77e5980b94cd4651f91",
+    "482a3b88c8243184a25d51d1de3e3abe8d6766ae722602dbe729c8a397407356",
+    "a61e7bf5dbca1be787fc5eeb3531710e1fa19eb495b4abf07d63268eb5411396",
+    "ed290872da00f55374ab7a14aa9ffc2653c679826a2357aca09889ef27868ba6",
+    "2d5ae45da915d946a1149b158da259daaa400873a46170f6950acd98b6ea19de",
+    "a3459ac91c1860d04d6b29b2f7664459b0193162e98465e6425b9a47f98688b3",
+    "68698d1a522795ef971980c72bc28342189ba579a37e2c5e5034e2a8e59ee9fa",
+    "1b0799621e81316cfe6dba94300eabdc6693b49bbe7b7629af05e3d4aede3f42"
+  ],
+  "config": {
+    "policy_id": "fe2472ec030f466bebbb9dc2cb033ed6175de489bcf022f650081dd8e9347560",
+    "model_sha256": "0f92b6822cc0ad42982f55bab9b1688329e119451ad9a9e0a56384b9f37bc61d",
+    "s2cloudless": "1.7.3",
+    "lightgbm": "4.5.0",
+    "bands": [
+      "B01",
+      "B02",
+      "B04",
+      "B05",
+      "B08",
+      "B8A",
+      "B09",
+      "B10",
+      "B11",
+      "B12"
+    ],
+    "threshold": 0.4,
+    "benchmark_sha256": "da16c99ebcea2aa988d61af9e7aebba2717be6348e1ca45c6e4d421994861133",
+    "downloader_sha256": "e7544eecbc1e497d45fb9e3515dba54553d59b459ae345667c778dce11edc31f"
+  },
+  "scope": "validation, high, 509 px stored on 512 grid, cloud classifier only",
+  "complete_509_validation": true,
+  "results": {
+    "patches": 535,
+    "locations": 107,
+    "patches_without_scores": 0,
+    "scored_pixels": 137918784,
+    "unlabelled_pixels": 0,
+    "invalid_labelled_pixels": 2328256,
+    "tp": 40648113,
+    "fp": 7429347,
+    "fn": 11364735,
+    "tn": 78476589,
+    "precision": 0.8454713081764302,
+    "recall": 0.781501389810456,
+    "f1": 0.81222875245823,
+    "iou": 0.6838259085149867,
+    "accuracy": 0.863730802614965,
+    "cloud_cover_mae_pp": 11.55143492987692,
+    "cloud_cover_bias_pp": -2.857868643892249,
+    "classes": {
+      "clear": {
+        "pixels": 73606400,
+        "flagged": 4867812,
+        "flagged_fraction": 0.06613299930440832
+      },
+      "thick": {
+        "pixels": 37083586,
+        "flagged": 30751370,
+        "flagged_fraction": 0.8292447769209806
+      },
+      "thin": {
+        "pixels": 14929262,
+        "flagged": 9896743,
+        "flagged_fraction": 0.66290905739346
+      },
+      "shadow": {
+        "pixels": 12299536,
+        "flagged": 2561535,
+        "flagged_fraction": 0.20826273446412938
+      }
+    }
+  },
+  "patches_sha256": "8e7d7fd7499ea56de332e44baf446fd75c7089d3121b8a177b123d338ddf04bf"
+}
