@@ -1,0 +1,525 @@
+{
+  "comparison_sha256": "89f889a91267db771401f9d668ae9c8b9cb97891148b69f1789471885595fd2b",
+  "unique_requests": 21,
+  "sites": {
+    "site-29": {
+      "before": {
+        "scene_id": "LC08_L1TP_178026_20180220_20200902_02_T1",
+        "raster_id": 1662912,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178026_20180220_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28033,
+          "sha256": "ceb919d07f8ab3df4c2c1738b8354976b0d0bae0158f3b52286d9ab2fbde90ab"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=641260.0%2C5506060.0%2C641900.0%2C5506700.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662912%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "449574d1ef36d43dbf44b204e1aa19a9310e530f0723bff90cf5fc49624c766d"
+        },
+        "usgs_id": "LC08_L1TP_178026_20180220_20200902_02_T1",
+        "timestamp": "2018-02-20T08:30:49.239107Z",
+        "difference_seconds": 0.239107,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 49.57,
+        "bounds": [
+          641260,
+          5506060,
+          641900,
+          5506700
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178026_20180324_20200901_02_T1",
+        "raster_id": 1662913,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178026_20180324_20200901_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28036,
+          "sha256": "a0ca5f4e3ccc42d40ef179c706ee5c73e89f230c4ba0f380a50ec4a3c5f6f7aa"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=641260.0%2C5506060.0%2C641900.0%2C5506700.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662913%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "99ffd214a922db5948f514081a10bc3e2d5e88aa8849ab36bc9e784f25b67847"
+        },
+        "usgs_id": "LC08_L1TP_178026_20180324_20200901_02_T1",
+        "timestamp": "2018-03-24T08:30:33.257635Z",
+        "difference_seconds": 0.257635,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 34.09,
+        "bounds": [
+          641260,
+          5506060,
+          641900,
+          5506700
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    },
+    "site-11": {
+      "before": {
+        "scene_id": "LC08_L1TP_179025_20180126_20200902_02_T1",
+        "raster_id": 1682376,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_179025_20180126_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28032,
+          "sha256": "4ebef23c22b112bbbf069df89094977324cc393da5db50d3218efccfa7629c24"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=631100.0%2C5532560.0%2C631740.0%2C5533200.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1682376%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "8dad97940bfaa175f0e92edf2d506c272cd202d933c765d233897a973265d886"
+        },
+        "usgs_id": "LC08_L1TP_179025_20180126_20200902_02_T1",
+        "timestamp": "2018-01-26T08:36:46.447798Z",
+        "difference_seconds": 0.447798,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 0.11,
+        "bounds": [
+          631100,
+          5532560,
+          631740,
+          5533200
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "raster_id": 1662897,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28029,
+          "sha256": "d992c54f5184e7bf8d15d79a33c6d8fb5ccc4a655453e15ea60ad5b279c9d300"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=631100.0%2C5532560.0%2C631740.0%2C5533200.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "90635a6350b69dfa279c707c37448e4c3964edc6631752e637d69c402d2cf2fa"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "timestamp": "2018-02-20T08:30:25.360775Z",
+        "difference_seconds": 0.360775,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 71.96,
+        "bounds": [
+          631100,
+          5532560,
+          631740,
+          5533200
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    },
+    "site-05": {
+      "before": {
+        "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "raster_id": 1662897,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28029,
+          "sha256": "d992c54f5184e7bf8d15d79a33c6d8fb5ccc4a655453e15ea60ad5b279c9d300"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=643460.0%2C5536440.0%2C644100.0%2C5537080.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "7d527e1dfd688f0f12b593172418456becd7c77b1a6120bc60ab801ff79d0503"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "timestamp": "2018-02-20T08:30:25.360775Z",
+        "difference_seconds": 0.360775,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 71.96,
+        "bounds": [
+          643460,
+          5536440,
+          644100,
+          5537080
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+        "raster_id": 1662899,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180409_20201015_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28028,
+          "sha256": "8d1a1fa8fbba381516a0f9f48557d7e79721dfbb2c12096c7bca7e5c555eded1"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=643460.0%2C5536440.0%2C644100.0%2C5537080.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662899%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "3e05a886cb700f4744ef79fa608c499b48b8f1970cbeff86a52b7a237db10c49"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+        "timestamp": "2018-04-09T08:30:01.457451Z",
+        "difference_seconds": 0.457451,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 1.65,
+        "bounds": [
+          643460,
+          5536440,
+          644100,
+          5537080
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    },
+    "site-08": {
+      "before": {
+        "scene_id": "LC08_L1TP_179025_20180126_20200902_02_T1",
+        "raster_id": 1682376,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_179025_20180126_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28032,
+          "sha256": "4ebef23c22b112bbbf069df89094977324cc393da5db50d3218efccfa7629c24"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=617920.0%2C5514340.0%2C618560.0%2C5514980.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1682376%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "da3b28ba700509231f6fa3efa39ebfca2a3b47dae360e930dcb9ad14c5124957"
+        },
+        "usgs_id": "LC08_L1TP_179025_20180126_20200902_02_T1",
+        "timestamp": "2018-01-26T08:36:46.447798Z",
+        "difference_seconds": 0.447798,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 0.11,
+        "bounds": [
+          617920,
+          5514340,
+          618560,
+          5514980
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "raster_id": 1662897,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28029,
+          "sha256": "d992c54f5184e7bf8d15d79a33c6d8fb5ccc4a655453e15ea60ad5b279c9d300"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=617920.0%2C5514340.0%2C618560.0%2C5514980.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "61c2797b0d474e6ff9e756aee53a0c1de730ecd39553faaa5766583f7602a890"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "timestamp": "2018-02-20T08:30:25.360775Z",
+        "difference_seconds": 0.360775,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 71.96,
+        "bounds": [
+          617920,
+          5514340,
+          618560,
+          5514980
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    },
+    "site-12": {
+      "before": {
+        "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "raster_id": 1662897,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28029,
+          "sha256": "d992c54f5184e7bf8d15d79a33c6d8fb5ccc4a655453e15ea60ad5b279c9d300"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=623800.0%2C5554940.0%2C624440.0%2C5555580.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "918f7af215ae0ab7ffbe3183d8de46aa86dd5756bc9537d8704da7bd2b776df3"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "timestamp": "2018-02-20T08:30:25.360775Z",
+        "difference_seconds": 0.360775,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 71.96,
+        "bounds": [
+          623800,
+          5554940,
+          624440,
+          5555580
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+        "raster_id": 1662899,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180409_20201015_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28028,
+          "sha256": "8d1a1fa8fbba381516a0f9f48557d7e79721dfbb2c12096c7bca7e5c555eded1"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=623800.0%2C5554940.0%2C624440.0%2C5555580.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662899%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "e1b0cfa3cf650477becced17a78c8a5d6a80ae4913a7c850b2416e98c24748b8"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+        "timestamp": "2018-04-09T08:30:01.457451Z",
+        "difference_seconds": 0.457451,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 1.65,
+        "bounds": [
+          623800,
+          5554940,
+          624440,
+          5555580
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    },
+    "site-26": {
+      "before": {
+        "scene_id": "LC08_L1TP_178025_20180324_20200901_02_T2",
+        "raster_id": 1662898,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180324_20200901_02_T2",
+          "status": "received",
+          "http": 200,
+          "bytes": 27764,
+          "sha256": "d601cc1ac978a96ef78dbe7482c9e5c26a981f53a4eb4aa21a6cc2f332ec6bca"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=616760.0%2C5529220.0%2C617400.0%2C5529860.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662898%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "2dbe076a0513f7ec552c246be4176d70f52046744be54898f932edce06e42718"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180324_20200901_02_T2",
+        "timestamp": "2018-03-24T08:30:09.370833Z",
+        "difference_seconds": 0.370833,
+        "covers_crop": true,
+        "tier": "T2",
+        "cloud_percent": 11.35,
+        "bounds": [
+          616760,
+          5529220,
+          617400,
+          5529860
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+        "raster_id": 1662899,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180409_20201015_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28028,
+          "sha256": "8d1a1fa8fbba381516a0f9f48557d7e79721dfbb2c12096c7bca7e5c555eded1"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=616760.0%2C5529220.0%2C617400.0%2C5529860.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662899%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "55054eebd52aad4fa8f1570bfa91218268b6a4727312e5c737c2568b20f51616"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+        "timestamp": "2018-04-09T08:30:01.457451Z",
+        "difference_seconds": 0.457451,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 1.65,
+        "bounds": [
+          616760,
+          5529220,
+          617400,
+          5529860
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    },
+    "site-04": {
+      "before": {
+        "scene_id": "LC08_L1GT_178025_20180103_20200902_02_T2",
+        "raster_id": 1662179,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1GT_178025_20180103_20200902_02_T2",
+          "status": "received",
+          "http": 200,
+          "bytes": 27764,
+          "sha256": "bdba5daeb39cffd8fec225bb38e2f39530413a04e5ec43bcc8e6da39397b4fcf"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=662680.0%2C5557660.0%2C663320.0%2C5558300.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662179%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "72c72f9c38c2566743b67e2071bac774a78645da4d5ec82a398a0dcc8264749b"
+        },
+        "usgs_id": "LC08_L1GT_178025_20180103_20200902_02_T2",
+        "timestamp": "2018-01-03T08:30:47.324424Z",
+        "difference_seconds": 0.324424,
+        "covers_crop": true,
+        "tier": "T2",
+        "cloud_percent": 91.21,
+        "bounds": [
+          662680,
+          5557660,
+          663320,
+          5558300
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      },
+      "after": {
+        "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "raster_id": 1662897,
+        "usgs": {
+          "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+          "status": "received",
+          "http": 200,
+          "bytes": 28029,
+          "sha256": "d992c54f5184e7bf8d15d79a33c6d8fb5ccc4a655453e15ea60ad5b279c9d300"
+        },
+        "export": {
+          "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=662680.0%2C5557660.0%2C663320.0%2C5558300.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+          "status": "received",
+          "http": 200,
+          "bytes": 387,
+          "sha256": "c776eac8a03627623e70cc592e4feaedd24e37585e5b4ecbd6290b4760d36f18"
+        },
+        "usgs_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+        "timestamp": "2018-02-20T08:30:25.360775Z",
+        "difference_seconds": 0.360775,
+        "covers_crop": true,
+        "tier": "T1",
+        "cloud_percent": 71.96,
+        "bounds": [
+          662680,
+          5557660,
+          663320,
+          5558300
+        ],
+        "wkid": 32636,
+        "size": [
+          43,
+          43
+        ],
+        "verified": true
+      }
+    }
+  },
+  "image_requests": 0
+}

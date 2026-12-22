@@ -1,0 +1,298 @@
+{
+  "schema_version": 35,
+  "site": {
+    "site_id": "site-08",
+    "event_id": "event-a5b59d1014a3b2945a3d",
+    "group_id": "group-5891bafbec8c19a07e4f",
+    "tile": "36UXA",
+    "annotation_date": "2018-01-27",
+    "annotation_flags": [],
+    "blockers": [],
+    "control_opportunity": {
+      "row": 2,
+      "col": 2,
+      "width": 16,
+      "height": 16,
+      "pixels": 256,
+      "bounds": [
+        617940.0,
+        5514800.0,
+        618100.0,
+        5514960.0
+      ],
+      "crs": "EPSG:32636",
+      "context_bounds": [
+        617920.0,
+        5514780.0,
+        618120.0,
+        5514980.0
+      ],
+      "context_width": 20,
+      "context_height": 20,
+      "context_pixels": 400,
+      "context_radius_pixels": 2,
+      "catalogue_exclusion_margin_metres": 20,
+      "control_class_status": "unreviewed",
+      "pixel_qa_status": "unassessed",
+      "independent_site": false,
+      "evaluation_approved": false
+    },
+    "anchor_pixels": 97,
+    "positive_target_pixels": 97,
+    "positive_interior_pixels": 51,
+    "anchor_two_pixel_context_inside_crop": true,
+    "positive_interior_sha256": "9cd981a14b1a3cfce987b0c5b04595e76d4257046ca7e5a66982e1b6dadf38f8",
+    "disposition": "eligible_outside_bounded_roster",
+    "split": "validation",
+    "grid": {
+      "crs": "EPSG:32636",
+      "transform": [
+        10.0,
+        0.0,
+        617920.0,
+        0.0,
+        -10.0,
+        5514980.0
+      ],
+      "width": 64,
+      "height": 64,
+      "bounds": [
+        617920.0,
+        5514340.0,
+        618560.0,
+        5514980.0
+      ]
+    },
+    "qa_context_bounds": [
+      616720.0,
+      5513140.0,
+      619760.0,
+      5516180.0
+    ],
+    "event_bounds": [
+      618205.5894442977,
+      5514574.388622,
+      618313.1073892338,
+      5514725.778642207
+    ],
+    "frozen_group_footprint_bounds": [
+      617915.3302474784,
+      5514301.567408048,
+      618595.3302474784,
+      5514981.567408048
+    ],
+    "core_bounds_wgs84": [
+      34.63762188790146,
+      49.76982466769063,
+      34.64670106385905,
+      49.77570466925299
+    ],
+    "qa_context_bounds_wgs84": [
+      34.62060409728524,
+      49.758797950493815,
+      34.66373018574362,
+      49.7867279561798
+    ],
+    "comparison_start_inclusive": "2017-12-28",
+    "comparison_end_inclusive": "2018-02-06",
+    "reference_start_inclusive": "2017-12-28",
+    "reference_end_inclusive": "2018-03-13",
+    "post_date": "2018-01-27",
+    "post_date_role": "reference release anchor only",
+    "temporal_source_ids": [
+      "36UXA_time-dependent"
+    ],
+    "native_grid_scene_id": "S2A_MSIL1C_20180731T083601_N0206_R064_T36UXA_20180731T110233",
+    "native_grid_bounds": [
+      600000.0,
+      5490240.0,
+      709800.0,
+      5600040.0
+    ],
+    "context_event_ids": [
+      "event-2c54978f75c6733b45c6",
+      "event-6e625d1e4c1a91e80654",
+      "event-a5b59d1014a3b2945a3d",
+      "event-c31e3931cca67910bd7a"
+    ],
+    "prior_temporal_context_event_ids": [],
+    "eroded_support_pixels": 51
+  },
+  "control": {
+    "row": 2,
+    "col": 43,
+    "width": 16,
+    "height": 16,
+    "pixels": 256,
+    "bounds": [
+      618350.0,
+      5514800.0,
+      618510.0,
+      5514960.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      618330.0,
+      5514780.0,
+      618530.0,
+      5514980.0
+    ],
+    "context_width": 20,
+    "context_height": 20,
+    "context_pixels": 400,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "sentinel_pair": {
+    "pre_date": "2018-01-12",
+    "post_date": "2018-02-06",
+    "pre_scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+    "post_scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+    "interval_days": 25,
+    "relative_orbit": 64,
+    "processing_baseline": "02.06",
+    "catalogue_cloud_percent": [
+      59.4713,
+      75.2523
+    ],
+    "later_metadata_scene_ids": [
+      "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+      "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+      "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413"
+    ],
+    "stable_only_earlier_scene_options": [],
+    "site_id": "site-08",
+    "group_id": "group-5891bafbec8c19a07e4f",
+    "sentinel_minus_landsat_before_days": -14,
+    "sentinel_minus_landsat_after_days": -14,
+    "date_gap_notes": {
+      "before": "landsat_later",
+      "after": "landsat_later",
+      "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+    },
+    "score": [
+      75.2523,
+      0,
+      14,
+      14,
+      59.4713,
+      25,
+      "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+      "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659"
+    ]
+  },
+  "sources": [
+    {
+      "scene_id": "LC08_L1TP_179025_20180126_20200902_02_T1",
+      "esri_raster_id": 1682376,
+      "capture_time_utc": "2018-01-26T08:36:46.447798Z",
+      "caption": "26 January 2018",
+      "tier": "T1",
+      "scene_cloud_percent": 0.11,
+      "usgs_item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_179025_20180126_20200902_02_T1",
+      "locked_preview_metadata": {
+        "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=617920.0%2C5514340.0%2C618560.0%2C5514980.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1682376%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+        "bounds_epsg32636": [
+          617920.0,
+          5514340.0,
+          618560.0,
+          5514980.0
+        ]
+      }
+    },
+    {
+      "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+      "esri_raster_id": 1662897,
+      "capture_time_utc": "2018-02-20T08:30:25.360775Z",
+      "caption": "20 February 2018",
+      "tier": "T1",
+      "scene_cloud_percent": 71.96,
+      "usgs_item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+      "locked_preview_metadata": {
+        "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=617920.0%2C5514340.0%2C618560.0%2C5514980.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=json",
+        "bounds_epsg32636": [
+          617920.0,
+          5514340.0,
+          618560.0,
+          5514980.0
+        ]
+      }
+    }
+  ],
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "nice_increment": 10,
+    "gpu_used": false,
+    "worker_rss_mib": 512,
+    "available_memory_reserve_gib": 1.5,
+    "max_seconds_per_worker": 300
+  },
+  "max_bytes_per_image": 65536,
+  "preview_size_pixels": [
+    43,
+    43
+  ],
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "input_sha256": {
+    "catalogue": {
+      "path": "Datasets/AnnotationAudit/v1/annotations_clean.geojson",
+      "sha256": "06a1090c8451d670929163ff7be067d63454cb1893a3e8cbee97519fbb69cbce"
+    },
+    "roster": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/roster/roster.json",
+      "sha256": "b9564b8c1e83dde0d8b38b2863f0ab311b932a26e9d9bb7bf07bbfb7ff5d4ed1"
+    },
+    "annotated_renderer": {
+      "path": "Solutions/prepare_stage1_candidate_review.py",
+      "sha256": "a6a7e99507c3ebdd48291dde30b48c31a7c2d94335aa6865302ab177a96b07d0"
+    },
+    "reference_helpers": {
+      "path": "Solutions/prepare_site01_reference_review.py",
+      "sha256": "a112ca3e13fca7c41e3fe8521d2be9dcba63a121ab3adcd8829f7119a2124b49"
+    },
+    "renderer_helpers": {
+      "path": "Solutions/prepare_july_visual_review.py",
+      "sha256": "6650036b87ecfa8f7eaeb2820746cfeb203b6fbe0def06c1bf68bf2e3aa30568"
+    },
+    "resource_guard": {
+      "path": "Solutions/validate_sample.py",
+      "sha256": "475f641ed582af37eedc2ee9e94065e280202db08eb381441e1403c3eb001fba"
+    },
+    "reference_access": {
+      "path": "Docs/Reviews/ValidationSite09V40/access/access.json",
+      "sha256": "1bfbb03253bf4539c7a69ade5e883ef9090a911ea37f3285e1f13afebfa16ab1"
+    },
+    "reference_roster": {
+      "path": "Docs/Reviews/ValidationSite09V40/wave-05.json",
+      "sha256": "61cc425607b47727f256df06f63e4d0fe5c39f06fc44b01f3ab96f9d4a04360e"
+    },
+    "metadata_options": {
+      "path": "Docs/Reviews/ValidationSite09V40/comparison/comparison.json",
+      "sha256": "89f889a91267db771401f9d668ae9c8b9cb97891148b69f1789471885595fd2b"
+    },
+    "sentinel_archive": {
+      "path": "Docs/Reviews/ValidationSite09V40/sentinel-05/metadata.json",
+      "sha256": "50ad8f8fb912be1523cdfe6219f8abac99aec30fc931f2f8d337c407bd87b0f4"
+    },
+    "sentinel_replay": {
+      "path": "Docs/Reviews/ValidationSite09V40/verify-sentinel-05/verification.json",
+      "sha256": "3af7053b3d6c49fdb741b2ba0b06ab0f18d612557971f2ed215dd5d14b004c58"
+    },
+    "map_replay": {
+      "path": "Docs/Reviews/ValidationSite09V40/comparison_replay/verification.json",
+      "sha256": "7d1b60556da93649ddf81623bc4020dfafeff47f2360b52de8658af5ef05b1d1"
+    },
+    "previous_decision": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/result-v36.json",
+      "sha256": "852602b4ac56199ffdb8b91dea76a86b711f423b0ad2cbf1731b793539eec168"
+    }
+  }
+}

@@ -77,3 +77,24 @@ pair, confirmed loss interval, labels or lock. The observed optical
 contrast remains (1 June, 21 June] 2018. Keep 2 May supplementary.
 Next check the remaining dated reference leads, verify the training
 diagnostic and update the dissertation results. Never score this rejection.
+
+## Dated source checks
+
+The [access check](../Reviews/ValidationSite09V40/access/access.json)
+verified all 14 site and scene combinations using 21 distinct requests.
+Each USGS record matched the catalogue identity, tier, cloud and time
+within one second. Each footprint covered the full crop. All Esri
+scene-locked exports confirmed the 43 × 43 size and exact projected
+extent. Temporary image links were neither followed nor saved.
+
+The [new V40 protocols](../Reviews/ValidationStage1SearchV35/v40_protocols/)
+use the existing V35 renderer's required protocol directory. Historical
+protocols are unchanged. Read sites 29, 11 and 05, then 08 and 12,
+two images each, plain before outline. Retain the map-selected control
+and both reference dates. Record every new exposure, including cloud
+failures. Sites 26 and 04 remain metadata only. No Stage 2 decision
+can rely on scene cloud or annual forest classification alone.
+
+Sample the first configured Wayback release in each half of 2019–2026
+for the same site-09 grid and actual capture window. Keep the original
+2018 queries and distinguish partial archive sampling from full coverage.

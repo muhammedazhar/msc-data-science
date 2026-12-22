@@ -1,0 +1,28 @@
+{
+  "mode": "landsat",
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "worker_sha256": "c1065d995cf74763e70eaf3f5f134bebaa7bb0a365e6c047a44608fb4d2aff63",
+  "artifact_sha256": {
+    "access.json": "1bfbb03253bf4539c7a69ade5e883ef9090a911ea37f3285e1f13afebfa16ab1"
+  },
+  "labels_approved": 0,
+  "forest_model_executions": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 62.7,
+    "worker_high_water_rss_mib": 62.81,
+    "minimum_available_gib_sampled": 4.88,
+    "elapsed_seconds": 40.84,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

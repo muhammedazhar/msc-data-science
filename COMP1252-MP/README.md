@@ -156,3 +156,10 @@ For the V40 timeline the `sources`, `capture` and `packet` phases bind
 the 13 local dates to the original grid. Keep raw caches local. From
 `COMP1252-MP` with the V40 snapshots present, replay with
 `python Solutions/site09_timeline.py --mode verify --source Docs/Reviews/ValidationSite09V40/timeline --output Datasets/ValidationPilot/new-timeline-verification`.
+
+For the V40 [dated source checks](Docs/Handoffs/2026-12-22-independent-review.md),
+`Solutions/check_dated_references.py` checks Landsat access in `landsat`
+mode and samples later releases in `wayback` mode. The V35 renderer
+accepts the new fixed site protocols in
+`Docs/Reviews/ValidationStage1SearchV35/v40_protocols/`. Keep the local
+source previews and verify without re-downloading them.

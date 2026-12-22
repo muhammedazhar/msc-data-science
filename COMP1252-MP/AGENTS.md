@@ -21,3 +21,4 @@
 - Keep V40 review and reference receipts fixed. Replay metadata in a new directory and retain denied requests as unknown coverage.
 - Preserve V40 waves 04–06 and their map snapshots. Distinguish mixed-tier reference leads from pairs with two Tier 1 sources.
 - V40 uses the complete 45-day window on either side of 21 June. Retain Datasets/ValidationPilot/v40/observations and use a fresh directory for offline replay.
+- V40 restricts new Landsat previews to sites 29, 11, 05, 08 and 12 under the V35 renderer. Keep 26 and 04 metadata only. Retain the exposure history.
