@@ -1,0 +1,28 @@
+{
+  "mode": "verify",
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "worker_sha256": "e068cc9cabc3fea651a5ad906d4b0564e15cc3ea6047709fd940e09d5723e466",
+  "artifact_sha256": {
+    "replay.json": "110ec487ad80fe0521826140f5e9fd20a0471ca51fdd604bda6a6580dbd29184"
+  },
+  "labels_approved": 0,
+  "forest_model_executions": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 0.6,
+    "worker_high_water_rss_mib": 29.11,
+    "minimum_available_gib_sampled": 5.11,
+    "elapsed_seconds": 0.26,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

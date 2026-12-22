@@ -145,3 +145,6 @@ python Solutions/prepare_site09_visual_review.py --mode verify \
   --packet Docs/Reviews/ValidationSite09ReviewV39/packet \
   --output Datasets/ValidationPilot/new-site09-visual-replay
 ```
+
+From `COMP1252-MP`, replay the V40 reference metadata with
+`python Solutions/site09_references.py --mode verify --source Docs/Reviews/ValidationSite09V40/references --output Datasets/ValidationPilot/new-reference-replay`.

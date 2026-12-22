@@ -1,0 +1,17 @@
+{
+  "schema_version": 28,
+  "result": "byte_identical",
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "network_requests": 0,
+  "inventory_artifact_sha256": {
+    "raw/site-09-airbus-14.response": "c996c0469ef05ff6fdd1f7cefbc3f7e109bb21969de42fcf591498a828a7ad5f",
+    "raw/site-09-airbus-9.response": "c996c0469ef05ff6fdd1f7cefbc3f7e109bb21969de42fcf591498a828a7ad5f",
+    "raw/site-09-landsat-8.response": "f79c735bdae506a10c7960e5a0e22a3f384660f9e9cfa9c4c12b38ab4730d580",
+    "raw/site-09-wayback-2018_r07.response": "5ab4911f39c6e18323f1058865872ec2fd6237606f8f1bca3388c5d8d8933f74",
+    "raw/site-09-wayback-2018_r09.response": "7101fa67a6b9faa0ca99a783f7b37a9910271c32876f7321255adfa794211165",
+    "raw/site-09-wayback-2018_r11.response": "2db8de993f25c5ab58b0d24bcb2c7f006bf27ea39a9a31b333ea5c5c039c865e",
+    "raw/wayback-config.response": "6096e5fbc6e38789308e314e140e9a34a01a83bb4957506cd3529cf70e2161b9",
+    "references.json": "fc589eccb26a7d8c2635417436148bccac53352212b97de1da5786e93fa53dc0"
+  },
+  "queries_replayed": 7
+}

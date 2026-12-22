@@ -18,3 +18,4 @@
 - Retain local V38 publication reports and the portable prepare archive. Use a fresh directory for verification.
 - On macOS check the OpenMP dependency in the environment guide before live cloud QA.
 - For V39 use the model-blind packet and viewing order in the visual protocol. Keep class approval and evaluation separate.
+- Keep V40 review and reference receipts fixed. Replay metadata in a new directory and retain denied requests as unknown coverage.

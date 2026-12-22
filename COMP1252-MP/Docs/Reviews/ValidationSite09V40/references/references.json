@@ -1,0 +1,454 @@
+{
+  "schema_version": 28,
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "queried_at_utc": "2026-12-22T21:55:50.972461+00:00",
+  "reference_scope": "public independent reference metadata for the exact frozen crop",
+  "sites": [
+    {
+      "site_id": "site-09",
+      "grid": {
+        "crs": "EPSG:32636",
+        "transform": [
+          10.0,
+          0.0,
+          621960.0,
+          0.0,
+          -10.0,
+          5564220.0
+        ],
+        "width": 64,
+        "height": 64,
+        "bounds": [
+          621960.0,
+          5563580.0,
+          622600.0,
+          5564220.0
+        ]
+      },
+      "reference_start_inclusive": "2018-05-02",
+      "post_date": "2018-06-21",
+      "reference_end_inclusive": "2018-08-05"
+    }
+  ],
+  "wayback_release_selections": {
+    "site-09": [
+      {
+        "metadata_release": "2018_r07",
+        "release_date": "2018-05-16",
+        "release_title": "World Imagery (Wayback 2018-05-16)",
+        "release_num": 32337,
+        "anchors": [
+          {
+            "field": "reference_start_inclusive",
+            "date": "2018-05-02"
+          }
+        ]
+      },
+      {
+        "metadata_release": "2018_r09",
+        "release_date": "2018-06-27",
+        "release_title": "World Imagery (Wayback 2018-06-27)",
+        "release_num": 11334,
+        "anchors": [
+          {
+            "field": "post_date",
+            "date": "2018-06-21"
+          }
+        ]
+      },
+      {
+        "metadata_release": "2018_r11",
+        "release_date": "2018-08-15",
+        "release_title": "World Imagery (Wayback 2018-08-15)",
+        "release_num": 1858,
+        "anchors": [
+          {
+            "field": "reference_end_inclusive",
+            "date": "2018-08-05"
+          }
+        ]
+      }
+    ]
+  },
+  "queries": [
+    {
+      "query_id": "wayback-config",
+      "url": "https://s3-us-west-2.amazonaws.com/config.maptiles.arcgis.com/waybackconfig.json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/wayback-config.response",
+      "response_sha256": "6096e5fbc6e38789308e314e140e9a34a01a83bb4957506cd3529cf70e2161b9",
+      "response_bytes": 107873,
+      "status": "complete",
+      "parsed_releases": 200
+    },
+    {
+      "query_id": "site-09-airbus-9",
+      "url": "https://portal.intelligence-airbusds.com/arcgis/rest/services/OneAtlas/OADConstellationArchive/MapServer/9/query?where=acquisitiondate+%3E%3D+DATE+%272018-05-02%27+AND+acquisitiondate+%3C+DATE+%272018-08-06%27&geometry=621960.0%2C5563580.0%2C622600.0%2C5564220.0&geometryType=esriGeometryEnvelope&inSR=32636&outSR=32636&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=true&f=geojson&resultRecordCount=100&orderByFields=acquisitiondate+ASC",
+      "transport_status": "http_error",
+      "http_status": 403,
+      "transport_error": null,
+      "response_file": "raw/site-09-airbus-9.response",
+      "response_sha256": "c996c0469ef05ff6fdd1f7cefbc3f7e109bb21969de42fcf591498a828a7ad5f",
+      "response_bytes": 134,
+      "status": "http_error",
+      "records": [],
+      "site_id": "site-09",
+      "catalogue": "Airbus",
+      "layer": 9,
+      "platform": "Pl\u00e9iades"
+    },
+    {
+      "query_id": "site-09-airbus-14",
+      "url": "https://portal.intelligence-airbusds.com/arcgis/rest/services/OneAtlas/OADConstellationArchive/MapServer/14/query?where=acquisitiondate+%3E%3D+DATE+%272018-05-02%27+AND+acquisitiondate+%3C+DATE+%272018-08-06%27&geometry=621960.0%2C5563580.0%2C622600.0%2C5564220.0&geometryType=esriGeometryEnvelope&inSR=32636&outSR=32636&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=true&f=geojson&resultRecordCount=100&orderByFields=acquisitiondate+ASC",
+      "transport_status": "http_error",
+      "http_status": 403,
+      "transport_error": null,
+      "response_file": "raw/site-09-airbus-14.response",
+      "response_sha256": "c996c0469ef05ff6fdd1f7cefbc3f7e109bb21969de42fcf591498a828a7ad5f",
+      "response_bytes": 134,
+      "status": "http_error",
+      "records": [],
+      "site_id": "site-09",
+      "catalogue": "Airbus",
+      "layer": 14,
+      "platform": "SPOT"
+    },
+    {
+      "query_id": "site-09-wayback-2018_r07",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2018_r07/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/site-09-wayback-2018_r07.response",
+      "response_sha256": "5ab4911f39c6e18323f1058865872ec2fd6237606f8f1bca3388c5d8d8933f74",
+      "response_bytes": 797,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 503312,
+          "capture_date_utc": "2012-09-13",
+          "release_date": "2018-05-16",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "DigitalGlobe",
+          "sensor": "WV02",
+          "sampling_m": 0.5,
+          "accuracy_m": 10.2,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ],
+      "site_id": "site-09",
+      "catalogue": "Esri Wayback",
+      "layer": 6,
+      "release": {
+        "metadata_release": "2018_r07",
+        "release_date": "2018-05-16",
+        "release_title": "World Imagery (Wayback 2018-05-16)",
+        "release_num": 32337,
+        "anchors": [
+          {
+            "field": "reference_start_inclusive",
+            "date": "2018-05-02"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "site-09-wayback-2018_r09",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2018_r09/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/site-09-wayback-2018_r09.response",
+      "response_sha256": "7101fa67a6b9faa0ca99a783f7b37a9910271c32876f7321255adfa794211165",
+      "response_bytes": 797,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 799010,
+          "capture_date_utc": "2012-09-13",
+          "release_date": "2018-06-27",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "DigitalGlobe",
+          "sensor": "WV02",
+          "sampling_m": 0.5,
+          "accuracy_m": 10.2,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ],
+      "site_id": "site-09",
+      "catalogue": "Esri Wayback",
+      "layer": 6,
+      "release": {
+        "metadata_release": "2018_r09",
+        "release_date": "2018-06-27",
+        "release_title": "World Imagery (Wayback 2018-06-27)",
+        "release_num": 11334,
+        "anchors": [
+          {
+            "field": "post_date",
+            "date": "2018-06-21"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "site-09-wayback-2018_r11",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2018_r11/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/site-09-wayback-2018_r11.response",
+      "response_sha256": "2db8de993f25c5ab58b0d24bcb2c7f006bf27ea39a9a31b333ea5c5c039c865e",
+      "response_bytes": 797,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 798825,
+          "capture_date_utc": "2012-09-13",
+          "release_date": "2018-08-15",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "DigitalGlobe",
+          "sensor": "WV02",
+          "sampling_m": 0.5,
+          "accuracy_m": 10.2,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ],
+      "site_id": "site-09",
+      "catalogue": "Esri Wayback",
+      "layer": 6,
+      "release": {
+        "metadata_release": "2018_r11",
+        "release_date": "2018-08-15",
+        "release_title": "World Imagery (Wayback 2018-08-15)",
+        "release_num": 1858,
+        "anchors": [
+          {
+            "field": "reference_end_inclusive",
+            "date": "2018-08-05"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "site-09-landsat-8",
+      "url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/query?where=Category+%3D+1+AND+AcquisitionDate+%3E%3D+DATE+%272018-05-02%27+AND+AcquisitionDate+%3C+DATE+%272018-08-06%27&geometry=621960.0%2C5563580.0%2C622600.0%2C5564220.0&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&orderByFields=AcquisitionDate+ASC%2COBJECTID+ASC&outFields=OBJECTID%2CLANDSAT_PRODUCT_ID%2CName%2CAcquisitionDate%2CCloudCover%2CSensorName%2CCategory&returnGeometry=false&resultRecordCount=24&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/site-09-landsat-8.response",
+      "response_sha256": "f79c735bdae506a10c7960e5a0e22a3f384660f9e9cfa9c4c12b38ab4730d580",
+      "response_bytes": 7647,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1682379,
+          "scene_id": "LC08_L1TP_179025_20180502_20200901_02_T1",
+          "capture_date_utc": "2018-05-02",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.0001,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 1,
+          "object_id": 1662901,
+          "scene_id": "LC08_L1TP_178025_20180511_20200901_02_T1",
+          "capture_date_utc": "2018-05-11",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.0003,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 2,
+          "object_id": 1682380,
+          "scene_id": "LC08_L1TP_179025_20180518_20200901_02_T1",
+          "capture_date_utc": "2018-05-18",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.8733,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 3,
+          "object_id": 1662902,
+          "scene_id": "LC08_L1TP_178025_20180527_20200901_02_T1",
+          "capture_date_utc": "2018-05-27",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.0002,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 4,
+          "object_id": 1681371,
+          "scene_id": "LC08_L1GT_179025_20180603_20200831_02_T2",
+          "capture_date_utc": "2018-06-03",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.9999,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 5,
+          "object_id": 1662903,
+          "scene_id": "LC08_L1TP_178025_20180612_20200831_02_T1",
+          "capture_date_utc": "2018-06-12",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.6262,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 6,
+          "object_id": 1682381,
+          "scene_id": "LC08_L1TP_179025_20180619_20200831_02_T1",
+          "capture_date_utc": "2018-06-19",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.1735,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 7,
+          "object_id": 1662904,
+          "scene_id": "LC08_L1TP_178025_20180628_20200831_02_T1",
+          "capture_date_utc": "2018-06-28",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.5935,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 8,
+          "object_id": 1682382,
+          "scene_id": "LC08_L1TP_179025_20180705_20200831_02_T1",
+          "capture_date_utc": "2018-07-05",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.3265,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 9,
+          "object_id": 1662905,
+          "scene_id": "LC08_L1TP_178025_20180714_20200831_02_T1",
+          "capture_date_utc": "2018-07-14",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.3024,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 10,
+          "object_id": 1682383,
+          "scene_id": "LC08_L1TP_179025_20180721_20200831_02_T1",
+          "capture_date_utc": "2018-07-21",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.6462,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        },
+        {
+          "feature_index": 11,
+          "object_id": 1662906,
+          "scene_id": "LC08_L1TP_178025_20180730_20200831_02_T1",
+          "capture_date_utc": "2018-07-30",
+          "capture_in_reference_window": true,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "catalogue_cloud_pct": 0.0297,
+          "panchromatic_sampling_m": 15,
+          "multispectral_sampling_m": 30,
+          "reference_role": "coarse_context_only",
+          "access": "public catalogue metadata; pixels unexamined"
+        }
+      ],
+      "site_id": "site-09",
+      "catalogue": "Esri Landsat 8",
+      "reference_role": "coarse_context_only"
+    }
+  ],
+  "limitations": [
+    "Archive visibility and public access vary. Empty responses cover the queried public layers and dates.",
+    "Airbus acquisition and publication dates are distinct. Catalogue cloud is scene-level metadata.",
+    "Airbus scene sample spacing and scene imagery access remain unverified.",
+    "Wayback release dates date the mosaic version. SRC_DATE2 dates the source listed in that version.",
+    "A full footprint is spatial metadata. Crop clarity, land cover and event timing require pixel evidence.",
+    "Landsat 8 provides coarse context at 15 m panchromatic and 30 m multispectral sampling."
+  ],
+  "reference_imagery_acquired": false,
+  "reference_roster_selected": false,
+  "labels_approved": 0,
+  "request_origins": {
+    "wayback-config": "network",
+    "site-09-airbus-9": "network",
+    "site-09-airbus-14": "network",
+    "site-09-wayback-2018_r07": "network",
+    "site-09-wayback-2018_r09": "network",
+    "site-09-wayback-2018_r11": "network",
+    "site-09-landsat-8": "network"
+  },
+  "network_requests": 7,
+  "retry_from_sha256": null
+}
