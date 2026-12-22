@@ -24,3 +24,7 @@ Three metadata-only batches freeze one lead in each remaining V36 group
 before further searches. They use the five V36 Tier 1 leads and retain
 two mixed-tier records separately. Do not promote mixed-tier records
 as Tier 1. No new group is visually exposed by metadata.
+
+The first Git snapshot normalised the Wayback configuration line endings.
+The follow-up restores the original bytes using a narrow Git attribute.
+All staged reference files match the original replay checksums.
