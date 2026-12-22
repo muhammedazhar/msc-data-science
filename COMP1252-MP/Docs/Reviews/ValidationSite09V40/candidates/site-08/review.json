@@ -1,0 +1,39 @@
+{
+  "schema_version": 40,
+  "site_id": "site-08",
+  "group_id": "group-5891bafbec8c19a07e4f",
+  "event_id": "event-a5b59d1014a3b2945a3d",
+  "status": "insufficient_reference_evidence",
+  "reviewers": 1,
+  "reviewer_type": "AI",
+  "used_model_predictions": false,
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "landsat-plain.png": "01ddc2b8f4ec464ff44b7cec5eeaee4c5539f9d5f63e8028a4bed0294ffac512",
+    "landsat-outlined.png": "821a7466288380117d08f843531504a1f7b1169ce517f9e63fd811aeba240fc9"
+  },
+  "observations": [
+    {
+      "date": "2018-01-26",
+      "target": "A compact bright white patch already covers most of the target. No reliable earlier canopy is visible at that location.",
+      "control": "Dark mottled tones on the west give way to brown at the eastern edge. Whole-square forest is uncertain."
+    },
+    {
+      "date": "2018-02-20",
+      "target": "The target has a pale upper part and meets a dark diagonal at the lower right. The earlier white patch prevents a reliable transition assessment.",
+      "control": "A light veil crosses the square. The earlier pattern cannot be followed confidently."
+    }
+  ],
+  "suitable_for_stage_2": false,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null,
+  "later_reference_offset_days_from_fixed_sentinel_after": 14,
+  "evidence_sha256": {
+    "packet.json": "a10eddace7a1bf59ff5ae4097c8bc5ff8468c01a4ed5fd6a408b74c23412303d",
+    "metadata.json": "619251775f2d082779d1f3e81ea9bc041409e5c87dda768c6eb2633d2d3ee952",
+    "verification.json": "bf3d8251b57710a5b568880485b70eb80c84406460a4e20bc1fe6cbd70f9be2f"
+  }
+}

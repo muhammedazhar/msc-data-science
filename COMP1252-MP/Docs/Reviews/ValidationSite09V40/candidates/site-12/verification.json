@@ -1,0 +1,37 @@
+{
+  "schema_version": 35,
+  "execution_status": "completed",
+  "mode": "verify",
+  "protocol_sha256": "936ee78c5dc8aedd7aa6c1641a44ea443b5bb957e07a6da0e0562b7f74c54791",
+  "sentinel_jp2_reads": 0,
+  "model_executions": 0,
+  "labels_approved": 0,
+  "image_requests": 0,
+  "verified_packet_metadata_sha256": "7ea2bfdf72c32ffc9d4aa1acd8280c2a2af781a5e401b91ec5fa98107b75ee52",
+  "verified_artifact_sha256": {
+    "landsat-2018-02-20.png": "2227d7bdc47057bc81ad03d2f7bd8147cbd8b8e0c5e37e7ad946b6d134d9901d",
+    "landsat-2018-04-09.png": "4bdd93acbaeb0429c05b285adff62f4a2a5e4ae882d02e4a6c294414a5c39222",
+    "landsat-outlined.png": "e5a997ac2e910e777d431dda84f5ea7a2e39487cf0d6e7ee2bb2416621dd2229",
+    "landsat-plain.png": "1a99b5ccd6dabf9e51b74bdd3b6dd68c5c95f9617604bc23d3d1b126f9962c65",
+    "packet.json": "39c57cd1bd218b7636710d26e6e8090bfa92bd3ad3232eec075985f216b9c9e4"
+  },
+  "byte_identical_replay": true,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 115.8,
+    "worker_high_water_rss_mib": 139.25,
+    "minimum_available_gib_sampled": 4.9,
+    "elapsed_seconds": 0.51,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 120,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 16,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

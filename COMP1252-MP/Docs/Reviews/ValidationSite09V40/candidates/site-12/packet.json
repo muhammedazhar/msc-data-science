@@ -1,0 +1,140 @@
+{
+  "schema_version": 35,
+  "site_id": "site-12",
+  "group_id": "group-58c8214410b5de7faec0",
+  "event_id": "event-850731b8f17b4b09ce71",
+  "grid": {
+    "crs": "EPSG:32636",
+    "transform": [
+      10.0,
+      0.0,
+      623800.0,
+      0.0,
+      -10.0,
+      5555580.0
+    ],
+    "width": 64,
+    "height": 64,
+    "bounds": [
+      623800.0,
+      5554940.0,
+      624440.0,
+      5555580.0
+    ]
+  },
+  "control": {
+    "row": 2,
+    "col": 36,
+    "width": 16,
+    "height": 16,
+    "pixels": 256,
+    "bounds": [
+      624160.0,
+      5555400.0,
+      624320.0,
+      5555560.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      624140.0,
+      5555380.0,
+      624340.0,
+      5555580.0
+    ],
+    "context_width": 20,
+    "context_height": 20,
+    "context_pixels": 400,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "sentinel_pair": {
+    "pre_date": "2018-02-21",
+    "post_date": "2018-03-13",
+    "pre_scene_id": "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+    "post_scene_id": "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+    "interval_days": 20,
+    "relative_orbit": 64,
+    "processing_baseline": "02.06",
+    "catalogue_cloud_percent": [
+      58.395,
+      26.7259
+    ],
+    "later_metadata_scene_ids": [
+      "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139",
+      "S2A_MSIL1C_20180323T083621_N0206_R064_T36UXA_20180323T105303",
+      "S2B_MSIL1C_20180407T083559_N0206_R064_T36UXA_20180407T123555",
+      "S2A_MSIL1C_20180412T083651_N0206_R064_T36UXA_20180412T104659",
+      "S2A_MSIL1C_20180422T083601_N0206_R064_T36UXA_20180422T104356"
+    ],
+    "stable_only_earlier_scene_options": [],
+    "site_id": "site-12",
+    "group_id": "group-58c8214410b5de7faec0",
+    "sentinel_minus_landsat_before_days": 1,
+    "sentinel_minus_landsat_after_days": -27,
+    "date_gap_notes": {
+      "before": "landsat_earlier",
+      "after": "landsat_later",
+      "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+    },
+    "score": [
+      58.395,
+      1,
+      1,
+      27,
+      58.395,
+      20,
+      "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+      "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413"
+    ]
+  },
+  "source_preview_size_pixels": [
+    43,
+    43
+  ],
+  "display_resampling": "nearest",
+  "mask_sha256": {
+    "anchor": "b02134c6eee5fc8ea48a1eaa6613386da2af6bc4dc124adc5466fc4f3d5ac8c3",
+    "target": "b02134c6eee5fc8ea48a1eaa6613386da2af6bc4dc124adc5466fc4f3d5ac8c3",
+    "interior": "8343ff10593b07a0d4c9d5a3c7cc350a4a26a978b9f22caecc496a8b27122d3a",
+    "earlier_annotation": "d1e7c52a64f10c0be9779858efb7c62104e0c314862cbf77446826e810ee9628",
+    "target_context": "eabf063bf9b1fd35f0ac7ee616d87790afe2e4527010493d5d3b344e0912f22e",
+    "control": "d7c6c5fbaa9d103821e1a851d8cad55eb43e19fae79f4e581c072e78397c607b",
+    "control_context": "363c94f13a157e7b212992fc19ddc162d95ba67ef0ce152c12ba5418694a108e"
+  },
+  "receipts": [
+    {
+      "scene_id": "LC08_L1TP_178025_20180220_20200902_02_T1",
+      "capture_time_utc": "2018-02-20T08:30:25.360775Z",
+      "source_url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=623800.0%2C5554940.0%2C624440.0%2C5555580.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662897%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=image",
+      "usgs_item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180220_20200902_02_T1",
+      "tier": "T1",
+      "scene_cloud_percent": 71.96,
+      "filename": "landsat-2018-02-20.png",
+      "bytes": 3297,
+      "sha256": "2227d7bdc47057bc81ad03d2f7bd8147cbd8b8e0c5e37e7ad946b6d134d9901d"
+    },
+    {
+      "scene_id": "LC08_L1TP_178025_20180409_20201015_02_T1",
+      "capture_time_utc": "2018-04-09T08:30:01.457451Z",
+      "source_url": "https://landsat2.arcgis.com/arcgis/rest/services/Landsat8_PanSharpened/ImageServer/exportImage?bbox=623800.0%2C5554940.0%2C624440.0%2C5555580.0&bboxSR=32636&imageSR=32636&size=43%2C43&format=png24&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B1662899%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D&f=image",
+      "usgs_item_url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l1/items/LC08_L1TP_178025_20180409_20201015_02_T1",
+      "tier": "T1",
+      "scene_cloud_percent": 1.65,
+      "filename": "landsat-2018-04-09.png",
+      "bytes": 4064,
+      "sha256": "4bdd93acbaeb0429c05b285adff62f4a2a5e4ae882d02e4a6c294414a5c39222"
+    }
+  ],
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "boards_sha256": {
+    "landsat-plain.png": "1a99b5ccd6dabf9e51b74bdd3b6dd68c5c95f9617604bc23d3d1b126f9962c65",
+    "landsat-outlined.png": "e5a997ac2e910e777d431dda84f5ea7a2e39487cf0d6e7ee2bb2416621dd2229"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 40,
+  "site_id": "site-05",
+  "group_id": "group-39a6ef5f87367c9d5722",
+  "event_id": "event-86043cfa88f2eb0c7719",
+  "status": "insufficient_reference_evidence",
+  "reviewers": 1,
+  "reviewer_type": "AI",
+  "used_model_predictions": false,
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "landsat-plain.png": "dbaa48205a87ef250b1bf03848dc590723ed24008d9f444c8a6e88eb8f22dc33",
+    "landsat-outlined.png": "6803eec62c17c0d65fb743a9b65b621c0c1fc5a9ba66ea033d624dd7639d096d"
+  },
+  "observations": [
+    {
+      "date": "2018-02-20",
+      "target": "The target is a diffuse pale patch south of a darker diagonal mark. There is little texture to distinguish forest from other land cover.",
+      "control": "The north-east control crosses a darker patch and a lighter diagonal. Its forest class is unresolved."
+    },
+    {
+      "date": "2018-04-09",
+      "target": "A brilliant white feature extends over the target and beyond its northern edge. It obscures surface detail. Its brightness alone cannot establish clearing.",
+      "control": "Green at the western edge, with a white patch and a dark purple band to the east. Neither class nor stability across the square is clear."
+    }
+  ],
+  "suitable_for_stage_2": false,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null,
+  "later_reference_offset_days_from_fixed_sentinel_after": 27,
+  "evidence_sha256": {
+    "packet.json": "7886e3e96d5dfc4b44ddf2abc2a3fc140b0fa87ba1c6597a0e05e4289f546f6d",
+    "metadata.json": "af38b5e4bbaaa0ff1a5253296ab00823e889cde60d17109d7223ada40c5fc5d8",
+    "verification.json": "835c4a5dff885f1cf2fc220b5913320886fe474ebf5c21a455e23738d93e7f8c"
+  }
+}

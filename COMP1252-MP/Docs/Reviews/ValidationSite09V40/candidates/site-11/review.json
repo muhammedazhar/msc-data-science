@@ -1,0 +1,39 @@
+{
+  "schema_version": 40,
+  "site_id": "site-11",
+  "group_id": "group-2bd8cabc1e40523db92f",
+  "event_id": "event-618ae9b686de8af6dd0b",
+  "status": "insufficient_reference_evidence",
+  "reviewers": 1,
+  "reviewer_type": "AI",
+  "used_model_predictions": false,
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "landsat-plain.png": "6af64cc7f1e4f4150e7a7263505317ceb3da1b0b270680559a15906b8df2bf6e",
+    "landsat-outlined.png": "8af6ce5bac5026c9cd23d8d2c186afb188b37f3422d44d35a08a30372558c1e6"
+  },
+  "observations": [
+    {
+      "date": "2018-01-26",
+      "target": "The thin east-west target crosses a pale central area into a brown patch in the east. No continuous earlier forest can be identified.",
+      "control": "Very pale in the west and pale mauve in the east. No confident forest identification."
+    },
+    {
+      "date": "2018-02-20",
+      "target": "A broad sloping band crosses the thin strip. The tonal boundary continues outside the polygon and no clear target-shaped opening is discernible.",
+      "control": "The north-west square is darker in the west with a diffuse lighter edge. Persistent forest over the whole square is uncertain."
+    }
+  ],
+  "suitable_for_stage_2": false,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null,
+  "later_reference_offset_days_from_fixed_sentinel_after": 14,
+  "evidence_sha256": {
+    "packet.json": "44839039b556554b240a86a561250a93c7dd3718d2fa42e9d0cc1e044c338def",
+    "metadata.json": "fa1ebfb2cf76aba37d9c2a4907276421c39b79c3990f9e25388cb0287575d97b",
+    "verification.json": "f6f2ae2734790333f4071c2b9835a88343034334c8e9536cc5a856c47410fc13"
+  }
+}

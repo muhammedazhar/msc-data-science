@@ -1,0 +1,35 @@
+{
+  "schema_version": 35,
+  "execution_status": "completed",
+  "mode": "prepare",
+  "protocol_sha256": "30cb2b50ffd6f80942c8d5cdd152e32bf7ee5e8fcc31cf4e7ec0015c5cc01f52",
+  "sentinel_jp2_reads": 0,
+  "model_executions": 0,
+  "labels_approved": 0,
+  "image_requests": 2,
+  "artifact_sha256": {
+    "landsat-2018-02-20.png": "e265b6690d6537606f5bd66c8a86ab4706fd82bfc362768a9b3614347e03ee1a",
+    "landsat-2018-04-09.png": "7f8ecf33fb9bae867456dd60d264231451133c542f2e2f4917f23d030613e674",
+    "landsat-outlined.png": "6803eec62c17c0d65fb743a9b65b621c0c1fc5a9ba66ea033d624dd7639d096d",
+    "landsat-plain.png": "dbaa48205a87ef250b1bf03848dc590723ed24008d9f444c8a6e88eb8f22dc33",
+    "packet.json": "7886e3e96d5dfc4b44ddf2abc2a3fc140b0fa87ba1c6597a0e05e4289f546f6d"
+  },
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 137.6,
+    "worker_high_water_rss_mib": 146.05,
+    "minimum_available_gib_sampled": 4.92,
+    "elapsed_seconds": 3.31,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 120,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 16,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

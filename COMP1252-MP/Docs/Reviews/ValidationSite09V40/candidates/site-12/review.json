@@ -1,0 +1,39 @@
+{
+  "schema_version": 40,
+  "site_id": "site-12",
+  "group_id": "group-58c8214410b5de7faec0",
+  "event_id": "event-850731b8f17b4b09ce71",
+  "status": "insufficient_reference_evidence",
+  "reviewers": 1,
+  "reviewer_type": "AI",
+  "used_model_predictions": false,
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "landsat-plain.png": "1a99b5ccd6dabf9e51b74bdd3b6dd68c5c95f9617604bc23d3d1b126f9962c65",
+    "landsat-outlined.png": "e5a997ac2e910e777d431dda84f5ea7a2e39487cf0d6e7ee2bb2416621dd2229"
+  },
+  "observations": [
+    {
+      "date": "2018-02-20",
+      "target": "The shape immediately north of the older annotation is mostly featureless grey-pink. The broad pale veil limits the earlier forest assessment.",
+      "control": "Pale, becoming brighter towards the north-east. No clear ground detail across the control."
+    },
+    {
+      "date": "2018-04-09",
+      "target": "A white and cream patch crosses the target, the earlier annotation and neighbouring ground. Its boundary does not isolate the proposed new loss.",
+      "control": "The control spans brown and pale vertical bands and a dark green eastern edge. The full context is mixed."
+    }
+  ],
+  "suitable_for_stage_2": false,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null,
+  "later_reference_offset_days_from_fixed_sentinel_after": 27,
+  "evidence_sha256": {
+    "packet.json": "39c57cd1bd218b7636710d26e6e8090bfa92bd3ad3232eec075985f216b9c9e4",
+    "metadata.json": "7ea2bfdf72c32ffc9d4aa1acd8280c2a2af781a5e401b91ec5fa98107b75ee52",
+    "verification.json": "aa8a66cec063033e6982ce2270dd8ce0d808c127be18f3a880ee7ea3939f0b7f"
+  }
+}

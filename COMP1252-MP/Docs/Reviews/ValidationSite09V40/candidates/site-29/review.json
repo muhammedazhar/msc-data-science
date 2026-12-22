@@ -1,0 +1,39 @@
+{
+  "schema_version": 40,
+  "site_id": "site-29",
+  "group_id": "group-c9f42c2e8cda2d638544",
+  "event_id": "event-4a3af384bfa5e97ad4ef",
+  "status": "insufficient_reference_evidence",
+  "reviewers": 1,
+  "reviewer_type": "AI",
+  "used_model_predictions": false,
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "landsat-plain.png": "26f78275be65d23edfe6f5977ba0f3d5f5c5b4d18dd2cbccc7cdfcfa0d416912",
+    "landsat-outlined.png": "b89b129a83e97a6369dcb1cfb3ed3444336bc1ee0b48c4a33629f9e08c689b56"
+  },
+  "observations": [
+    {
+      "date": "2018-02-20",
+      "target": "The small southern tip below the older annotation meets a dark diagonal band. The rest is diffusely pale. Prior forest is unresolved.",
+      "control": "The southern control is washed out, with a white patch to its east. No clear canopy detail."
+    },
+    {
+      "date": "2018-03-24",
+      "target": "A bright diagonal streak lies mainly within the older annotation. The adjacent tip crosses a dark edge. A distinct new opening cannot be separated from that edge.",
+      "control": "The square is dark brown with an internal tonal gradient. The large change in scene brightness limits comparison."
+    }
+  ],
+  "suitable_for_stage_2": false,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null,
+  "later_reference_offset_days_from_fixed_sentinel_after": 18,
+  "evidence_sha256": {
+    "packet.json": "7f6a78644d805b5351059db9784138e73cdbb60dbb7e37e89c3b0ffed688ca78",
+    "metadata.json": "2d6315cdf1f235042ece62f5c744b56ecff7ae5054e7f120ff8e2bdeaf5455e0",
+    "verification.json": "ef58c6168c6c5342d9acdfb759ad47a246129f5494aea936997c69778871b8fe"
+  }
+}

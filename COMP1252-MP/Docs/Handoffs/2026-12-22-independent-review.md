@@ -98,3 +98,24 @@ can rely on scene cloud or annual forest classification alone.
 Sample the first configured Wayback release in each half of 2019–2026
 for the same site-09 grid and actual capture window. Keep the original
 2018 queries and distinguish partial archive sampling from full coverage.
+
+## Remaining group dispositions
+
+The [exposure register](../Reviews/ValidationSite09V40/exposure.json)
+retains all 17 earlier groups and adds five. Each pair has a packet,
+resource receipt, byte-identical offline verification and direct AI
+inspection, plain then outlined. The previews remain local. No pair
+established the three required classes together.
+
+| Site | Landsat dates in 2018 | Reason for holding before Stage 2 |
+| --- | --- | --- |
+| [29](../Reviews/ValidationSite09V40/candidates/site-29/review.json) | 20 February and 24 March | Small tip beside the prior annotation and a dark edge. Earlier control washed out. |
+| [11](../Reviews/ValidationSite09V40/candidates/site-11/review.json) | 26 January and 20 February | Tonal boundaries cross the thin target. No clear new opening. |
+| [05](../Reviews/ValidationSite09V40/candidates/site-05/review.json) | 20 February and 9 April | Little earlier texture. Bright feature obscures the later target. |
+| [08](../Reviews/ValidationSite09V40/candidates/site-08/review.json) | 26 January and 20 February | Bright patch already covers the earlier target. Later control veiled. |
+| [12](../Reviews/ValidationSite09V40/candidates/site-12/review.json) | 20 February and 9 April | Diffuse earlier cover and a later pale patch extending across prior loss. Mixed control. |
+
+Keep all 22 exposed group IDs when planning further work. Two groups
+remain unexposed in this search, represented by sites 26 and 04. Each
+has a Tier 2 earlier reference. This comparison does not exhaust the
+91 validation groups. No test group or model output was inspected.
