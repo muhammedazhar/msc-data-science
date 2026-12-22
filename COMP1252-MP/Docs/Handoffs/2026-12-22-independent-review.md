@@ -45,3 +45,11 @@ five matching QA archives and allow at most eight additional cloud calls
 and 88 band requests on the same grid. The 2 May control remains
 supplementary outside this window. Keep the predeclared seven dated
 reference pairs for separate bounded checks.
+
+## Source audit before opening the timeline
+
+The [source inventory](../Reviews/ValidationSite09V40/sources/sources.json)
+verified all 464 QA assets for the eight additional observations against
+original SAFE MD5 entries or the earlier SHA-256 receipts. Five existing
+observations bind to V37 and V38. Keep cloud caches local. Source
+preparation peaked at 152.61 MiB. Full timeline inspection is pending.

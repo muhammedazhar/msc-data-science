@@ -151,3 +151,8 @@ From `COMP1252-MP`, replay the V40 reference metadata with
 
 To recheck the seven remaining group leads and map controls offline from
 `COMP1252-MP`, run `python Solutions/compare_remaining_groups.py --mode verify --source Docs/Reviews/ValidationSite09V40/comparison --output Datasets/ValidationPilot/new-comparison-replay`.
+
+For the V40 timeline the `sources`, `capture` and `packet` phases bind
+the 13 local dates to the original grid. Keep raw caches local. From
+`COMP1252-MP` with the V40 snapshots present, replay with
+`python Solutions/site09_timeline.py --mode verify --source Docs/Reviews/ValidationSite09V40/timeline --output Datasets/ValidationPilot/new-timeline-verification`.
