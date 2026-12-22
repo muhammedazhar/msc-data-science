@@ -131,3 +131,14 @@ contains the [blank assessment](../Reviews/ValidationSite09V40/class-review.md)
 and eight hash-checked boards, numbered in the V39 viewing order.
 Keep earlier conclusions separate from anyone providing an independent
 reading. No reviewer was contacted. The existing rejection stays in force.
+
+## Supplementary site-09 map search
+
+The [first sample](../Reviews/ValidationSite09V40/later_releases/releases.json)
+returned six records and ten timeouts. One [bounded retry](../Reviews/ValidationSite09V40/later_retry/releases.json)
+recovered eight more. Of 16 later releases, two use September 2012
+imagery and twelve use July 2015 imagery. The two sampled 2021 requests
+timed out again. Both response sets replayed offline. No verified
+capture falls in the May–August 2018 window. The missing releases and
+the denied Airbus requests leave coverage unknown. This search cannot
+exclude the existence of other dated evidence.

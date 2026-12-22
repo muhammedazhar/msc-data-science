@@ -1,0 +1,415 @@
+{
+  "config_sha256": "6096e5fbc6e38789308e314e140e9a34a01a83bb4957506cd3529cf70e2161b9",
+  "queries": {
+    "2019_r00": {
+      "query_id": "2019_r00",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2019_r00/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2019_r00.response",
+      "response_sha256": "72456560af3535ea9249c7a7bbbe8487123b885d8438c56367eceae393d4df80",
+      "response_bytes": 797,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 752274,
+          "capture_date_utc": "2012-09-13",
+          "release_date": "2019-01-09",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "DigitalGlobe",
+          "sensor": "WV02",
+          "sampling_m": 0.5,
+          "accuracy_m": 8.47,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2019_r09": {
+      "query_id": "2019_r09",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2019_r09/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2019_r09.response",
+      "response_sha256": "b08ad70a4b777d68e87ff226665d854b80d76235ed7f50a83eb6292aec042b89",
+      "response_bytes": 797,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 756689,
+          "capture_date_utc": "2012-09-13",
+          "release_date": "2019-07-17",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "DigitalGlobe",
+          "sensor": "WV02",
+          "sampling_m": 0.5,
+          "accuracy_m": 8.47,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2020_r01": {
+      "query_id": "2020_r01",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2020_r01/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2020_r01.response",
+      "response_sha256": "2860c365b05551aa3a0b19cc6b6551411149781c2e7278d63fde68e2ddd0636a",
+      "response_bytes": 813,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 747865,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2020-01-08",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "DigitalGlobe",
+          "sensor": "GE01",
+          "sampling_m": 0.46,
+          "accuracy_m": 8.47,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2020_r09": {
+      "query_id": "2020_r09",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2020_r09/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2020_r09.response",
+      "response_sha256": "de373861a25c1c952bb3a9b01efdfa1f92b4331770358629a5bbfe96bd303304",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 840930,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2020-07-01",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 1.2,
+          "accuracy_m": 8.47,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2021_r01": {
+      "query_id": "2021_r01",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2021_r01/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "request_failed",
+      "http_status": null,
+      "transport_error": "The read operation timed out",
+      "status": "request_failed",
+      "records": []
+    },
+    "2021_r10": {
+      "query_id": "2021_r10",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2021_r10/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "request_failed",
+      "http_status": null,
+      "transport_error": "The read operation timed out",
+      "status": "request_failed",
+      "records": []
+    },
+    "2022_r00": {
+      "query_id": "2022_r00",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2022_r00/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2022_r00.response",
+      "response_sha256": "1ca7d6df2a09da7dbec026c2710ed389823b77d39ef3ff00d6ab1ba3385196fe",
+      "response_bytes": 774,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1137738,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2022-01-12",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.5,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2022_r09": {
+      "query_id": "2022_r09",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2022_r09/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2022_r09.response",
+      "response_sha256": "b3cce599f0b608aa1f45600ce58426ff5dc0ee7579f38fa6a9f6be2a37284d4b",
+      "response_bytes": 774,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1502476,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2022-07-21",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.5,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2023_r00": {
+      "query_id": "2023_r00",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r00/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2023_r00.response",
+      "response_sha256": "5275118a349a26e30439d1567047c4e509b512e4516134e3943a20314b55dd02",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1651873,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2023-01-11",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2023_r07": {
+      "query_id": "2023_r07",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2023_r07/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2023_r07.response",
+      "response_sha256": "658e91597bb5694f590e28a3627a2ff1538fc8e72e47f05b3501e00cb55b5847",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1160582,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2023-08-10",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2024_r00": {
+      "query_id": "2024_r00",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r00/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2024_r00.response",
+      "response_sha256": "534afb2d5f0055fba5d61eb90bc2edc9ca94645d5d916ef825af68f20648a5b4",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1656557,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2024-01-18",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2024_r08": {
+      "query_id": "2024_r08",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r08/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2024_r08.response",
+      "response_sha256": "8f3f91051873622015efc6081d81f39ed9c0f5bfdac7153f4afded7b39ceb271",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1598862,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2024-08-15",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2025_r01": {
+      "query_id": "2025_r01",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r01/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2025_r01.response",
+      "response_sha256": "082fd104314c588582445657b2d8e4105e1478a272821db4025bb5a6d2a8f4f8",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1090613,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2025-01-30",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2025_r07": {
+      "query_id": "2025_r07",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r07/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2025_r07.response",
+      "response_sha256": "02a973e5ac7941db28a9bb0c53e12b6ed6f88b9ca18dfb96717ae60cb1f342e5",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 1544137,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2025-07-31",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Maxar",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2026_r01": {
+      "query_id": "2026_r01",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2026_r01/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2026_r01.response",
+      "response_sha256": "f417d248aed43e933e0415d1d456b8db8fef9824385ea2c0ec4b4d5155b08122",
+      "response_bytes": 790,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 759260,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2026-01-29",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Vantor",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    },
+    "2026_r07": {
+      "query_id": "2026_r07",
+      "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2026_r07/MapServer/6/query?where=1%3D1&geometry=%7B%22xmin%22%3A621960.0%2C%22ymin%22%3A5563580.0%2C%22xmax%22%3A622600.0%2C%22ymax%22%3A5564220.0%2C%22spatialReference%22%3A%7B%22wkid%22%3A32636%7D%7D&geometryType=esriGeometryEnvelope&inSR=32636&spatialRel=esriSpatialRelWithin&outFields=OBJECTID%2CSRC_DATE2%2CNICE_DESC%2CSRC_DESC%2CSAMP_RES%2CSRC_ACC&returnGeometry=false&f=json",
+      "transport_status": "received",
+      "http_status": 200,
+      "transport_error": null,
+      "response_file": "raw/2026_r07.response",
+      "response_sha256": "5b01252766d8c1e2e190688476c9440b12e4a8d11d236f40308efaacea301de2",
+      "response_bytes": 791,
+      "status": "complete",
+      "records": [
+        {
+          "feature_index": 0,
+          "object_id": 4259423,
+          "capture_date_utc": "2015-07-04",
+          "release_date": "2026-08-05",
+          "capture_in_reference_window": false,
+          "capture_on_or_before_release": true,
+          "source": "Vantor",
+          "sensor": "GE01",
+          "sampling_m": 0.6,
+          "accuracy_m": 5,
+          "full_crop_coverage": true,
+          "coverage_basis": "provider Within query on projected crop",
+          "access": "public Wayback display metadata; image use terms and pixels unexamined"
+        }
+      ]
+    }
+  }
+}

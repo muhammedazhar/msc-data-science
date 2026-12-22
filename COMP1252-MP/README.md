@@ -163,3 +163,7 @@ mode and samples later releases in `wayback` mode. The V35 renderer
 accepts the new fixed site protocols in
 `Docs/Reviews/ValidationStage1SearchV35/v40_protocols/`. Keep the local
 source previews and verify without re-downloading them.
+
+From `COMP1252-MP` replay the supplementary site-09 map metadata offline
+with `python Solutions/check_dated_references.py --mode verify --source Docs/Reviews/ValidationSite09V40/later_retry --output Datasets/ValidationPilot/new-release-replay`.
+The one-off transport retry is complete. Retain both archives.

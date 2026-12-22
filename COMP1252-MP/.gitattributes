@@ -4,3 +4,5 @@ Docs/Reviews/OverfitDiagnosticV1/runs/*/report.md whitespace=-blank-at-eof
 
 # Preserve the exact provider bytes used for V40 checksums.
 Docs/Reviews/ValidationSite09V40/references/raw/*.response -text
+Docs/Reviews/ValidationSite09V40/later_releases/raw/*.response -text
+Docs/Reviews/ValidationSite09V40/later_retry/raw/*.response -text

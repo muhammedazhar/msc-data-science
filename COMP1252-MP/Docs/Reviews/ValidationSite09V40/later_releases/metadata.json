@@ -1,0 +1,34 @@
+{
+  "mode": "wayback",
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "worker_sha256": "c1065d995cf74763e70eaf3f5f134bebaa7bb0a365e6c047a44608fb4d2aff63",
+  "artifact_sha256": {
+    "raw/2019_r00.response": "72456560af3535ea9249c7a7bbbe8487123b885d8438c56367eceae393d4df80",
+    "raw/2019_r09.response": "b08ad70a4b777d68e87ff226665d854b80d76235ed7f50a83eb6292aec042b89",
+    "raw/2025_r01.response": "082fd104314c588582445657b2d8e4105e1478a272821db4025bb5a6d2a8f4f8",
+    "raw/2025_r07.response": "02a973e5ac7941db28a9bb0c53e12b6ed6f88b9ca18dfb96717ae60cb1f342e5",
+    "raw/2026_r01.response": "f417d248aed43e933e0415d1d456b8db8fef9824385ea2c0ec4b4d5155b08122",
+    "raw/2026_r07.response": "5b01252766d8c1e2e190688476c9440b12e4a8d11d236f40308efaacea301de2",
+    "releases.json": "1470640d126b0edac633c77c626f5bb7833946be5c5c035ddb68094472c8b85a"
+  },
+  "labels_approved": 0,
+  "forest_model_executions": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 37.3,
+    "worker_high_water_rss_mib": 37.52,
+    "minimum_available_gib_sampled": 4.78,
+    "elapsed_seconds": 92.57,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}
