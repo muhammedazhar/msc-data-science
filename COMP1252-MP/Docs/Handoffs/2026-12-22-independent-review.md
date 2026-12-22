@@ -142,3 +142,27 @@ timed out again. Both response sets replayed offline. No verified
 capture falls in the May–August 2018 window. The missing releases and
 the denied Airbus requests leave coverage unknown. This search cannot
 exclude the existence of other dated evidence.
+
+## V40 complete
+
+The [training replay](../Reviews/ValidationSite09V40/results.json)
+matched the archived verification except for the new worker resource
+readings. All five checkpoints and the report matched. The final
+1,664-update checkpoint retained its weights and threshold of 0.5.
+Precision, recall, F1 and IoU were each 1.0 on 2,791 reviewed training
+pixels only. No held-out scores or timing error can be calculated.
+
+The [final integrity record](../Reviews/ValidationSite09V40/final_integrity.json)
+covers 148 files, including the [dissertation results and conclusions](../DissertationResults.md)
+and [project report](../ProjectResults.md). All 400 tests passed again.
+Across 30 checked worker reports, peak RSS was 372.56 MiB and minimum
+sampled available memory was 3.68 GiB. One low-priority CPU worker,
+one native thread, no GPU, 512 MiB RSS limit and 1.5 GiB reserve.
+The original imagery and large caches remain local.
+
+Continue with genuinely new dated class evidence for the earlier
+target and full control, or a separate qualified interpretation. Keep
+the rejection and existing exposures in the record. Independent groups
+and approved, committed, locked labels must precede prediction.
+Leave test groups untouched. No label export, threshold selection,
+model training or validation prediction was performed in V40.

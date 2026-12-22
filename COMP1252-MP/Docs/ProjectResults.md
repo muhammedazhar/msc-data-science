@@ -47,8 +47,8 @@ The pilot assessed 28 candidate cases and retained 13 reviewed pairs from 13
 training groups. Their labelled support comprises 151 clearing-interior pixels
 and 2,640 stable-forest pixels. Another 50,457 pixels are ignored. Visual review
 and persistence evidence produced local observed intervals 5–20 days wide
-for the retained training examples. The selection favors clear crops with
-sufficient interior support and recognizable transitions.
+for the retained training examples. The selection favours clear crops with
+sufficient interior support and recognisable transitions.
 [Dataset review and selection](Guides/CuratedPilot.md)
 
 The predeclared 2,545-parameter CNN completed 1,664 training updates. At the
@@ -57,8 +57,11 @@ pixels. The pooled counts were TP 151, FP 0, FN 0 and TN 2,640, with Dice 1.0.
 The archived verifier reconstructed the counts independently from the saved
 logits. These measurements establish training fit on the selected regions.
 Accuracy on unseen locations, calibration, clearing boundaries and total
-loss area remain unmeasured. The closeout independently reproduced the original
-counts at the same checkpoint and threshold. [Training replay](Reviews/Validation2019ScreenV27/checks/training_verification/report.md)
+loss area remain unmeasured. A fresh verification reproduced all five checkpoints.
+At 1,664 updates precision, recall, F1 and clearing IoU were each 1.0
+on the reviewed training pixels. At initialisation recall alone was
+already 1.0 because every reviewed pixel was predicted as clearing.
+[Reproduced counts and validation status](Reviews/ValidationSite09V40/results.json). [Training replay](Reviews/Validation2019ScreenV27/checks/training_verification/report.md)
 
 ## Held-out validation evidence
 
@@ -71,7 +74,7 @@ counts at the same checkpoint and threshold. [Training replay](Reviews/Validatio
 
 ### 2019 acquisition and screening
 
-The guarded downloader acquired all four verified Level-1C scenes, totaling
+The guarded downloader acquired all four verified Level-1C scenes, totalling
 232 files and 2,208,628,047 bytes. Each comparison used the assigned original
 crop and post observation, with checked geographic split isolation and a
 recomputed cumulative loss reference. [Publication and lineage](Handoffs/2026-11-24-2019-validation-closeout.md)
@@ -127,9 +130,34 @@ on 1 June. Landsat shows a broad opening there on 30 July. The
 provisional bracket **(1 June, 21 June] 2018** describes the visible
 change in this pair. Earlier canopy and mixed edges remain uncertain.
 The fixed control appeared stable on 2 and 7 May and both June dates.
-These are repeated views in one exposed group. Class confirmation and
-a label lock remain pending.
+These are repeated views in one exposed group.
 [Stage 3 review](Reviews/ValidationSite09ReviewV39/visual_review.md)
+
+A [separate AI reading](Reviews/ValidationSite09V40/second-review.md)
+agreed on the new opening but abstained on forest identity. Of the 13
+local observations between 7 May and 5 August, seven passed the full
+target and control context checks together. The 2 May control remains
+supplementary. The 4 June target had a clear core, but the cloud buffer
+reached two pixels in its required margin. Clear Sentinel-2 views on
+31 July and 5 August show persistence. The earlier forest and the entire
+control remain uncertain. The [formal decision](Reviews/ValidationSite09V40/decision.json)
+rejects the case for evaluation and supplies no confirmed interval.
+
+Across 19 sampled Wayback releases, 17 responses gave capture dates
+in 2012 or 2015. Two sampled releases timed out. The two Airbus
+catalogue requests returned HTTP 403. These gaps leave coverage
+unknown. [Dated source checks](Handoffs/2026-12-22-independent-review.md)
+
+### Remaining groups in the bounded search
+
+The [seven-group comparison](Reviews/ValidationSite09V40/comparison/comparison.json)
+found 65 compatible Sentinel-2 options across 182 site and catalogue
+item combinations. Five groups had two Tier 1 Landsat references.
+All ten previews replayed exactly. No pair supported promotion to
+native preflight. The other two groups had Tier 2 earlier references
+and stayed at metadata review. The [exposure register](Reviews/ValidationSite09V40/exposure.json)
+now identifies 22 previously inspected groups. These results concern
+the bounded search and do not represent all 91 validation groups.
 
 ## Area B observational case study
 
@@ -173,7 +201,8 @@ source scenes and caches are local. The training verification can be repeated
 from the tracked artifacts using the project Python environment and a new
 output directory. From the project root, run one low-priority worker with one
 native thread under the existing 512 MiB RSS cap and 1.5 GiB available-memory
-reserve. The closeout passed all 394 tests.
+reserve. The [V40 suite](Reviews/ValidationSite09V40/tests.json) passed all
+400 tests. See the [dissertation results and conclusions](DissertationResults.md).
 [Environment setup](Guides/EnvironmentSetup.md) · [Continuation and replay commands](../CONTINUE.md)
 
 ```bash

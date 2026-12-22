@@ -5,7 +5,7 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Latest V40 second reading and reference search:
+Completed V40 assessment, reference search and [results](Docs/DissertationResults.md):
 **`Docs/Handoffs/2026-12-22-independent-review.md`**.
 Completed V39 model-blind site-09 review:
 **`Docs/Handoffs/2026-12-15-site09-stage3.md`**.
@@ -309,3 +309,10 @@ Seven of 13 dates passed both context checks. The opening persists on
 31 July and 5 August. The frozen review rejected evaluation because prior
 forest and the whole control remain uncertain. Seven remaining groups
 have metadata comparisons. See the V40 handoff for the evidence and next steps.
+
+V40 closeout. All 400 tests passed. The five additional Tier 1 pairs
+did not qualify for Stage 2. Use the [22 exposed groups](Docs/Reviews/ValidationSite09V40/exposure.json)
+for future planning. Sites 26 and 04 remain metadata only. All five
+training checkpoints reproduced. No approved validation labels or lock
+exist. The next evidence needed is dated class confirmation, including
+the whole stable control. Keep the model frozen and the test split closed.
