@@ -119,3 +119,15 @@ Keep all 22 exposed group IDs when planning further work. Two groups
 remain unexposed in this search, represented by sites 26 and 04. Each
 has a Tier 2 earlier reference. This comparison does not exhaust the
 91 validation groups. No test group or model output was inspected.
+
+## Guard and independent assessment materials
+
+All [400 tests](../Reviews/ValidationSite09V40/tests.json) passed at
+372.56 MiB peak worker RSS and at least 4.83 GiB sampled available
+memory. Four new checks cover the assessment bindings, the rejection,
+invalid inputs and full-context visibility. No test used live satellite
+requests. The local folder `Datasets/ValidationPilot/v40/independent-review`
+contains the [blank assessment](../Reviews/ValidationSite09V40/class-review.md)
+and eight hash-checked boards, numbered in the V39 viewing order.
+Keep earlier conclusions separate from anyone providing an independent
+reading. No reviewer was contacted. The existing rejection stays in force.
