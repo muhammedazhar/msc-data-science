@@ -53,3 +53,27 @@ verified all 464 QA assets for the eight additional observations against
 original SAFE MD5 entries or the earlier SHA-256 receipts. Five existing
 observations bind to V37 and V38. Keep cloud caches local. Source
 preparation peaked at 152.61 MiB. Full timeline inspection is pending.
+
+## Full local timeline decision
+
+The [13 observations](../Reviews/ValidationSite09V40/timeline/case.json)
+cover the predeclared local window. Eight new cloud calls used 88 band
+windows and peaked at 291.91 MiB. The [offline replay](../Reviews/ValidationSite09V40/timeline_replay/verification.json)
+matched the six boards and case byte for byte without further source
+reads or predictions. The V38 geometry warning recurred during replay.
+Preserve the eight local snapshots and [capture receipt](../Reviews/ValidationSite09V40/capture_metadata.json).
+
+The [bound review decision](../Reviews/ValidationSite09V40/decision.json)
+records every date. Seven dates passed both full context checks. Only
+the control passed on 16 July. Neither context passed on 17 or 22 May,
+4 June, 21 July or 26 July. On 4 June the target alone had zero flags,
+but its required margin included two cloud-buffer pixels. Do not move
+the lower bound. The opening seen on 21 June persists on 31 July and
+5 August. Its southern edge extends eastwards.
+
+The frozen validator rejected the case for evaluation. Both earlier
+forest and the full stable-forest control remain unresolved. No stable
+pair, confirmed loss interval, labels or lock. The observed optical
+contrast remains (1 June, 21 June] 2018. Keep 2 May supplementary.
+Next check the remaining dated reference leads, verify the training
+diagnostic and update the dissertation results. Never score this rejection.

@@ -1,0 +1,128 @@
+{
+  "event_id": "event-1ee8b8a224bc94cafa9c",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "used_model_predictions": false,
+  "prepared_case_sha256": "7c82b7962efd560612da4c8ad1113f65f5757a279b0c66249e11de4cdc0d5b02",
+  "artifact_sha256": {
+    "pair.png": "817cd14743b41956cf8ee6f3dfc8dc58a76a65625098a8d67fbd83b47009165d",
+    "target-detail.png": "94795d80f3a52269301b53d04f098e7cd49b2e1cadab7061754cf1767454e833",
+    "timeline-01.png": "1908cd420ad208d155d03d0dbb978d921bf5a42c5d736e9e71c995e41b480685",
+    "timeline-02.png": "22997c831d2efa5f1c711efbc1f60da0c4e64dda24d3ad184608c65fba3ad7d4",
+    "timeline-03.png": "99cd282937f59e2d0ca7da2bbaf7c3f281163d42e0c1e913313a468944f58ea5",
+    "timeline-04.png": "bf746ced2406f80e13f025c99eac6a3060d02be760591fd41ca6ca5ba91f94fe"
+  },
+  "visual_review": "rejected",
+  "temporal_label_review": "rejected",
+  "qa_policy_id": "fe2472ec030f466bebbb9dc2cb033ed6175de489bcf022f650081dd8e9347560",
+  "reviewer": "AI timeline assessment with access to both prior readings, no forest model outputs",
+  "notes": "Visible opening by 21 June persists on 31 July and 5 August. The 1 to 21 June comparison identifies an optical change only. Neither forest class is sufficiently supported. Preserve unknown labels.",
+  "observations": [
+    {
+      "scene_id": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016",
+      "date": "2018-05-07",
+      "target_state": "uncertain",
+      "control_state": "uncertain",
+      "notes": "The crop is pale and low in contrast. The dark central strip has no bright hook. The north-east control appears vegetated but canopy structure is unresolved."
+    },
+    {
+      "scene_id": "S2B_MSIL1C_20180510T084559_N0206_R107_T36UXA_20180510T113930",
+      "date": "2018-05-10",
+      "target_state": "uncertain",
+      "control_state": "uncertain",
+      "notes": "A darker strip separates two lighter patches at the target. The north-east square is dark and mottled. Neither land-cover class is certain."
+    },
+    {
+      "scene_id": "S2B_MSIL1C_20180517T083559_N0206_R064_T36UXA_20180517T113030",
+      "date": "2018-05-17",
+      "target_state": "obscured",
+      "control_state": "obscured",
+      "notes": "Diffuse white cloud and haze obscure the strip and control. Both full contexts fail QA."
+    },
+    {
+      "scene_id": "S2A_MSIL1C_20180522T083601_N0206_R064_T36UXA_20180522T105656",
+      "date": "2018-05-22",
+      "target_state": "obscured",
+      "control_state": "obscured",
+      "notes": "Bright cloud crosses the eastern part of the target and covers the control. All context pixels are flagged in both regions."
+    },
+    {
+      "scene_id": "S2B_MSIL1C_20180530T084559_N0206_R107_T36UXA_20180530T105442",
+      "date": "2018-05-30",
+      "target_state": "uncertain",
+      "control_state": "uncertain",
+      "notes": "Green inset west of a dark bend, lighter parcel east. The later hook is absent. The control is uniformly dark at this scale. Forest identity remains uncertain in both regions."
+    },
+    {
+      "scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+      "date": "2018-06-01",
+      "target_state": "uncertain",
+      "control_state": "uncertain",
+      "notes": "No pale hook across either interior. The dark strip borders straight parcel edges. The control looks stable but 10 m samples leave the type of vegetation unresolved."
+    },
+    {
+      "scene_id": "S2A_MSIL1C_20180604T084601_N0206_R107_T36UXA_20180604T110147",
+      "date": "2018-06-04",
+      "target_state": "obscured",
+      "control_state": "obscured",
+      "notes": "Shadow darkens the north-east. Two target context pixels fall in the cloud buffer despite a clear target core. Shadow risk affects 108 control context pixels. Exclude this date as a bound."
+    },
+    {
+      "scene_id": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649",
+      "date": "2018-06-21",
+      "target_state": "clearing_visible",
+      "control_state": "uncertain",
+      "notes": "A pink opening follows the upper arm, eastern bend and lower lobe around a green inset. Both interiors are affected. The control remains dark green. The opening alone cannot identify the previous cover."
+    },
+    {
+      "scene_id": "S2B_MSIL1C_20180716T084009_N0206_R064_T36UXA_20180716T122805",
+      "date": "2018-07-16",
+      "target_state": "obscured",
+      "control_state": "uncertain",
+      "notes": "Part of the hook is discernible beside bright cloud. The cloud buffer affects 15 target context pixels. The control passes QA and appears dark with a lighter eastern edge. Forest remains uncertain."
+    },
+    {
+      "scene_id": "S2A_MSIL1C_20180721T083601_N0206_R064_T36UXA_20180721T105541",
+      "date": "2018-07-21",
+      "target_state": "obscured",
+      "control_state": "obscured",
+      "notes": "Bright cloud crosses the bend and control. Both contexts fail throughout, even where a faint southern strip remains visible."
+    },
+    {
+      "scene_id": "S2B_MSIL1C_20180726T084009_N0206_R064_T36UXA_20180726T104227",
+      "date": "2018-07-26",
+      "target_state": "obscured",
+      "control_state": "obscured",
+      "notes": "The hook and southern extension are faintly visible through a veil. Both contexts are completely flagged. No persistence claim uses this view."
+    },
+    {
+      "scene_id": "S2A_MSIL1C_20180731T083601_N0206_R064_T36UXA_20180731T110233",
+      "date": "2018-07-31",
+      "target_state": "clearing_visible",
+      "control_state": "uncertain",
+      "notes": "The same hooked opening persists with a pale strip extending east at its base. The north-east square stays dark. Its full forest status remains unresolved."
+    },
+    {
+      "scene_id": "S2B_MSIL1C_20180805T083559_N0206_R064_T36UXA_20180805T123757",
+      "date": "2018-08-05",
+      "target_state": "clearing_visible",
+      "control_state": "uncertain",
+      "notes": "The upper arm is fainter but the curved opening and pale southern extension remain visible. The north-east square still appears vegetated. No distinct tree crowns can be resolved."
+    }
+  ],
+  "rejection_reasons": [
+    "Vegetation before the opening could include managed non-forest cover. Earlier forest over the required interior is unconfirmed.",
+    "Repeated stable vegetation and annual radar support do not resolve the forest class throughout the fixed 144-pixel control on the required dates.",
+    "No confirmed forest lower bound for the onset of a forest-to-clearing transition."
+  ],
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "reference_replay_sha256": "110ec487ad80fe0521826140f5e9fd20a0471ca51fdd604bda6a6580dbd29184",
+  "timeline_replay_sha256": "5e47f1d8c3210c0f780089fa9820c27d9dad0f8920616cae0d47f16ddca3a71c",
+  "split": "validation",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "training_approved": false,
+  "evaluation_approved": false,
+  "observed_change_interval": null,
+  "stable_pair": null,
+  "approval_scope": "Assistant-reviewed partial validation ROIs; no expert ground-truth certification",
+  "decision_status": "rejected"
+}

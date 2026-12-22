@@ -1,0 +1,34 @@
+{
+  "mode": "packet",
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "worker_sha256": "d45c41ef21f8e347a23ef6f5031c749c49e8d7e160f5f7d28c4f3eaf1e9fe82c",
+  "artifact_sha256": {
+    "case.json": "1369a7b6fdf0489ce966676246d9f36584a42f5c9858d9c5eac1a7439b1379ce",
+    "pair.png": "817cd14743b41956cf8ee6f3dfc8dc58a76a65625098a8d67fbd83b47009165d",
+    "target-detail.png": "94795d80f3a52269301b53d04f098e7cd49b2e1cadab7061754cf1767454e833",
+    "timeline-01.png": "1908cd420ad208d155d03d0dbb978d921bf5a42c5d736e9e71c995e41b480685",
+    "timeline-02.png": "22997c831d2efa5f1c711efbc1f60da0c4e64dda24d3ad184608c65fba3ad7d4",
+    "timeline-03.png": "99cd282937f59e2d0ca7da2bbaf7c3f281163d42e0c1e913313a468944f58ea5",
+    "timeline-04.png": "bf746ced2406f80e13f025c99eac6a3060d02be760591fd41ca6ca5ba91f94fe"
+  },
+  "labels_approved": 0,
+  "forest_model_executions": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 152.0,
+    "worker_high_water_rss_mib": 173.78,
+    "minimum_available_gib_sampled": 4.79,
+    "elapsed_seconds": 1.53,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

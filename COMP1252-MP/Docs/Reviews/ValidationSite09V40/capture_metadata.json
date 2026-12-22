@@ -1,0 +1,36 @@
+{
+  "mode": "capture",
+  "protocol_sha256": "dec9cf437d1328dc6661b33def020f86c5ae84703525be0e946af1d9ba3ee16f",
+  "worker_sha256": "d45c41ef21f8e347a23ef6f5031c749c49e8d7e160f5f7d28c4f3eaf1e9fe82c",
+  "artifact_sha256": {
+    "cache_evidence/1fda766414f82e3a0b17503250820c9cca4ddb3cffed080bfbc4e2192eb9acc4.npz": "9247a09cc859fc71b7b186ccb36e75aadc28d2ed0a261060bf2ee0c373201e8a",
+    "cache_evidence/4748d38c4c5da0f83a4675bf03d5dd4b87f5f57474bce45ffc162cdb6cf96304.npz": "9c9ee1d8a5069c20e3ee471226988fefdca39d684c788d8cd1c38c5e450ca192",
+    "cache_evidence/63cf1414a15acf0abe699b0df1b74b01f3fbe0c4c7a59176d5c2d6cb9928407b.npz": "0d39785fa48bbb7e52e758a8b4d8e499869afdc7bb516dba13d4221e3af09d96",
+    "cache_evidence/6aa73fece9c7fc17b86d8b1ce6d82aa441ab947c54b0d0583a3b7f3d07a17a40.npz": "cb22db2245b5ef27d0bb1290446769205f94bb0f91e59c3a8f4029f89f8452b7",
+    "cache_evidence/836371cc43a01746280d4e40c02f1f61acf706378e883d78c649c1f2e76f46af.npz": "d6ff4bfc7d3f9f0cb0c5caee7d9312659f81309cb0caa5ce8b4a15f48f877eef",
+    "cache_evidence/e1128b4c38d18cad38736ce1c2daca4bb51070d291c2cb2f9b72f5fb9b4eaa6d.npz": "2b621143c36f09701d5c59be1ef9b2c79e8cbb6c1351f62df83b3aa048973d03",
+    "cache_evidence/e580f62f6289900babd22a055e78eebc6d0b9cfec23b825f566e068d41ae84af.npz": "acd5ea8b5b8bbab4d28863a3c1610480648d1c88b04af0b25d088909027da21e",
+    "cache_evidence/e9cb260e545df00a1746ca2c1bbd0730804b8934cf6e978c2f97330f9b301351.npz": "96c44388c234157c8ab5998674186b19bbc626e1433b70ff66fc90f99585d830",
+    "observations.json": "2dc0f6db1389905774303259d8c996a6be8c0253452677b5116489b573808553"
+  },
+  "labels_approved": 0,
+  "forest_model_executions": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 288.6,
+    "worker_high_water_rss_mib": 291.91,
+    "minimum_available_gib_sampled": 4.68,
+    "elapsed_seconds": 14.25,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

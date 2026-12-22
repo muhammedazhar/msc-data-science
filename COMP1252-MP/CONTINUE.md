@@ -303,3 +303,9 @@ June pair and persists in the 30 July Landsat view. The alternate control
 looks stable across both May and both June observations. Use the V39
 handoff for the provisional optical bracket and pending independent
 class review. No new exposure group, approved labels or evaluation.
+
+V40 completed the separate AI assessment and full local site-09 timeline.
+Seven of 13 dates passed both context checks. The opening persists on
+31 July and 5 August. The frozen review rejected evaluation because prior
+forest and the whole control remain uncertain. Seven remaining groups
+have metadata comparisons. See the V40 handoff for the evidence and next steps.
