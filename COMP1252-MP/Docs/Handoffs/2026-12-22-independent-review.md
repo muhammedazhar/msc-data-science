@@ -166,3 +166,13 @@ the rejection and existing exposures in the record. Independent groups
 and approved, committed, locked labels must precede prediction.
 Leave test groups untouched. No label export, threshold selection,
 model training or validation prediction was performed in V40.
+
+## Publication link verification
+
+The [integrity record](../Reviews/ValidationSite09V40/final_integrity.json)
+refers to checkpoint `b094b91`. The [publication receipt](../Reviews/ValidationSite09V40/publication.json)
+updates only the two report checksums for a citation correction. The
+generated annotation audit is local. Both reports now cite the tracked
+guide with the same verified findings and split table. Every repository
+citation in both reports resolves to a tracked file. The archived
+observations and numerical results are unchanged.

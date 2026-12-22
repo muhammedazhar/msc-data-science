@@ -1,0 +1,15 @@
+{
+  "verified_checkpoint": "b094b915d9182092ef9a424328f777505b283597",
+  "integrity_record_sha256": "f69ec47ae5b8d392dc72849e750f82d64f82da6fd1f69b29ca2ccf8f62f1e5ef",
+  "change": "Replace the local annotation audit link in both reports with the tracked guide containing the same results. All experimental evidence and values are unchanged.",
+  "reports": {
+    "Docs/ProjectResults.md": {
+      "sha256": "ca675126a0807c3f5c567938ea0f6fb6049345909f080e8228005dbb9ad45357",
+      "git_sources_checked": 35
+    },
+    "Docs/DissertationResults.md": {
+      "sha256": "344f944321a6a360c0aebb9f49f0e1a82b17e8ebe9044dcd60fbcfb3c6f8b626",
+      "git_sources_checked": 14
+    }
+  }
+}

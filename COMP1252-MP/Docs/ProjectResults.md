@@ -18,7 +18,7 @@ for 2,112 events requiring temporal-label review. A seeded assignment of 601
 geographic groups produced 416 training, 91 validation and 94 test groups.
 The frozen crop and annotation footprints had zero cross-split overlaps.
 [Original annotation snapshots and citation](../Datasets/AnnotationSources/README.md) ·
-[Annotation and split audit](../Datasets/AnnotationAudit/v1/audit_report.md)
+[Annotation and split audit](Guides/AnnotationAudit.md)
 
 ## Acquisition and processing
 
