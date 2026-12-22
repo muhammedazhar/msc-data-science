@@ -1,0 +1,667 @@
+{
+  "schema_version": 28,
+  "protocol_sha256": "ff187a64c82cd47012ba7ce9b317ab328c5f9962e4f94570607fa88ef663479a",
+  "sites": [
+    {
+      "site_id": "site-04",
+      "query": {
+        "url": "https://earth-search.aws.element84.com/v1/search",
+        "collection": "sentinel-2-l1c",
+        "page_limit": 50,
+        "maximum_pages": 4,
+        "maximum_response_bytes": 2097152,
+        "timeout_seconds": 12,
+        "stac_datetime": "2018-01-02T00:00:00Z/2018-03-18T23:59:59.999999Z"
+      },
+      "limits": {
+        "crs": "EPSG:32636",
+        "core_union_bounds": [
+          662680.0,
+          5557660.0,
+          663320.0,
+          5558300.0
+        ],
+        "qa_context_union_bounds": [
+          661480.0,
+          5556460.0,
+          664520.0,
+          5559500.0
+        ]
+      },
+      "provider_matched": 25,
+      "pagination_complete": true,
+      "pages": [
+        {
+          "response": "raw/page-01.json",
+          "sha256": "ed739d8f83201107906144fd9ade5ba50cd60bd53fd534e2713df309ae592b63",
+          "bytes": 264353,
+          "request": {
+            "url": "https://earth-search.aws.element84.com/v1/search",
+            "method": "POST",
+            "body": {
+              "collections": [
+                "sentinel-2-l1c"
+              ],
+              "datetime": "2018-01-02T00:00:00Z/2018-03-18T23:59:59.999999Z",
+              "bbox": [
+                35.25979245998003,
+                50.13753070189578,
+                35.303611664130486,
+                50.165685910328264
+              ],
+              "limit": 50
+            }
+          },
+          "returned_items": 25
+        },
+        {
+          "response": "raw/page-02.json",
+          "sha256": "2f5ba143bb7c7abb0f379614f29c4e088054c3359f8b905d91a14ef27168c75c",
+          "bytes": 275,
+          "request": {
+            "url": "https://earth-search.aws.element84.com/v1/search",
+            "method": "POST",
+            "body": {
+              "datetime": "2018-01-02T00:00:00Z/2018-03-18T23:59:59.999999Z",
+              "collections": [
+                "sentinel-2-l1c"
+              ],
+              "bbox": [
+                35.25979245998003,
+                50.13753070189578,
+                35.303611664130486,
+                50.165685910328264
+              ],
+              "limit": 50,
+              "next": "2018-01-10T08:53:24.458000Z,S2B_36UXA_20180110_0_L1C,sentinel-2-l1c"
+            }
+          },
+          "returned_items": 0
+        }
+      ],
+      "items": [
+        {
+          "item_id": "S2A_36UXA_20180112_0_L1C",
+          "item_sha256": "bb62b3f761059c4457f7fdbd3028b4390979f0f4ed148d95c6d046fddb167832",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 59.4713,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+          "acquisition_date": "2018-01-12",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/1/12/0/",
+          "product_key": "products/2018/1/12/S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180112_1_L1C",
+          "item_sha256": "4cb95d41ca4c4893417c6beaf6a4a6bc575a8e050bc58ef76a9edd84dc198825",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 53.2484995073009,
+          "blockers": [
+            "This QA reader requires a legacy Level-1C GML product below baseline 04.00"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2A_36UXA_20180115_0_L1C",
+          "item_sha256": "0efe62bb8f317bc333f2ca7750aee78664a5f9de781f8524d77fe71c3b97483b",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 56.8025,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180115T085311_N0206_R107_T36UXA_20180115T111948",
+          "acquisition_date": "2018-01-15",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/1/15/0/",
+          "product_key": "products/2018/1/15/S2A_MSIL1C_20180115T085311_N0206_R107_T36UXA_20180115T111948/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180115_1_L1C",
+          "item_sha256": "b38dc13f9924f1711d1bdd475a0eedac2c823cca5e5ef0d5a33c1bb7b31d5d13",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 73.4265999976762,
+          "blockers": [
+            "This QA reader requires a legacy Level-1C GML product below baseline 04.00"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2A_36UXA_20180122_0_L1C",
+          "item_sha256": "6ffeadfb97d85763594ab30e38c225367678b2fa327bc3b8c7062f5e59feeed7",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 100,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180122T084241_N0206_R064_T36UXA_20180122T122409",
+          "acquisition_date": "2018-01-22",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/1/22/0/",
+          "product_key": "products/2018/1/22/S2A_MSIL1C_20180122T084241_N0206_R064_T36UXA_20180122T122409/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180125_0_L1C",
+          "item_sha256": "cc8711ee0a49aa05b8357e210290a7f3dc22cf6b06b0b2dcea2c3baba54ae269",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 58.5311,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180125T085231_N0206_R107_T36UXA_20180125T110228",
+          "acquisition_date": "2018-01-25",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/1/25/0/",
+          "product_key": "products/2018/1/25/S2A_MSIL1C_20180125T085231_N0206_R107_T36UXA_20180125T110228/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180201_0_L1C",
+          "item_sha256": "7c6ad9a3b0e747f6eb6f63f2b43216c1cdc5eedd4ada8f1efeab0261ce3ec561",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 95.5304,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180201T084201_N0206_R064_T36UXA_20180201T122903",
+          "acquisition_date": "2018-02-01",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/2/1/0/",
+          "product_key": "products/2018/2/1/S2A_MSIL1C_20180201T084201_N0206_R064_T36UXA_20180201T122903/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180214_0_L1C",
+          "item_sha256": "dac7c7c2c73ce2c0bc30236b1ffda524b4335677197bce24e00d3588b7186589",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 100,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180214T085041_N0206_R107_T36UXA_20180214T123736",
+          "acquisition_date": "2018-02-14",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/2/14/0/",
+          "product_key": "products/2018/2/14/S2A_MSIL1C_20180214T085041_N0206_R107_T36UXA_20180214T123736/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180221_0_L1C",
+          "item_sha256": "c90c5acaa76df507d4d9d2448511f74ff4a761166a7f181c400bdca54e644b1f",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 58.395,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+          "acquisition_date": "2018-02-21",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/2/21/0/",
+          "product_key": "products/2018/2/21/S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180221_1_L1C",
+          "item_sha256": "d1c3e8d9cdd3466d973d5a2f3bf5a6aa2411156facd52f4c0dbde83e363659f3",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 57.9494460867748,
+          "blockers": [
+            "This QA reader requires a legacy Level-1C GML product below baseline 04.00"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2A_36UXA_20180224_0_L1C",
+          "item_sha256": "caae4da96e827a17620c146a052b7cd85cbb0700693db0a6d681ee53a47d14bc",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 88.4941,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180224T084941_N0206_R107_T36UXA_20180224T124047",
+          "acquisition_date": "2018-02-24",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/2/24/0/",
+          "product_key": "products/2018/2/24/S2A_MSIL1C_20180224T084941_N0206_R107_T36UXA_20180224T124047/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180306_0_L1C",
+          "item_sha256": "4df8446167d185f19fa939d9050e8bfd07f43c361b5026d9c2bdfe8cc05215e7",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 13.4595,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180306T084831_N0206_R107_T36UXA_20180306T105301",
+          "acquisition_date": "2018-03-06",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/3/6/0/",
+          "product_key": "products/2018/3/6/S2A_MSIL1C_20180306T084831_N0206_R107_T36UXA_20180306T105301/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180313_0_L1C",
+          "item_sha256": "bff2e41897dc9af08a0a12cfecb8ae07ed96634668f29fcd68a0fe8462abb872",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 26.7259,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+          "acquisition_date": "2018-03-13",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/3/13/0/",
+          "product_key": "products/2018/3/13/S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413/metadata.xml"
+        },
+        {
+          "item_id": "S2A_36UXA_20180313_1_L1C",
+          "item_sha256": "7a4c60dae58183f3f354ec6e9a584d8f8d1953d8004e98cff79988e0bbed89c3",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 24.7649676013019,
+          "blockers": [
+            "This QA reader requires a legacy Level-1C GML product below baseline 04.00"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2A_36UXA_20180316_0_L1C",
+          "item_sha256": "febad00d4a730f84a7f375a47d51e8678eceb0c8f87e1aa662acdd0723db016f",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 99.0836,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2A_MSIL1C_20180316T084711_N0206_R107_T36UXA_20180316T110127",
+          "acquisition_date": "2018-03-16",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/3/16/0/",
+          "product_key": "products/2018/3/16/S2A_MSIL1C_20180316T084711_N0206_R107_T36UXA_20180316T110127/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180110_0_L1C",
+          "item_sha256": "68395a496e1cbfffd0ba91ec76fcab50c910f9cd046363c160972939afc4e665",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 38.3129,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180110T085329_N0206_R107_T36UXA_20180110T113039",
+          "acquisition_date": "2018-01-10",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/1/10/0/",
+          "product_key": "products/2018/1/10/S2B_MSIL1C_20180110T085329_N0206_R107_T36UXA_20180110T113039/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180110_1_L1C",
+          "item_sha256": "3b84a2e4fc4691a647efa13a30e6b0d06fd805456eec0607a6df1df0ea730934",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 29.1350111243469,
+          "blockers": [
+            "This QA reader requires a legacy Level-1C GML product below baseline 04.00"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2B_36UXA_20180120_0_L1C",
+          "item_sha256": "d676ceb7d1ab15774c7d9cbc085ceabbf46362c358e5f8cf0a444b082411ffe0",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 90.1774,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180120T085259_N0206_R107_T36UXA_20180120T105042",
+          "acquisition_date": "2018-01-20",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/1/20/0/",
+          "product_key": "products/2018/1/20/S2B_MSIL1C_20180120T085259_N0206_R107_T36UXA_20180120T105042/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180206_0_L1C",
+          "item_sha256": "bff2a247db959e5e73637895d223d347a52031cf430e93b2cd14b3caf541f05e",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 75.2523,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+          "acquisition_date": "2018-02-06",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/2/6/0/",
+          "product_key": "products/2018/2/6/S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180206_1_L1C",
+          "item_sha256": "f072fcee8ac0c587be0bd8431033823554115de8ddc7eb5b671281d70055e2be",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 92.2882439009824,
+          "blockers": [
+            "This QA reader requires a legacy Level-1C GML product below baseline 04.00"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2B_36UXA_20180219_0_L1C",
+          "item_sha256": "a399bc90bc2ae1b9722ed934aaf6fb1b806ac9459467706021108cc8a25d1c6b",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 88.0312,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180219T085009_N0206_R107_T36UXA_20180219T123615",
+          "acquisition_date": "2018-02-19",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/2/19/0/",
+          "product_key": "products/2018/2/19/S2B_MSIL1C_20180219T085009_N0206_R107_T36UXA_20180219T123615/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180226_0_L1C",
+          "item_sha256": "304a23500dec9d324e25f393ef604eab1270456e2a1a540c9c11a2cd25985b42",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 0.0223,
+          "blockers": [
+            "Missing catalogue granule or datastrip identifiers"
+          ],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          }
+        },
+        {
+          "item_id": "S2B_36UXA_20180308_0_L1C",
+          "item_sha256": "5ce1ac995268ae20f31759648a4fd4fce5a190459750eedd828d2f673a3b9312",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 99.9943,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+          "acquisition_date": "2018-03-08",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/3/8/0/",
+          "product_key": "products/2018/3/8/S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180311_0_L1C",
+          "item_sha256": "d528f886e2f1b30d97663c4ba7a200456758e42fbff1a61a47ec3535fb6888bf",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 97.3296,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180311T084749_N0206_R107_T36UXA_20180311T123323",
+          "acquisition_date": "2018-03-11",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 107,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/3/11/0/",
+          "product_key": "products/2018/3/11/S2B_MSIL1C_20180311T084749_N0206_R107_T36UXA_20180311T123323/metadata.xml"
+        },
+        {
+          "item_id": "S2B_36UXA_20180318_0_L1C",
+          "item_sha256": "b5649a9d0dcd8abbaee27eab04a41d5054154c645dc433c915e44d5e331a8460",
+          "occurrence_pages": [
+            1
+          ],
+          "catalogue_cloud_percent": 95.5049,
+          "blockers": [],
+          "catalogue_footprint": {
+            "core": true,
+            "qa_context": true
+          },
+          "scene_id": "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139",
+          "acquisition_date": "2018-03-18",
+          "tile": "36UXA",
+          "processing_baseline": "02.06",
+          "relative_orbit": 64,
+          "sequence": "0",
+          "tile_prefix": "tiles/36/U/XA/2018/3/18/0/",
+          "product_key": "products/2018/3/18/S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139/metadata.xml"
+        }
+      ],
+      "comparison_options": [
+        {
+          "pre_date": "2018-01-12",
+          "post_date": "2018-02-06",
+          "pre_scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+          "post_scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+          "interval_days": 25,
+          "relative_orbit": 64,
+          "processing_baseline": "02.06",
+          "catalogue_cloud_percent": [
+            59.4713,
+            75.2523
+          ],
+          "later_metadata_scene_ids": [
+            "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+            "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+            "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+            "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139"
+          ],
+          "stable_only_earlier_scene_options": []
+        },
+        {
+          "pre_date": "2018-01-12",
+          "post_date": "2018-02-01",
+          "pre_scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+          "post_scene_id": "S2A_MSIL1C_20180201T084201_N0206_R064_T36UXA_20180201T122903",
+          "interval_days": 20,
+          "relative_orbit": 64,
+          "processing_baseline": "02.06",
+          "catalogue_cloud_percent": [
+            59.4713,
+            95.5304
+          ],
+          "later_metadata_scene_ids": [
+            "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+            "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+            "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+            "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+            "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139"
+          ],
+          "stable_only_earlier_scene_options": []
+        },
+        {
+          "pre_date": "2018-01-22",
+          "post_date": "2018-02-06",
+          "pre_scene_id": "S2A_MSIL1C_20180122T084241_N0206_R064_T36UXA_20180122T122409",
+          "post_scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+          "interval_days": 15,
+          "relative_orbit": 64,
+          "processing_baseline": "02.06",
+          "catalogue_cloud_percent": [
+            100,
+            75.2523
+          ],
+          "later_metadata_scene_ids": [
+            "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+            "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+            "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+            "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139"
+          ],
+          "stable_only_earlier_scene_options": [
+            {
+              "date": "2018-01-12",
+              "scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338"
+            }
+          ]
+        },
+        {
+          "pre_date": "2018-01-22",
+          "post_date": "2018-02-01",
+          "pre_scene_id": "S2A_MSIL1C_20180122T084241_N0206_R064_T36UXA_20180122T122409",
+          "post_scene_id": "S2A_MSIL1C_20180201T084201_N0206_R064_T36UXA_20180201T122903",
+          "interval_days": 10,
+          "relative_orbit": 64,
+          "processing_baseline": "02.06",
+          "catalogue_cloud_percent": [
+            100,
+            95.5304
+          ],
+          "later_metadata_scene_ids": [
+            "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+            "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+            "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+            "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+            "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139"
+          ],
+          "stable_only_earlier_scene_options": [
+            {
+              "date": "2018-01-12",
+              "scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rank_rule": "Later compatible follow-up availability, then lowest maximum and total scene cloud percent, earliest post, shorter interval and exact product IDs.",
+  "scope": "Catalogue evidence only. Scene cloud and footprint do not establish crop clarity.",
+  "acquisition_roster_selected": false,
+  "labels_approved": 0
+}

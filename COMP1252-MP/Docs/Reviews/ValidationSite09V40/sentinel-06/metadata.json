@@ -1,0 +1,35 @@
+{
+  "schema_version": 35,
+  "mode": "sentinel",
+  "execution_status": "completed",
+  "protocol_sha256": "ff187a64c82cd47012ba7ce9b317ab328c5f9962e4f94570607fa88ef663479a",
+  "artifact_sha256": {
+    "catalogue/site-04/raw/page-01.json": "ed739d8f83201107906144fd9ade5ba50cd60bd53fd534e2713df309ae592b63",
+    "catalogue/site-04/raw/page-02.json": "2f5ba143bb7c7abb0f379614f29c4e088054c3359f8b905d91a14ef27168c75c",
+    "catalogue/site-04/raw/request-01.json": "4a4ba17e3106e027debceb7f27663c92a1b3920fd58708d77ff5b4e5136dba6a",
+    "catalogue/site-04/raw/request-02.json": "f5f71733cfb19af83ed15a584d3bb9723cf5b07b5a0ecb27736589c20673cda9",
+    "sentinel.json": "1dd0fd4f46ea531a0f373700202479496dcea9e54743337fe8266eae0177e1a7"
+  },
+  "satellite_pixel_reads": 0,
+  "image_asset_downloads": 0,
+  "model_executions": 0,
+  "labels_approved": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 45.9,
+    "worker_high_water_rss_mib": 61.91,
+    "minimum_available_gib_sampled": 5.08,
+    "elapsed_seconds": 1.27,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 0,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

@@ -148,3 +148,6 @@ python Solutions/prepare_site09_visual_review.py --mode verify \
 
 From `COMP1252-MP`, replay the V40 reference metadata with
 `python Solutions/site09_references.py --mode verify --source Docs/Reviews/ValidationSite09V40/references --output Datasets/ValidationPilot/new-reference-replay`.
+
+To recheck the seven remaining group leads and map controls offline from
+`COMP1252-MP`, run `python Solutions/compare_remaining_groups.py --mode verify --source Docs/Reviews/ValidationSite09V40/comparison --output Datasets/ValidationPilot/new-comparison-replay`.

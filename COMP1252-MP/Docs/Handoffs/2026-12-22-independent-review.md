@@ -28,3 +28,20 @@ as Tier 1. No new group is visually exposed by metadata.
 The first Git snapshot normalised the Wayback configuration line endings.
 The follow-up restores the original bytes using a narrow Git attribute.
 All staged reference files match the original replay checksums.
+
+## Seven remaining groups
+
+[Comparison](../Reviews/ValidationSite09V40/comparison/comparison.json)
+and [offline replay](../Reviews/ValidationSite09V40/comparison_replay/verification.json)
+cover one fixed candidate per remaining V36 group. The three Sentinel
+batches replayed 182 site-item records and 65 compatible pair options.
+All seven contemporary map checks replayed. Four controls needed
+alternates. Map coverage and catalogue cloud do not establish class.
+Site-26 has 0% reported scene cloud at both ends, with a Tier 2 before
+reference. Sites 05 and 12 have the lowest maximum Sentinel scene cloud
+among leads with two Tier 1 Landsat records. No site has been promoted.
+Next check the 13 site-09 dates (7 May to 5 August inclusive). Reuse
+five matching QA archives and allow at most eight additional cloud calls
+and 88 band requests on the same grid. The 2 May control remains
+supplementary outside this window. Keep the predeclared seven dated
+reference pairs for separate bounded checks.

@@ -1,0 +1,18 @@
+{
+  "url": "https://earth-search.aws.element84.com/v1/search",
+  "method": "POST",
+  "body": {
+    "datetime": "2018-03-08T00:00:00Z/2018-05-22T23:59:59.999999Z",
+    "collections": [
+      "sentinel-2-l1c"
+    ],
+    "bbox": [
+      34.608937072618666,
+      49.89280800112407,
+      34.652178035820796,
+      49.92073446151956
+    ],
+    "limit": 50,
+    "next": "2018-03-08T08:43:42.201000Z,S2B_36UXA_20180308_0_L1C,sentinel-2-l1c"
+  }
+}

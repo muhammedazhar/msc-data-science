@@ -1,0 +1,43 @@
+{
+  "schema_version": 35,
+  "mode": "sentinel",
+  "execution_status": "completed",
+  "protocol_sha256": "ff187a64c82cd47012ba7ce9b317ab328c5f9962e4f94570607fa88ef663479a",
+  "artifact_sha256": {
+    "catalogue/site-05/raw/page-01.json": "26ba6248f773b1159debe5d570079f39d2f0393e00883379f2cf5905d2ce27c7",
+    "catalogue/site-05/raw/page-02.json": "bdbf27fa4fad8302f69d0fb9cdfc683fbc93db0f4b203035fd090d0db0035831",
+    "catalogue/site-05/raw/request-01.json": "2b904e945d0550c3e4cc731809b457a11eb877485d1b6d4c8c9b5902dcb423dd",
+    "catalogue/site-05/raw/request-02.json": "688ec471ee3ff956a668acb372566d944f618f013f2507abafbf4193b1d7a6b7",
+    "catalogue/site-11/raw/page-01.json": "fd05ed21711fe1803da48bf25b03d0e7256ef83fb103aa56a1013e54d16c8132",
+    "catalogue/site-11/raw/page-02.json": "fc0c1685061540f47236f1b04bc8fc3b58d845d75583eec2b447be73f45cddd4",
+    "catalogue/site-11/raw/request-01.json": "246db44a960ec7ba1961be55fed6ec3af7340b25e63be0de89811caea279ff45",
+    "catalogue/site-11/raw/request-02.json": "05f5e4080ec798427d1b08805300460b66c235d76e9561f2b2ca1e2d16dea0f1",
+    "catalogue/site-29/raw/page-01.json": "b87858a699db4e30827f7b777b253f7967f8ae3791477b644258bd7b9e7d2460",
+    "catalogue/site-29/raw/page-02.json": "f5c0c154bad0abbf324bbaa4ca0793d87bec760706d1d4b0a977a72aaa544497",
+    "catalogue/site-29/raw/request-01.json": "885f82b4e667a4e3863abf11e2087ba3f9c3fedf0a533b93a449965d4976dcd6",
+    "catalogue/site-29/raw/request-02.json": "318ec07c068d7889b700f640a9ef410ea4dbc30d5c6f7ddd12b036bd7e07dd8e",
+    "sentinel.json": "3122f52035d6138f96ebaf6d9f4bd4c6b48a4c97d9696d4d67ec59d83a6fd89b"
+  },
+  "satellite_pixel_reads": 0,
+  "image_asset_downloads": 0,
+  "model_executions": 0,
+  "labels_approved": 0,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 64.6,
+    "worker_high_water_rss_mib": 64.59,
+    "minimum_available_gib_sampled": 4.98,
+    "elapsed_seconds": 5.86,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 0,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

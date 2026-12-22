@@ -1,0 +1,1263 @@
+{
+  "sites": {
+    "site-29": {
+      "group_id": "group-c9f42c2e8cda2d638544",
+      "items": 26,
+      "options": 5,
+      "best": {
+        "pre_date": "2018-02-19",
+        "post_date": "2018-03-06",
+        "pre_scene_id": "S2B_MSIL1C_20180219T085009_N0206_R107_T36UXA_20180219T123615",
+        "post_scene_id": "S2A_MSIL1C_20180306T084831_N0206_R107_T36UXA_20180306T105301",
+        "interval_days": 15,
+        "relative_orbit": 107,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          88.0312,
+          13.4595
+        ],
+        "later_metadata_scene_ids": [
+          "S2B_MSIL1C_20180311T084749_N0206_R107_T36UXA_20180311T123323",
+          "S2A_MSIL1C_20180316T084711_N0206_R107_T36UXA_20180316T110127",
+          "S2B_MSIL1C_20180321T084639_N0206_R107_T36UXA_20180321T105132",
+          "S2A_MSIL1C_20180326T084601_N0206_R107_T36UXA_20180326T124052",
+          "S2B_MSIL1C_20180331T084559_N0206_R107_T36UXA_20180331T105527",
+          "S2A_MSIL1C_20180405T084601_N0206_R107_T36UXA_20180407T161935",
+          "S2B_MSIL1C_20180410T084559_N0206_R107_T36UXA_20180410T114307"
+        ],
+        "stable_only_earlier_scene_options": [
+          {
+            "date": "2018-02-14",
+            "scene_id": "S2A_MSIL1C_20180214T085041_N0206_R107_T36UXA_20180214T123736"
+          }
+        ],
+        "site_id": "site-29",
+        "group_id": "group-c9f42c2e8cda2d638544",
+        "sentinel_minus_landsat_before_days": -1,
+        "sentinel_minus_landsat_after_days": -18,
+        "date_gap_notes": {
+          "before": "landsat_later",
+          "after": "landsat_later",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          88.0312,
+          0,
+          1,
+          18,
+          88.0312,
+          15,
+          "S2B_MSIL1C_20180219T085009_N0206_R107_T36UXA_20180219T123615",
+          "S2A_MSIL1C_20180306T084831_N0206_R107_T36UXA_20180306T105301"
+        ]
+      },
+      "map": {
+        "site_id": "site-29",
+        "event_id": "event-4a3af384bfa5e97ad4ef",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.952888%2C49.686646%2C34.973365%2C49.699930",
+          "bbox_wgs84": [
+            34.952888,
+            49.686646,
+            34.973365,
+            49.69993
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:44+00:00",
+          "provider_payload_bytes": 136916,
+          "provider_payload_sha256": "6fa26ece26104c2f1bc76b96402b344f94056a64dcc4d5e3601cabe7d2ca5e55",
+          "snapshot": "raw/site-29-osm-map.json",
+          "snapshot_sha256": "f64bd6c4b7ef57cd93b89355ad19cece170a9b175fa1186e284508f3e1228313"
+        },
+        "disposition": "alternate_geometry",
+        "original_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            641280.0,
+            5506520.0,
+            641440.0,
+            5506680.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            641260.0,
+            5506500.0,
+            641460.0,
+            5506700.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 457.518,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": false,
+          "mapped_woodland_boundary_within_20m": true,
+          "mapped_nonwood_within_20m": true
+        },
+        "alternate_control": {
+          "row": 50,
+          "col": 35,
+          "width": 12,
+          "height": 12,
+          "pixels": 144,
+          "bounds": [
+            641610.0,
+            5506080.0,
+            641730.0,
+            5506200.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            641590.0,
+            5506060.0,
+            641750.0,
+            5506220.0
+          ],
+          "context_width": 16,
+          "context_height": 16,
+          "context_pixels": 256,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_control": {
+          "row": 50,
+          "col": 35,
+          "width": 12,
+          "height": 12,
+          "pixels": 144,
+          "bounds": [
+            641610.0,
+            5506080.0,
+            641730.0,
+            5506200.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            641590.0,
+            5506060.0,
+            641750.0,
+            5506220.0
+          ],
+          "context_width": 16,
+          "context_height": 16,
+          "context_pixels": 256,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 45.974,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 6,
+        "woodland_ways_checked": 1,
+        "nonwood_ways_checked": 8,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T1",
+        "T1"
+      ],
+      "subjects_sha256": "a037e599268b267368412c8879eb4eef316dfd0af4280f061bf5056665c176ca",
+      "search_sha256": "330a630dca12db8ef5b67cd47c439e30d84859ed8ca20d3f876d6dd77331ad2b"
+    },
+    "site-11": {
+      "group_id": "group-2bd8cabc1e40523db92f",
+      "items": 23,
+      "options": 4,
+      "best": {
+        "pre_date": "2018-01-12",
+        "post_date": "2018-02-06",
+        "pre_scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+        "post_scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+        "interval_days": 25,
+        "relative_orbit": 64,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          59.4713,
+          75.2523
+        ],
+        "later_metadata_scene_ids": [
+          "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+          "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+          "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413"
+        ],
+        "stable_only_earlier_scene_options": [],
+        "site_id": "site-11",
+        "group_id": "group-2bd8cabc1e40523db92f",
+        "sentinel_minus_landsat_before_days": -14,
+        "sentinel_minus_landsat_after_days": -14,
+        "date_gap_notes": {
+          "before": "landsat_later",
+          "after": "landsat_later",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          75.2523,
+          0,
+          14,
+          14,
+          59.4713,
+          25,
+          "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+          "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659"
+        ]
+      },
+      "map": {
+        "site_id": "site-11",
+        "event_id": "event-618ae9b686de8af6dd0b",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.821025%2C49.927187%2C34.841572%2C49.940450",
+          "bbox_wgs84": [
+            34.821025,
+            49.927187,
+            34.841572,
+            49.94045
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:46+00:00",
+          "provider_payload_bytes": 45971,
+          "provider_payload_sha256": "97edd4ad2ff5554ebbc927cd4177aa03731a3374f202d9a496ec8c448a95033c",
+          "snapshot": "raw/site-11-osm-map.json",
+          "snapshot_sha256": "9878c6582bb5ff5df42511022ab6d3d5604ab22288965dcb3a1dab4afd4d314c"
+        },
+        "disposition": "original_geometry_retained",
+        "original_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            631120.0,
+            5533020.0,
+            631280.0,
+            5533180.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            631100.0,
+            5533000.0,
+            631300.0,
+            5533200.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 120.204,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "alternate_control": null,
+        "selected_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            631120.0,
+            5533020.0,
+            631280.0,
+            5533180.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            631100.0,
+            5533000.0,
+            631300.0,
+            5533200.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 120.204,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 3,
+        "woodland_ways_checked": 1,
+        "nonwood_ways_checked": 0,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T1",
+        "T1"
+      ],
+      "subjects_sha256": "a037e599268b267368412c8879eb4eef316dfd0af4280f061bf5056665c176ca",
+      "search_sha256": "330a630dca12db8ef5b67cd47c439e30d84859ed8ca20d3f876d6dd77331ad2b"
+    },
+    "site-05": {
+      "group_id": "group-39a6ef5f87367c9d5722",
+      "items": 28,
+      "options": 15,
+      "best": {
+        "pre_date": "2018-02-21",
+        "post_date": "2018-03-13",
+        "pre_scene_id": "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+        "post_scene_id": "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+        "interval_days": 20,
+        "relative_orbit": 64,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          58.395,
+          26.7259
+        ],
+        "later_metadata_scene_ids": [
+          "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139",
+          "S2A_MSIL1C_20180323T083621_N0206_R064_T36UXA_20180323T105303",
+          "S2B_MSIL1C_20180407T083559_N0206_R064_T36UXA_20180407T123555",
+          "S2A_MSIL1C_20180412T083651_N0206_R064_T36UXA_20180412T104659",
+          "S2A_MSIL1C_20180422T083601_N0206_R064_T36UXA_20180422T104356"
+        ],
+        "stable_only_earlier_scene_options": [],
+        "site_id": "site-05",
+        "group_id": "group-39a6ef5f87367c9d5722",
+        "sentinel_minus_landsat_before_days": 1,
+        "sentinel_minus_landsat_after_days": -27,
+        "date_gap_notes": {
+          "before": "landsat_earlier",
+          "after": "landsat_later",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          58.395,
+          1,
+          1,
+          27,
+          58.395,
+          20,
+          "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+          "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413"
+        ]
+      },
+      "map": {
+        "site_id": "site-05",
+        "event_id": "event-86043cfa88f2eb0c7719",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.994570%2C49.959202%2C35.015175%2C49.972494",
+          "bbox_wgs84": [
+            34.99457,
+            49.959202,
+            35.015175,
+            49.972494
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:46+00:00",
+          "provider_payload_bytes": 23803,
+          "provider_payload_sha256": "267e45987ab64e5fd65d99a32e20e8280028fa0e14c2637a992244d4c54d6782",
+          "snapshot": "raw/site-05-osm-map.json",
+          "snapshot_sha256": "963b4bb65084e44fb7c4b79881de322d7981e07fa3ef25ccf4137ed23f07095a"
+        },
+        "disposition": "alternate_geometry",
+        "original_control": {
+          "row": 2,
+          "col": 31,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            643770.0,
+            5536900.0,
+            643930.0,
+            5537060.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            643750.0,
+            5536880.0,
+            643950.0,
+            5537080.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": true,
+          "nearest_mapped_road_metres": 0.0,
+          "mapped_roads_within_20m": [
+            {
+              "id": 817551569,
+              "mapped_tags": {
+                "highway": "track"
+              },
+              "last_edit_utc": "2024-03-17T11:30:27Z"
+            }
+          ],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "alternate_control": {
+          "row": 2,
+          "col": 34,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            643800.0,
+            5536900.0,
+            643960.0,
+            5537060.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            643780.0,
+            5536880.0,
+            643980.0,
+            5537080.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_control": {
+          "row": 2,
+          "col": 34,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            643800.0,
+            5536900.0,
+            643960.0,
+            5537060.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            643780.0,
+            5536880.0,
+            643980.0,
+            5537080.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 21.161,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 7,
+        "woodland_ways_checked": 8,
+        "nonwood_ways_checked": 0,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T1",
+        "T1"
+      ],
+      "subjects_sha256": "a037e599268b267368412c8879eb4eef316dfd0af4280f061bf5056665c176ca",
+      "search_sha256": "330a630dca12db8ef5b67cd47c439e30d84859ed8ca20d3f876d6dd77331ad2b"
+    },
+    "site-08": {
+      "group_id": "group-5891bafbec8c19a07e4f",
+      "items": 23,
+      "options": 4,
+      "best": {
+        "pre_date": "2018-01-12",
+        "post_date": "2018-02-06",
+        "pre_scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+        "post_scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+        "interval_days": 25,
+        "relative_orbit": 64,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          59.4713,
+          75.2523
+        ],
+        "later_metadata_scene_ids": [
+          "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+          "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+          "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413"
+        ],
+        "stable_only_earlier_scene_options": [],
+        "site_id": "site-08",
+        "group_id": "group-5891bafbec8c19a07e4f",
+        "sentinel_minus_landsat_before_days": -14,
+        "sentinel_minus_landsat_after_days": -14,
+        "date_gap_notes": {
+          "before": "landsat_later",
+          "after": "landsat_later",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          75.2523,
+          0,
+          14,
+          14,
+          59.4713,
+          25,
+          "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+          "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659"
+        ]
+      },
+      "map": {
+        "site_id": "site-08",
+        "event_id": "event-a5b59d1014a3b2945a3d",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.631948%2C49.766149%2C34.652377%2C49.779380",
+          "bbox_wgs84": [
+            34.631948,
+            49.766149,
+            34.652377,
+            49.77938
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:47+00:00",
+          "provider_payload_bytes": 713162,
+          "provider_payload_sha256": "a0c84c9f2c6014551c95b38569f8661b06bb384a07bcd493e8429af5c65ab6e5",
+          "snapshot": "raw/site-08-osm-map.json",
+          "snapshot_sha256": "46920939155becd03d0109fcbe9335979b4c9706851e09b814a012ed9db5a518"
+        },
+        "disposition": "alternate_geometry",
+        "original_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            617940.0,
+            5514800.0,
+            618100.0,
+            5514960.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            617920.0,
+            5514780.0,
+            618120.0,
+            5514980.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 92.822,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": false,
+          "mapped_woodland_boundary_within_20m": true,
+          "mapped_nonwood_within_20m": false
+        },
+        "alternate_control": {
+          "row": 2,
+          "col": 43,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            618350.0,
+            5514800.0,
+            618510.0,
+            5514960.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            618330.0,
+            5514780.0,
+            618530.0,
+            5514980.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_control": {
+          "row": 2,
+          "col": 43,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            618350.0,
+            5514800.0,
+            618510.0,
+            5514960.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            618330.0,
+            5514780.0,
+            618530.0,
+            5514980.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 23.521,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 12,
+        "woodland_ways_checked": 6,
+        "nonwood_ways_checked": 0,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [
+          2178142
+        ],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T1",
+        "T1"
+      ],
+      "subjects_sha256": "61cc425607b47727f256df06f63e4d0fe5c39f06fc44b01f3ab96f9d4a04360e",
+      "search_sha256": "50ad8f8fb912be1523cdfe6219f8abac99aec30fc931f2f8d337c407bd87b0f4"
+    },
+    "site-12": {
+      "group_id": "group-58c8214410b5de7faec0",
+      "items": 28,
+      "options": 15,
+      "best": {
+        "pre_date": "2018-02-21",
+        "post_date": "2018-03-13",
+        "pre_scene_id": "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+        "post_scene_id": "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+        "interval_days": 20,
+        "relative_orbit": 64,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          58.395,
+          26.7259
+        ],
+        "later_metadata_scene_ids": [
+          "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139",
+          "S2A_MSIL1C_20180323T083621_N0206_R064_T36UXA_20180323T105303",
+          "S2B_MSIL1C_20180407T083559_N0206_R064_T36UXA_20180407T123555",
+          "S2A_MSIL1C_20180412T083651_N0206_R064_T36UXA_20180412T104659",
+          "S2A_MSIL1C_20180422T083601_N0206_R064_T36UXA_20180422T104356"
+        ],
+        "stable_only_earlier_scene_options": [],
+        "site_id": "site-12",
+        "group_id": "group-58c8214410b5de7faec0",
+        "sentinel_minus_landsat_before_days": 1,
+        "sentinel_minus_landsat_after_days": -27,
+        "date_gap_notes": {
+          "before": "landsat_earlier",
+          "after": "landsat_later",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          58.395,
+          1,
+          1,
+          27,
+          58.395,
+          20,
+          "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+          "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413"
+        ]
+      },
+      "map": {
+        "site_id": "site-12",
+        "event_id": "event-850731b8f17b4b09ce71",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.726565%2C50.129950%2C34.747176%2C50.143197",
+          "bbox_wgs84": [
+            34.726565,
+            50.12995,
+            34.747176,
+            50.143197
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:47+00:00",
+          "provider_payload_bytes": 53731,
+          "provider_payload_sha256": "38addad29cf03055f403491d892441f91061670d7d813361df19a243e2b1713f",
+          "snapshot": "raw/site-12-osm-map.json",
+          "snapshot_sha256": "e461aae422e9ce384a42d3a500d3870241417927095c9c23834d5fe03ed300a3"
+        },
+        "disposition": "original_geometry_retained",
+        "original_control": {
+          "row": 2,
+          "col": 36,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            624160.0,
+            5555400.0,
+            624320.0,
+            5555560.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            624140.0,
+            5555380.0,
+            624340.0,
+            5555580.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 529.468,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": false,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "alternate_control": null,
+        "selected_control": {
+          "row": 2,
+          "col": 36,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            624160.0,
+            5555400.0,
+            624320.0,
+            5555560.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            624140.0,
+            5555380.0,
+            624340.0,
+            5555580.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 529.468,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": false,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 3,
+        "woodland_ways_checked": 1,
+        "nonwood_ways_checked": 1,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [
+          4068552,
+          14013873,
+          14013874,
+          14013875
+        ],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T1",
+        "T1"
+      ],
+      "subjects_sha256": "61cc425607b47727f256df06f63e4d0fe5c39f06fc44b01f3ab96f9d4a04360e",
+      "search_sha256": "50ad8f8fb912be1523cdfe6219f8abac99aec30fc931f2f8d337c407bd87b0f4"
+    },
+    "site-26": {
+      "group_id": "group-af07e3eb3bd273b4056f",
+      "items": 29,
+      "options": 18,
+      "best": {
+        "pre_date": "2018-03-26",
+        "post_date": "2018-04-10",
+        "pre_scene_id": "S2A_MSIL1C_20180326T084601_N0206_R107_T36UXA_20180326T124052",
+        "post_scene_id": "S2B_MSIL1C_20180410T084559_N0206_R107_T36UXA_20180410T114307",
+        "interval_days": 15,
+        "relative_orbit": 107,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          0,
+          0
+        ],
+        "later_metadata_scene_ids": [
+          "S2A_MSIL1C_20180415T084601_N0206_R107_T36UXA_20180415T110649",
+          "S2B_MSIL1C_20180420T084559_N0206_R107_T36UXA_20180420T101821",
+          "S2A_MSIL1C_20180425T084641_N0206_R107_T36UXA_20180425T124243",
+          "S2B_MSIL1C_20180430T084559_N0206_R107_T36UXA_20180430T101717",
+          "S2A_MSIL1C_20180505T084601_N0206_R107_T36UXA_20180505T100835",
+          "S2B_MSIL1C_20180510T084559_N0206_R107_T36UXA_20180510T113930",
+          "S2A_MSIL1C_20180515T084601_N0206_R107_T36UXA_20180515T110238"
+        ],
+        "stable_only_earlier_scene_options": [
+          {
+            "date": "2018-03-11",
+            "scene_id": "S2B_MSIL1C_20180311T084749_N0206_R107_T36UXA_20180311T123323"
+          },
+          {
+            "date": "2018-03-16",
+            "scene_id": "S2A_MSIL1C_20180316T084711_N0206_R107_T36UXA_20180316T110127"
+          },
+          {
+            "date": "2018-03-21",
+            "scene_id": "S2B_MSIL1C_20180321T084639_N0206_R107_T36UXA_20180321T105132"
+          }
+        ],
+        "site_id": "site-26",
+        "group_id": "group-af07e3eb3bd273b4056f",
+        "sentinel_minus_landsat_before_days": 2,
+        "sentinel_minus_landsat_after_days": 1,
+        "date_gap_notes": {
+          "before": "landsat_earlier",
+          "after": "landsat_earlier",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          0,
+          1,
+          2,
+          1,
+          0,
+          15,
+          "S2A_MSIL1C_20180326T084601_N0206_R107_T36UXA_20180326T124052",
+          "S2B_MSIL1C_20180410T084559_N0206_R107_T36UXA_20180410T114307"
+        ]
+      },
+      "map": {
+        "site_id": "site-26",
+        "event_id": "event-f65704556b851c9087d3",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.620311%2C49.900158%2C34.640795%2C49.913387",
+          "bbox_wgs84": [
+            34.620311,
+            49.900158,
+            34.640795,
+            49.913387
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:48+00:00",
+          "provider_payload_bytes": 165947,
+          "provider_payload_sha256": "0decfd0eb23e2b6f48ae565a7438aae23c31073a7adc124dd680b1bbc9b70a6e",
+          "snapshot": "raw/site-26-osm-map.json",
+          "snapshot_sha256": "d5720cb777f072d340ac94904eb9d29b0c48c8740f3bac9ea721e43b82f9c9cc"
+        },
+        "disposition": "alternate_geometry",
+        "original_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            616780.0,
+            5529680.0,
+            616940.0,
+            5529840.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            616760.0,
+            5529660.0,
+            616960.0,
+            5529860.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": true,
+          "nearest_mapped_road_metres": 0.0,
+          "mapped_roads_within_20m": [
+            {
+              "id": 1042738129,
+              "mapped_tags": {
+                "highway": "track"
+              },
+              "last_edit_utc": "2022-03-22T20:30:02Z"
+            }
+          ],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "alternate_control": {
+          "row": 2,
+          "col": 15,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            616910.0,
+            5529680.0,
+            617070.0,
+            5529840.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            616890.0,
+            5529660.0,
+            617090.0,
+            5529860.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_control": {
+          "row": 2,
+          "col": 15,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            616910.0,
+            5529680.0,
+            617070.0,
+            5529840.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            616890.0,
+            5529660.0,
+            617090.0,
+            5529860.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 20.84,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": true,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 5,
+        "woodland_ways_checked": 1,
+        "nonwood_ways_checked": 0,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T2",
+        "T1"
+      ],
+      "subjects_sha256": "61cc425607b47727f256df06f63e4d0fe5c39f06fc44b01f3ab96f9d4a04360e",
+      "search_sha256": "50ad8f8fb912be1523cdfe6219f8abac99aec30fc931f2f8d337c407bd87b0f4"
+    },
+    "site-04": {
+      "group_id": "group-f371dfc127137992adf9",
+      "items": 25,
+      "options": 4,
+      "best": {
+        "pre_date": "2018-01-12",
+        "post_date": "2018-02-06",
+        "pre_scene_id": "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+        "post_scene_id": "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659",
+        "interval_days": 25,
+        "relative_orbit": 64,
+        "processing_baseline": "02.06",
+        "catalogue_cloud_percent": [
+          59.4713,
+          75.2523
+        ],
+        "later_metadata_scene_ids": [
+          "S2A_MSIL1C_20180221T083951_N0206_R064_T36UXA_20180221T122952",
+          "S2B_MSIL1C_20180308T083759_N0206_R064_T36UXA_20180308T104832",
+          "S2A_MSIL1C_20180313T083731_N0206_R064_T36UXA_20180313T105413",
+          "S2B_MSIL1C_20180318T083649_N0206_R064_T36UXA_20180318T113139"
+        ],
+        "stable_only_earlier_scene_options": [],
+        "site_id": "site-04",
+        "group_id": "group-f371dfc127137992adf9",
+        "sentinel_minus_landsat_before_days": 9,
+        "sentinel_minus_landsat_after_days": -14,
+        "date_gap_notes": {
+          "before": "landsat_earlier",
+          "after": "landsat_later",
+          "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+        },
+        "score": [
+          75.2523,
+          1,
+          9,
+          14,
+          59.4713,
+          25,
+          "S2A_MSIL1C_20180112T084321_N0206_R064_T36UXA_20180112T111338",
+          "S2B_MSIL1C_20180206T084129_N0206_R064_T36UXA_20180206T122659"
+        ]
+      },
+      "map": {
+        "site_id": "site-04",
+        "event_id": "event-730bdf0c0e5bfc9f2a5e",
+        "map_receipt": {
+          "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=35.271319%2C50.144941%2C35.292076%2C50.158279",
+          "bbox_wgs84": [
+            35.271319,
+            50.144941,
+            35.292076,
+            50.158279
+          ],
+          "map_pad_metres": 400,
+          "max_response_bytes": 2097152,
+          "timeout_seconds": 12,
+          "status": "success",
+          "observed_at_utc": "2026-12-22T21:57:48+00:00",
+          "provider_payload_bytes": 144937,
+          "provider_payload_sha256": "85e6f28e8ec1e4ea09c0b35eecd69d58e31899f3b504ecf9c7e0161f54843035",
+          "snapshot": "raw/site-04-osm-map.json",
+          "snapshot_sha256": "00157e1dc032ccb7018ecd8aad5fd8a41d9f75bf07e380c57bcd542d436fa4df"
+        },
+        "disposition": "original_geometry_retained",
+        "original_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            662700.0,
+            5558120.0,
+            662860.0,
+            5558280.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            662680.0,
+            5558100.0,
+            662880.0,
+            5558300.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "original_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 155.869,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": false,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "alternate_control": null,
+        "selected_control": {
+          "row": 2,
+          "col": 2,
+          "width": 16,
+          "height": 16,
+          "pixels": 256,
+          "bounds": [
+            662700.0,
+            5558120.0,
+            662860.0,
+            5558280.0
+          ],
+          "crs": "EPSG:32636",
+          "context_bounds": [
+            662680.0,
+            5558100.0,
+            662880.0,
+            5558300.0
+          ],
+          "context_width": 20,
+          "context_height": 20,
+          "context_pixels": 400,
+          "context_radius_pixels": 2,
+          "catalogue_exclusion_margin_metres": 20,
+          "control_class_status": "unreviewed",
+          "pixel_qa_status": "unassessed",
+          "independent_site": false,
+          "evaluation_approved": false
+        },
+        "selected_map_evidence": {
+          "mapped_road_crosses_context": false,
+          "nearest_mapped_road_metres": 155.869,
+          "mapped_roads_within_20m": [],
+          "mapped_woodland_covers_context": false,
+          "mapped_woodland_boundary_within_20m": false,
+          "mapped_nonwood_within_20m": false
+        },
+        "roads_checked": 4,
+        "woodland_ways_checked": 2,
+        "nonwood_ways_checked": 3,
+        "incomplete_way_ids": [],
+        "uninterpreted_relation_ids": [
+          2764227,
+          2770435,
+          2770442
+        ],
+        "control_class_status": "unverified",
+        "scope": "Current OSM vector screening. Incomplete ways and relations remain unassessed. Absence of mapped exclusions and edit dates do not establish forest class or its history.",
+        "attribution": "\u00a9 OpenStreetMap contributors, https://www.openstreetmap.org/copyright"
+      },
+      "reference_tiers": [
+        "T2",
+        "T1"
+      ],
+      "subjects_sha256": "4d46bfbb29aae23fe93887190b4836bab8de99e6abe650c12ee695fc26425835",
+      "search_sha256": "85ba785929871ae19a683275a08e330fedaf5f5797a4fc9366419328a39b8af4"
+    }
+  },
+  "imagery_reviewed": false,
+  "labels_approved": 0,
+  "items": 182,
+  "options": 65
+}
