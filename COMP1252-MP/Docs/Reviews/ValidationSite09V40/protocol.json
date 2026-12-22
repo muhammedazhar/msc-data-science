@@ -1,0 +1,144 @@
+{
+  "site_id": "site-09",
+  "v39_protocol_sha256": "0fb667b46d9005e40ad5bb99101337f5f32884dea97d58deced31c7f0a84ed3a",
+  "review_sha256": "fb8250a103e43482723ae04a3b0de27e150b86df9d6022b0dfd315fd2ba2803f",
+  "reference_site": {
+    "site_id": "site-09",
+    "grid": {
+      "crs": "EPSG:32636",
+      "transform": [
+        10.0,
+        0.0,
+        621960.0,
+        0.0,
+        -10.0,
+        5564220.0
+      ],
+      "width": 64,
+      "height": 64,
+      "bounds": [
+        621960.0,
+        5563580.0,
+        622600.0,
+        5564220.0
+      ]
+    },
+    "reference_start_inclusive": "2018-05-02",
+    "post_date": "2018-06-21",
+    "reference_end_inclusive": "2018-08-05"
+  },
+  "references": "V28 exact crop Airbus, Esri Wayback and Landsat metadata, one retry for transport failures only",
+  "timeline": [
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-05-07",
+      "scene_id": "S2B_MSIL1C_20180507T083559_N0206_R064_T36UXA_20180507T105016"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-05-10",
+      "scene_id": "S2B_MSIL1C_20180510T084559_N0206_R107_T36UXA_20180510T113930"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-05-17",
+      "scene_id": "S2B_MSIL1C_20180517T083559_N0206_R064_T36UXA_20180517T113030"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-05-22",
+      "scene_id": "S2A_MSIL1C_20180522T083601_N0206_R064_T36UXA_20180522T105656"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-05-30",
+      "scene_id": "S2B_MSIL1C_20180530T084559_N0206_R107_T36UXA_20180530T105442"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-06-01",
+      "scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-06-04",
+      "scene_id": "S2A_MSIL1C_20180604T084601_N0206_R107_T36UXA_20180604T110147"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-06-21",
+      "scene_id": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-07-16",
+      "scene_id": "S2B_MSIL1C_20180716T084009_N0206_R064_T36UXA_20180716T122805"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-07-21",
+      "scene_id": "S2A_MSIL1C_20180721T083601_N0206_R064_T36UXA_20180721T105541"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-07-26",
+      "scene_id": "S2B_MSIL1C_20180726T084009_N0206_R064_T36UXA_20180726T104227"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-07-31",
+      "scene_id": "S2A_MSIL1C_20180731T083601_N0206_R064_T36UXA_20180731T110233"
+    },
+    {
+      "tile": "36UXA",
+      "acquisition_date": "2018-08-05",
+      "scene_id": "S2B_MSIL1C_20180805T083559_N0206_R064_T36UXA_20180805T123757"
+    }
+  ],
+  "window": {
+    "start": "2018-05-07",
+    "end": "2018-08-05",
+    "same_year_only": 2018,
+    "window_days_each_side": 45,
+    "interpretation": "Local windowed observation evidence; not a global first-clearing claim"
+  },
+  "control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "nice_increment": 10,
+    "gpu_used": false,
+    "worker_rss_mib": 512,
+    "available_memory_reserve_gib": 1.5,
+    "max_seconds_per_worker": 300
+  },
+  "rule": "Retain all dates including failures. Use full two-pixel contexts and clear later persistence. Abstain on ambiguous forest. No prediction or lock without approval."
+}

@@ -5,7 +5,9 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Latest V39 model-blind site-09 review:
+Latest V40 second reading and reference search:
+**`Docs/Handoffs/2026-12-22-independent-review.md`**.
+Completed V39 model-blind site-09 review:
 **`Docs/Handoffs/2026-12-15-site09-stage3.md`**.
 Completed V38 migration and earlier-control search:
 **`Docs/Handoffs/2026-12-15-site09-control.md`**.

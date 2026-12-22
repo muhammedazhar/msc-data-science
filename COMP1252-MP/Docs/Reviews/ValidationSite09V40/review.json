@@ -1,0 +1,36 @@
+{
+  "site_id": "site-09",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "reviewer": "separate AI context",
+  "prior_conclusions_seen": false,
+  "model_predictions_seen": false,
+  "expert_review": false,
+  "view_order": [
+    "target-rgb-plain.png",
+    "control-rgb-plain.png",
+    "target-rgb-outlined.png",
+    "control-rgb-outlined.png",
+    "target-ndvi.png",
+    "control-ndvi.png",
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "target-rgb-plain.png": "3059fb7924f5af4ad9d84d3ca6847acae14737584835ca340e2db8cfc7427ae1",
+    "control-rgb-plain.png": "a7eb237ffa9af364e375384fdaf3a2cae211a525f2664792636cd7a399022fb2",
+    "target-rgb-outlined.png": "94cf5993d18505d8ea17966bcac618ed681ee6081f28a2d5185c371eac4b7f2d",
+    "control-rgb-outlined.png": "d5a8a3c215f3f38e0f0284814dc2a11984493c67acbd43c49081704e7a95cfe3",
+    "target-ndvi.png": "75d8e0e29332b018c27abed03e676eb063b622534de1499bba3f786c6f82da89",
+    "control-ndvi.png": "df80aad5c080f47262d4390fe88a7c373608d4a6549c6767b68f8bfa0b2fc331",
+    "landsat-plain.png": "653f5e23f39c324e9cb91817d2bb8085f9d7bd7c56792af56a6588224e9f99d2",
+    "landsat-outlined.png": "ef193ebfe987f42b26034a5ba3eb5f8fec4dd026ebeaca468daa0ed2900fb503"
+  },
+  "sentinel_assessment_recorded_before_landsat": true,
+  "prior_integrity_sha256": "416b571fa40863275307d5ada5d27caba134485433dead41834a8f02b1c04f4f",
+  "assessment_sha256": "03d418b75e3912f719fb8fb1c62ae5773d7769a1da11b2e3753bdc707ad0a074",
+  "target": "abstain_prior_forest_unresolved",
+  "control": "abstain_stable_vegetation_forest_unresolved",
+  "labels_approved": 0,
+  "validation_eligible": false
+}
