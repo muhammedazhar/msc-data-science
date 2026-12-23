@@ -1,0 +1,11 @@
+{
+  "validation": {
+    "guarded_batches": 11,
+    "combined_seconds": 36.38,
+    "max_seconds": 3.39,
+    "max_high_water_mib": 495.16,
+    "min_available_gib": 3.31
+  },
+  "mask_sets_sha256": "eec7d76502c1952d120eb66a3daf20da89ad9635925bec8384e4fc5cb91fcf3f",
+  "mask_count": 535
+}

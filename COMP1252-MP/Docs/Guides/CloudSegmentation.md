@@ -69,3 +69,84 @@ to `crops/`. The recorded sample order and hashes support deterministic
 shuffling with bounded reads. Preserve all completed batches. To start a
 fresh run set `--output PATH` and pass the matching training download
 root with `--dataset PATH`. Never overwrite a mismatch.
+
+## Fit the network
+
+```bash
+python -B Solutions/train_cloudsen12.py
+```
+
+The encoder uses two pointwise convolutions for the ten input bands,
+then three spatial stages with pooling and 3 × 3 convolutions. The decoder
+combines the upsampled context and finer features at each stage. The head
+returns four logits per 20 m cell. Labels are the original 10 m votes.
+Minimise weighted cross entropy with weights 1 for clear and thick cloud
+and 1.5 for thin cloud and shadow. The two less common classes receive
+more weight. This can also increase false alarms.
+
+The fixed run uses seed 1252, four shuffled passes, joint rotations and
+reflections of features and labels, batches of eight, and AdamW with weight
+decay 0.0001. The learning rate warms up for 100 steps to 0.003 then
+follows a cosine curve to 0.0001. Clip the gradient norm at 5.
+Each worker runs up to 400 updates, preserving the network, batch
+normalisation state and optimiser in the next numbered checkpoint
+under `model-b8/`. The final checkpoint is fixed by the training schedule.
+Validation scores do not select weights, parameters or thresholds.
+
+Use the project environment and the code revision recorded for the run.
+`--cache PATH` and `--output PATH` change the sample and checkpoint roots.
+Rerunning verifies the crop files, chain of checkpoint hashes and cumulative
+label counts and resumes any missing steps. Never load untrusted checkpoints.
+
+## Evaluate on the same validation patches
+
+```bash
+python -B Solutions/benchmark_cloudseg.py
+```
+
+This needs the [original validation download](CloudSEN12.md#download).
+Use `--dataset PATH`, `--model PATH` and `--output PATH` for custom roots.
+The benchmark writes compressed georeferenced prediction masks under
+`validation/00` through `validation/10`. Each 20 m decision is repeated on
+the 10 m grid to compare against each original label. Invalid locations are
+255. The prediction is the class with the highest logit. Each patch contributes
+a four-by-four confusion matrix to `validation/summary/patches.csv`. Its
+rows are expert labels and columns are model predictions, both in class ID
+order. The companion `metadata.json` contains all reported metrics.
+
+The binary comparison groups thick and thin predictions as cloud. It uses
+the original s2cloudless results at 0.4 after matching the source file
+digests, patch IDs and valid pixel counts by class. It cannot compare
+four-way accuracy with a binary classifier. Both models are evaluated
+without product polygons, buffering, haze checks or projected shadows.
+
+Precision, recall, F1 and IoU pool the eligible pixels. Mean absolute cover
+error and bias give every patch equal weight. For the paired differences,
+resample 107 whole regions with replacement, retaining all five dates per
+region and both predictions. Report 2.5th and 97.5th percentiles over 5,000
+draws with seed 1252. These intervals describe sensitivity to the mix of
+regions in this validation set. They do not account for training randomness,
+spatial dependence between regions or transfer to Ukrainian forests.
+
+## Inspect examples
+
+```bash
+python -B Solutions/plot_cloudseg.py
+```
+
+This regenerates four s2cloudless masks and checks every class count
+against the earlier results before drawing the comparison. The examples
+are the first validation patch with more than 5% of each class and the
+three examples from the original report. They were selected before CNN
+inference. The chart and fractions are under `examples/`. Pass a fresh
+`--output PATH` for each run.
+
+## Check the published result without imagery
+
+The [published comparison](../Reviews/CloudSegmentationV1/README.md) includes
+per-patch counts and hashes. To recompute both sets of scores from these counts
+run the following from `COMP1252-MP` with a new output path.
+
+```bash
+python -B Solutions/run_pilot_checks.py --mode tests --pattern 'test_cloudseg.py' --output Datasets/CloudSEN12/segmentation-v1/checks/review
+```

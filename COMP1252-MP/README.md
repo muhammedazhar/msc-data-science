@@ -21,7 +21,8 @@ downloader and offline s2cloudless benchmark on expert-labelled Sentinel-2 patch
 The [results](Docs/Reviews/CloudSEN12V1/README.md) cover 535 validation patches
 and show where the existing detector missed cloud or raised false alarms.
 The [four-class segmentation guide](Docs/Guides/CloudSegmentation.md) covers
-the dense training split, location checks and reproducible crop preparation.
+the dense training split, location checks, training and comparison with the
+existing cloud detector. See the [segmentation results](Docs/Reviews/CloudSegmentationV1/README.md).
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

@@ -1,0 +1,47 @@
+{
+  "examples": [
+    {
+      "patch": "ROI_00009__20190528T180921_20190528T182048_T12SWH",
+      "expert": 0.648261671523343,
+      "baseline": 0.8253766507533015,
+      "segmentation": 0.6758788517577036
+    },
+    {
+      "patch": "ROI_07047__20190620T081611_20190620T084053_T34JEL",
+      "expert": 1.0,
+      "baseline": 0.03020956041912084,
+      "segmentation": 0.04273358546717093
+    },
+    {
+      "patch": "ROI_00626__20200414T161829_20200414T162812_T16QCH",
+      "expert": 0.7875333250666501,
+      "baseline": 0.0,
+      "segmentation": 0.0
+    },
+    {
+      "patch": "ROI_00225__20190326T025541_20190326T030415_T50SLC",
+      "expert": 0.11693223386446773,
+      "baseline": 0.9595914191828384,
+      "segmentation": 0.3260586521173042
+    }
+  ],
+  "implementation": "80391391fff7f24f6d63d2cffa22a8f87503bb73c00f7e5daf417cf21f047971",
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 304.7,
+    "worker_high_water_rss_mib": 333.66,
+    "minimum_available_gib_sampled": 3.38,
+    "elapsed_seconds": 17.64,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 120,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

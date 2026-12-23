@@ -1,0 +1,52 @@
+{
+  "grids_and_masks_checked": 535,
+  "excluded_pixels": 2328256,
+  "scored_pixels": 137918784,
+  "confusion_counts": [
+    [
+      68077481,
+      1034519,
+      3253510,
+      1240890
+    ],
+    [
+      4289918,
+      27441630,
+      4236537,
+      1115501
+    ],
+    [
+      4456462,
+      1022856,
+      9219483,
+      230461
+    ],
+    [
+      4779675,
+      923483,
+      983482,
+      5612896
+    ]
+  ],
+  "cover_error_within_5pp": 300,
+  "under_by_at_least_10pp": 100,
+  "over_by_at_least_10pp": 59,
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 198.8,
+    "worker_high_water_rss_mib": 198.859375,
+    "minimum_available_gib_sampled": 3.52,
+    "elapsed_seconds": 7.01,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 120,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

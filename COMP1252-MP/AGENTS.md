@@ -33,3 +33,7 @@
   Keep `Datasets/CloudSEN12/segmentation-v1` local. Preserve the separated
   roster, the V1 comparison and all test pixels. Never stage imagery, crop
   caches, weights or predicted rasters. Use the same guarded CPU limits.
+- Use `Solutions/train_cloudsen12.py` with eight crops per batch and keep
+  the partial 16-crop attempt separate. Compare only the final checkpoint
+  with `Solutions/benchmark_cloudseg.py`. Keep shadow distinct from cloud.
+  `Solutions/plot_cloudseg.py` uses the fixed comparison examples.

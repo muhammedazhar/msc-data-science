@@ -23,5 +23,30 @@ crops after dropping 133 empty windows. Every eligible image contributed.
 All 17 preparation batches completed. The replay verified the split and
 cached samples. Nine acquisition and preparation tests passed, as did
 `pip check`. See [the data receipt](../Reviews/CloudSegmentationV1/data.json).
-The original validation benchmark remains fixed. At this checkpoint
-training has started. No segmentation scores have been published yet.
+The original validation benchmark remains fixed. Training data checkpoint
+`5bf989b` is on the same branch.
+
+## Training and comparison complete
+
+The first attempt with batches of 16 reached 200 steps. The next worker
+exceeded the 512 MiB limit. Preserve `model/000` locally as incomplete.
+No predictions were evaluated from it. A new run from seed 1252 used eight
+crops per batch and the single-tensor AdamW implementation. Keep all 26
+checkpoints and the final `model-b8/025/weights.pt` under the local root.
+The model completed four passes, 10,068 updates and all label-count checks.
+Replaying the command verified the crop hashes and checkpoint chain.
+Training peak RSS was 419.44 MiB. Inference peaked at 495.16 MiB.
+
+The [comparison](../Reviews/CloudSegmentationV1/README.md) covers the same
+535 patches as the V1 benchmark. Binary F1 rose from 0.8122 to 0.8373.
+Mean absolute cover error fell from 11.55 to 9.64 percentage points.
+Four-class mean IoU was 0.5593. Shadow recall was only 45.64%.
+Keep `validation/`, `examples/` and `checks/` locally. The offline replay
+verified all output hashes. A separate guarded check re-read the rasters,
+compared support and rebuilt the confusion counts. All 431 tests passed
+with zero skips. The fixed examples and per-patch counts are in Git.
+
+No test imagery, Ukrainian site assessment, forest inference or production
+policy change was part of this experiment. For future work investigate
+missed thin cloud and shadow on separate development locations. Preserve
+the present comparison and keep the final test split unseen.
