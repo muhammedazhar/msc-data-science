@@ -29,3 +29,7 @@
 - Run `Solutions/benchmark_cloudsen12.py` offline with the existing detector
   and its 0.4 threshold. Report this as cloud classification only. Keep
   unknown pixels, shadows and buffers distinct and never overwrite a run.
+- For four-class CloudSEN12+ training read `Docs/Guides/CloudSegmentation.md`.
+  Keep `Datasets/CloudSEN12/segmentation-v1` local. Preserve the separated
+  roster, the V1 comparison and all test pixels. Never stage imagery, crop
+  caches, weights or predicted rasters. Use the same guarded CPU limits.
