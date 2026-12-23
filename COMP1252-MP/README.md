@@ -30,6 +30,8 @@ training views and class weights target thin cloud and shadow. See the
 The [Ukrainian cloud comparison](Docs/Reviews/UkraineCloudsV1/README.md)
 shows how the three detectors screen site-09 and 13 other forest locations.
 See the [offline guide](Docs/Guides/UkraineClouds.md) for commands and grid alignment.
+The [cloud annotation pilot](Docs/Guides/CloudReview.md) has 64 new
+observations at 16 locations and a separate set of private predictions.
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

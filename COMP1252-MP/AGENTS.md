@@ -54,3 +54,8 @@
   fixed. Retain local inputs and predictions under
   `Datasets/CloudSEN12/segmentation-v2/ukraine-v1/`.
   Treat agreement as descriptive only. Preserve V40 and the forest test split.
+- For the 64-observation cloud annotation pilot follow `Docs/Guides/CloudReview.md`.
+  Use `Solutions/prepare_cloud_review.py` then `Solutions/predict_cloud_review.py`.
+  Keep `segmentation-v2/ua-annotations-v1/` local. Do not expose predictions
+  during annotation or use these labels for tuning. Retain the separate
+  sensor-quality preflight and avoid all forest evaluation footprints.

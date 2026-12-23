@@ -1,0 +1,41 @@
+{
+  "config": {
+    "selection": "0d0941193841e2d16e6c13f936d3763aaaf5d2b1987aff9065a3533325375519",
+    "inputs": "1de3fe306d95bec560093a8cdc842cb69a122aa5b99a94e4c5486be54d134d31",
+    "implementation": "e8ee721553146bc334f9fd9ead7fdba27ce6376b0cb3f734d28ebf8028338ac6",
+    "models": {
+      "baseline": {
+        "policy_id": "fe2472ec030f466bebbb9dc2cb033ed6175de489bcf022f650081dd8e9347560",
+        "model_sha256": "0f92b6822cc0ad42982f55bab9b1688329e119451ad9a9e0a56384b9f37bc61d",
+        "s2cloudless": "1.7.3",
+        "lightgbm": "4.5.0",
+        "bands": [
+          "B01",
+          "B02",
+          "B04",
+          "B05",
+          "B08",
+          "B8A",
+          "B09",
+          "B10",
+          "B11",
+          "B12"
+        ],
+        "threshold": 0.4,
+        "benchmark_sha256": "da16c99ebcea2aa988d61af9e7aebba2717be6348e1ca45c6e4d421994861133",
+        "downloader_sha256": "e7544eecbc1e497d45fb9e3515dba54553d59b459ae345667c778dce11edc31f"
+      },
+      "v1": {
+        "weights_sha256": "eb59a8d13e8f611395860fe10038cfe820461cd08e5937c81f2294063240b32f",
+        "implementation": "83e8c076286c66c0aef8e241057a0b006f36ef3ff6bf830b8c58236329fa28ef",
+        "training_code": "d4c16af2d905e3376e4c6bc25f5f377d0ca9e8b5ae7327f626d6457c7f82070f"
+      },
+      "v2": {
+        "weights_sha256": "d9de7681b9f684eee14874c9449cfee6d9ea1406315d5e29d7014270df7b9fa6",
+        "implementation": "e10b6c13b1a4b77de3bd2d0d9a6a05374d800ea18f90a83b93b610699fc394bb",
+        "training_code": "eb511ac4bb9edef6d03f476ab6c187664e1e85b3aa0e9cdb08d9e85de2933f59"
+      }
+    }
+  },
+  "predictions": "bcb57521ff3fbc028cd70d55eeb255d2566a91ca58910605c05849a5dc1dc832"
+}
