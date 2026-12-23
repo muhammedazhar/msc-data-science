@@ -1,0 +1,451 @@
+{
+  "results": {
+    "v2": {
+      "order": [
+        "clear",
+        "thick",
+        "thin",
+        "shadow"
+      ],
+      "actual_rows_predicted_columns": [
+        [
+          66229355,
+          795406,
+          3941462,
+          2640177
+        ],
+        [
+          2138914,
+          29741945,
+          3356327,
+          1846400
+        ],
+        [
+          2773904,
+          1713313,
+          10071448,
+          370597
+        ],
+        [
+          2517319,
+          714664,
+          1087951,
+          7979602
+        ]
+      ],
+      "accuracy": 0.826735464837045,
+      "macro_f1": 0.746715260778823,
+      "mean_iou": 0.613059356648152,
+      "classes": {
+        "clear": {
+          "pixels": 73606400,
+          "predicted": 73659492,
+          "precision": 0.8991285875281355,
+          "recall": 0.8997771253586645,
+          "f1": 0.8994527395386299,
+          "iou": 0.8172777052405386
+        },
+        "thick": {
+          "pixels": 37083586,
+          "predicted": 32965328,
+          "precision": 0.9022189920270169,
+          "recall": 0.8020245129475881,
+          "f1": 0.8491764768829964,
+          "iou": 0.7378859224071153
+        },
+        "thin": {
+          "pixels": 14929262,
+          "predicted": 18457188,
+          "precision": 0.5456653527070321,
+          "recall": 0.6746112433421022,
+          "f1": 0.6033254808462715,
+          "iou": 0.4319728559319875
+        },
+        "shadow": {
+          "pixels": 12299536,
+          "predicted": 12836776,
+          "precision": 0.6216204131006103,
+          "recall": 0.6487726041047402,
+          "f1": 0.634906345847394,
+          "iou": 0.46510094301296695
+        }
+      }
+    },
+    "v1": {
+      "order": [
+        "clear",
+        "thick",
+        "thin",
+        "shadow"
+      ],
+      "actual_rows_predicted_columns": [
+        [
+          68077481,
+          1034519,
+          3253510,
+          1240890
+        ],
+        [
+          4289918,
+          27441630,
+          4236537,
+          1115501
+        ],
+        [
+          4456462,
+          1022856,
+          9219483,
+          230461
+        ],
+        [
+          4779675,
+          923483,
+          983482,
+          5612896
+        ]
+      ],
+      "accuracy": 0.8001193659016019,
+      "macro_f1": 0.7007720345803082,
+      "mean_iou": 0.5593111011069488,
+      "classes": {
+        "clear": {
+          "pixels": 73606400,
+          "predicted": 81603536,
+          "precision": 0.8342467047016198,
+          "recall": 0.9248853496435092,
+          "f1": 0.8772309654196365,
+          "iou": 0.7813102591910213
+        },
+        "thick": {
+          "pixels": 37083586,
+          "predicted": 30422488,
+          "precision": 0.9020179414648796,
+          "recall": 0.739993969299517,
+          "f1": 0.8130121742822727,
+          "iou": 0.684937247600391
+        },
+        "thin": {
+          "pixels": 14929262,
+          "predicted": 17693012,
+          "precision": 0.5210804695096573,
+          "recall": 0.617544457321467,
+          "f1": 0.5652262622771178,
+          "iou": 0.3939480124400547
+        },
+        "shadow": {
+          "pixels": 12299536,
+          "predicted": 8199748,
+          "precision": 0.6845205486802766,
+          "recall": 0.45635022329297625,
+          "f1": 0.5476187363422059,
+          "iou": 0.37704888519632834
+        }
+      }
+    },
+    "native_control": {
+      "four_class": {
+        "order": [
+          "clear",
+          "thick",
+          "thin",
+          "shadow"
+        ],
+        "actual_rows_predicted_columns": [
+          [
+            66657704,
+            793082,
+            3900495,
+            2255119
+          ],
+          [
+            2239682,
+            29310609,
+            3858613,
+            1674682
+          ],
+          [
+            3133781,
+            1485620,
+            9960053,
+            349808
+          ],
+          [
+            3140549,
+            805709,
+            1246431,
+            7106847
+          ]
+        ],
+        "accuracy": 0.8195780858972771,
+        "macro_f1": 0.7318976802381328,
+        "mean_iou": 0.5965504903600988,
+        "classes": {
+          "clear": {
+            "pixels": 73606400,
+            "predicted": 75171716,
+            "precision": 0.8867391559878718,
+            "recall": 0.9055965785583863,
+            "f1": 0.8960686664428524,
+            "iou": 0.8117068871987637
+          },
+          "thick": {
+            "pixels": 37083586,
+            "predicted": 32395020,
+            "precision": 0.9047874951149899,
+            "recall": 0.7903930596140297,
+            "f1": 0.8437304858995012,
+            "iou": 0.7297005374701656
+          },
+          "thin": {
+            "pixels": 14929262,
+            "predicted": 18965592,
+            "precision": 0.5251643608066651,
+            "recall": 0.6671497224712112,
+            "f1": 0.5877029592751749,
+            "iou": 0.4161326847881459
+          },
+          "shadow": {
+            "pixels": 12299536,
+            "predicted": 11386456,
+            "precision": 0.6241491645864174,
+            "recall": 0.5778142362443591,
+            "f1": 0.6000886093350027,
+            "iou": 0.42866185198332
+          }
+        }
+      },
+      "binary": {
+        "patches": 535,
+        "locations": 107,
+        "patches_without_scores": 0,
+        "scored_pixels": 137918784,
+        "unlabelled_pixels": 0,
+        "invalid_labelled_pixels": 2328256,
+        "tp": 44614895,
+        "fp": 6745717,
+        "fn": 7397953,
+        "tn": 79160219,
+        "precision": 0.8686597231356978,
+        "recall": 0.8577668156144805,
+        "f1": 0.8631789049142787,
+        "iou": 0.7592917730376839,
+        "accuracy": 0.8974492843556393,
+        "cloud_cover_mae_pp": 7.9670452590358,
+        "cloud_cover_bias_pp": -0.4786444539285769,
+        "classes": {
+          "clear": {
+            "pixels": 73606400,
+            "flagged": 4693577,
+            "flagged_fraction": 0.06376588177115033
+          },
+          "thick": {
+            "pixels": 37083586,
+            "flagged": 33169222,
+            "flagged_fraction": 0.8944448360522631
+          },
+          "thin": {
+            "pixels": 14929262,
+            "flagged": 11445673,
+            "flagged_fraction": 0.7666603345831831
+          },
+          "shadow": {
+            "pixels": 12299536,
+            "flagged": 2052140,
+            "flagged_fraction": 0.16684694447010034
+          }
+        }
+      }
+    },
+    "binary": {
+      "v2": {
+        "patches": 535,
+        "locations": 107,
+        "patches_without_scores": 0,
+        "scored_pixels": 137918784,
+        "unlabelled_pixels": 0,
+        "invalid_labelled_pixels": 2328256,
+        "tp": 44883033,
+        "fp": 6539483,
+        "fn": 7129815,
+        "tn": 79366453,
+        "precision": 0.8728284123631757,
+        "recall": 0.8629220418770378,
+        "f1": 0.8678469580287841,
+        "iou": 0.7665456222400437,
+        "accuracy": 0.9008887868384918,
+        "cloud_cover_mae_pp": 8.025148782932254,
+        "cloud_cover_bias_pp": -0.43403087895995807,
+        "classes": {
+          "clear": {
+            "pixels": 73606400,
+            "flagged": 4736868,
+            "flagged_fraction": 0.06435402356316842
+          },
+          "thick": {
+            "pixels": 37083586,
+            "flagged": 33098272,
+            "flagged_fraction": 0.892531590661162
+          },
+          "thin": {
+            "pixels": 14929262,
+            "flagged": 11784761,
+            "flagged_fraction": 0.789373312625902
+          },
+          "shadow": {
+            "pixels": 12299536,
+            "flagged": 1802615,
+            "flagged_fraction": 0.1465595937928065
+          }
+        }
+      },
+      "v1": {
+        "patches": 535,
+        "locations": 107,
+        "patches_without_scores": 0,
+        "scored_pixels": 137918784,
+        "unlabelled_pixels": 0,
+        "invalid_labelled_pixels": 2328256,
+        "tp": 41920506,
+        "fp": 6194994,
+        "fn": 10092342,
+        "tn": 79710942,
+        "precision": 0.871247435857468,
+        "recall": 0.8059644417087102,
+        "f1": 0.8373354167393234,
+        "iou": 0.7201865686757465,
+        "accuracy": 0.881906325392196,
+        "cloud_cover_mae_pp": 9.635653030928612,
+        "cloud_cover_bias_pp": -2.829098311906033,
+        "classes": {
+          "clear": {
+            "pixels": 73606400,
+            "flagged": 4288029,
+            "flagged_fraction": 0.05825619783062343
+          },
+          "thick": {
+            "pixels": 37083586,
+            "flagged": 31678167,
+            "flagged_fraction": 0.8542368852893568
+          },
+          "thin": {
+            "pixels": 14929262,
+            "flagged": 10242339,
+            "flagged_fraction": 0.6860579578548491
+          },
+          "shadow": {
+            "pixels": 12299536,
+            "flagged": 1906965,
+            "flagged_fraction": 0.15504365367929326
+          }
+        }
+      },
+      "s2cloudless": {
+        "patches": 535,
+        "locations": 107,
+        "patches_without_scores": 0,
+        "scored_pixels": 137918784,
+        "unlabelled_pixels": 0,
+        "invalid_labelled_pixels": 2328256,
+        "tp": 40648113,
+        "fp": 7429347,
+        "fn": 11364735,
+        "tn": 78476589,
+        "precision": 0.8454713081764302,
+        "recall": 0.781501389810456,
+        "f1": 0.81222875245823,
+        "iou": 0.6838259085149867,
+        "accuracy": 0.863730802614965,
+        "cloud_cover_mae_pp": 11.55143492987692,
+        "cloud_cover_bias_pp": -2.857868643892249,
+        "classes": {
+          "clear": {
+            "pixels": 73606400,
+            "flagged": 4867812,
+            "flagged_fraction": 0.06613299930440832
+          },
+          "thick": {
+            "pixels": 37083586,
+            "flagged": 30751370,
+            "flagged_fraction": 0.8292447769209806
+          },
+          "thin": {
+            "pixels": 14929262,
+            "flagged": 9896743,
+            "flagged_fraction": 0.66290905739346
+          },
+          "shadow": {
+            "pixels": 12299536,
+            "flagged": 2561535,
+            "flagged_fraction": 0.20826273446412938
+          }
+        }
+      }
+    },
+    "v2_minus_v1_95pct": {
+      "thin": {
+        "precision": [
+          -0.00043963733174344195,
+          0.050078649833772235
+        ],
+        "recall": [
+          0.011584054231753788,
+          0.10315305797007404
+        ],
+        "f1": [
+          0.008724432807417887,
+          0.06909986266855486
+        ]
+      },
+      "shadow": {
+        "precision": [
+          -0.08878831887938876,
+          -0.038738705304375516
+        ],
+        "recall": [
+          0.1649366139797193,
+          0.22299516434520672
+        ],
+        "f1": [
+          0.06234038380844338,
+          0.11311369280482102
+        ]
+      }
+    },
+    "paired_vs_v1": {
+      "regions_lower_cover_mae": 69,
+      "regions_same_cover_mae": 0,
+      "regions_higher_cover_mae": 38,
+      "draws": 5000,
+      "seed": 1252,
+      "f1_delta_95pct": [
+        0.021605825119941253,
+        0.04074683812634652
+      ],
+      "mae_pp_delta_95pct": [
+        -2.36155648019054,
+        -0.8927548231889549
+      ]
+    },
+    "paired_vs_s2cloudless": {
+      "regions_lower_cover_mae": 79,
+      "regions_same_cover_mae": 0,
+      "regions_higher_cover_mae": 28,
+      "draws": 5000,
+      "seed": 1252,
+      "f1_delta_95pct": [
+        0.04217317693116289,
+        0.07019279455790668
+      ],
+      "mae_pp_delta_95pct": [
+        -4.673164356912324,
+        -2.4207327467123045
+      ]
+    }
+  },
+  "weights_sha256": "d9de7681b9f684eee14874c9449cfee6d9ea1406315d5e29d7014270df7b9fa6",
+  "v1_patches_sha256": "672ca216f9db78ba3bf4729a20fe836f07ee34497d10078023e9ce49297a16d7",
+  "baseline_patches_sha256": "8e7d7fd7499ea56de332e44baf446fd75c7089d3121b8a177b123d338ddf04bf",
+  "implementation": "e10b6c13b1a4b77de3bd2d0d9a6a05374d800ea18f90a83b93b610699fc394bb",
+  "training_code": "eb511ac4bb9edef6d03f476ab6c187664e1e85b3aa0e9cdb08d9e85de2933f59",
+  "patches_sha256": "169927b3784c931cabaec19b6cad309de6b32c11e9f74c46bd07c1fc916e2216"
+}

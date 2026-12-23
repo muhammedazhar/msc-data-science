@@ -1,0 +1,118 @@
+{
+  "examples": [
+    {
+      "patch": "ROI_00009__20190528T180921_20190528T182048_T12SWH",
+      "Expert labels": {
+        "cloud": 0.648261671523343,
+        "shadow": 0.10084320168640337
+      },
+      "s2cloudless": {
+        "cloud": 0.8253766507533015,
+        "shadow": null
+      },
+      "Original CNN": {
+        "cloud": 0.6758788517577036,
+        "shadow": 0.040191580383160765
+      },
+      "Retrained CNN": {
+        "cloud": 0.8411246822493645,
+        "shadow": 0.07444664889329779
+      }
+    },
+    {
+      "patch": "ROI_03846__20200707T082611_20200707T085335_T34JCN",
+      "Expert labels": {
+        "cloud": 0.30870636741273483,
+        "shadow": 0.6912936325872652
+      },
+      "s2cloudless": {
+        "cloud": 0.906255812511625,
+        "shadow": null
+      },
+      "Original CNN": {
+        "cloud": 0.23451546903093806,
+        "shadow": 0.0
+      },
+      "Retrained CNN": {
+        "cloud": 0.9376898753797508,
+        "shadow": 0.03140306280612561
+      }
+    },
+    {
+      "patch": "ROI_07047__20190620T081611_20190620T084053_T34JEL",
+      "Expert labels": {
+        "cloud": 1.0,
+        "shadow": 0.0
+      },
+      "s2cloudless": {
+        "cloud": 0.03020956041912084,
+        "shadow": null
+      },
+      "Original CNN": {
+        "cloud": 0.04273358546717093,
+        "shadow": 0.0
+      },
+      "Retrained CNN": {
+        "cloud": 0.2643065286130572,
+        "shadow": 0.0
+      }
+    },
+    {
+      "patch": "ROI_00626__20200414T161829_20200414T162812_T16QCH",
+      "Expert labels": {
+        "cloud": 0.7875333250666501,
+        "shadow": 0.0
+      },
+      "s2cloudless": {
+        "cloud": 0.0,
+        "shadow": null
+      },
+      "Original CNN": {
+        "cloud": 0.0,
+        "shadow": 0.0
+      },
+      "Retrained CNN": {
+        "cloud": 0.0,
+        "shadow": 0.0
+      }
+    },
+    {
+      "patch": "ROI_00225__20190326T025541_20190326T030415_T50SLC",
+      "Expert labels": {
+        "cloud": 0.11693223386446773,
+        "shadow": 0.0
+      },
+      "s2cloudless": {
+        "cloud": 0.9595914191828384,
+        "shadow": null
+      },
+      "Original CNN": {
+        "cloud": 0.3260586521173042,
+        "shadow": 0.0
+      },
+      "Retrained CNN": {
+        "cloud": 0.7893545787091574,
+        "shadow": 0.00038750077500155
+      }
+    }
+  ],
+  "implementation": "9547f4ca62c6ccbba564fca6f949db3fefa96289a99e0372258578d8bf7490bd",
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 332.3,
+    "worker_high_water_rss_mib": 347.27,
+    "minimum_available_gib_sampled": 5.31,
+    "elapsed_seconds": 9.62,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 120,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

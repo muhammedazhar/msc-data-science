@@ -1,0 +1,11 @@
+{
+  "resources": {
+    "workers_completed": 11,
+    "elapsed_seconds_sum": 98.33,
+    "longest_seconds": 9.32,
+    "max_high_water_mib": 453.11,
+    "minimum_available_gib": 4.69
+  },
+  "masks_sha256": "2e028f6788dfcdff5c5d4ed41ab16e32c4a89da6a22a661207105ad9696bbec7",
+  "predicted_masks": 535
+}

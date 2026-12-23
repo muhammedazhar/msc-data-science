@@ -26,5 +26,22 @@ fixed before scoring. All 13 relevant guarded tests passed. A synthetic
 256 × 256 decision grid gave identical class probabilities with and without
 tiling at all three scales for the final checkpoint.
 
-The full validation run and independent mask audit are pending at this
-checkpoint. Keep V1, s2cloudless and the held-out test split unchanged.
+## Validation complete
+
+Training checkpoint `bbb7448` preceded evaluation. The
+[three-model report](../Reviews/CloudSegmentationV2/README.md) covers
+535 validation patches at 107 locations. V2 thin-cloud F1 reached 60.33%
+and shadow F1 63.49%. Shadow recall rose to 64.88% while precision fell
+to 62.16%. Cloud F1 reached 86.78% against 83.73% for V1 and 81.22%
+for s2cloudless. No thresholds were selected from this comparison.
+
+Keep the `validation/`, `examples/` and `checks/` directories locally.
+All 11 evaluation batches completed and replayed. Peak inference RSS
+was 453.11 MiB. An independent read of the source pixels, labels and both
+versions of the prediction masks matched all confusion counts and grid
+exclusions. All 438 project tests passed with no skips. Use a fresh output
+path for new work. V1, s2cloudless and the test split are unchanged.
+
+The next question for a separate development study is whether the gain in
+shadow recall warrants excluding more genuinely clear pixels in forest
+scenes. Preserve the production screen and site-09 decision.

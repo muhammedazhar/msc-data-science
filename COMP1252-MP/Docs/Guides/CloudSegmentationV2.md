@@ -87,3 +87,20 @@ times, keeping all five dates and both predictions together. The seed is
 1252, as in the first benchmark. These intervals describe sensitivity to
 which locations enter the comparison. They do not cover variation between
 training runs. The training and inference changes are evaluated together.
+
+## Inspect the results
+
+The [three-model report](../Reviews/CloudSegmentationV2/README.md) contains
+metrics, counts and a visual comparison. Rebuild the five examples from
+the local images and masks with the first command. The second command
+checks the saved metrics from counts alone, without downloading imagery.
+Run both from `COMP1252-MP` using fresh output directories.
+
+```bash
+python -B Solutions/plot_cloudseg_v2.py --output Datasets/CloudSEN12/segmentation-v2/review-examples
+python -B Solutions/run_pilot_checks.py --mode tests --pattern 'test_cloudseg_v2.py' --output Datasets/CloudSEN12/segmentation-v2/checks/review
+```
+
+The example set contains the original four cases and the patch with the
+highest human-labelled shadow fraction. The script checks the two CNN mask
+hashes and reproduces the binary reference counts for each displayed image.

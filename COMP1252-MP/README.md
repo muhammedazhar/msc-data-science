@@ -24,7 +24,9 @@ The [four-class segmentation guide](Docs/Guides/CloudSegmentation.md) covers
 the dense training split, location checks, training and comparison with the
 existing cloud detector. See the [segmentation results](Docs/Reviews/CloudSegmentationV1/README.md).
 The [V2 guide](Docs/Guides/CloudSegmentationV2.md) explains how wider
-training views and class weights target thin cloud and shadow.
+training views and class weights target thin cloud and shadow. See the
+[three-model benchmark](Docs/Reviews/CloudSegmentationV2/README.md) and
+[fine-tuning record](Docs/Reviews/CloudSegmentationV2/training.json).
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.
@@ -178,6 +180,3 @@ source previews and verify without re-downloading them.
 From `COMP1252-MP` replay the supplementary site-09 map metadata offline
 with `python Solutions/check_dated_references.py --mode verify --source Docs/Reviews/ValidationSite09V40/later_retry --output Datasets/ValidationPilot/new-release-replay`.
 The one-off transport retry is complete. Retain both archives.
-
-The V2 [fine-tuning record](Docs/Reviews/CloudSegmentationV2/training.json)
-identifies the V1 starting weights, training views and final checkpoint.

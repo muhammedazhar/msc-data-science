@@ -44,3 +44,6 @@
 - V2 fine-tunes the published V1 checkpoint with `Solutions/train_cloudseg_v2.py`.
   Run `Solutions/benchmark_cloudseg_v2.py` only on the last V2 checkpoint.
   Retain the control counts alongside the combined predictions.
+- V2 results are in `Docs/Reviews/CloudSegmentationV2/`. For the five fixed
+  comparisons run `Solutions/plot_cloudseg_v2.py` with a fresh output path.
+  Report shadow precision alongside recall. Keep test imagery untouched.

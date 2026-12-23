@@ -1,5 +1,6 @@
 """Offline checks of loss, reconstruction and grouped comparisons."""
 
+import csv
 from pathlib import Path
 import sys
 import unittest
@@ -13,6 +14,21 @@ from benchmark_cloudseg_v2 import fit
 
 
 class FineTuningTests(unittest.TestCase):
+    def test_published_three_way_comparison(self):
+        folder = bench.views.V1.parent / "CloudSegmentationV2"
+        report = bench.data.json_read(folder / "metadata.json")
+        training = bench.data.json_read(folder / "training.json")
+        source, refs, prior = bench.reference()
+        self.assertEqual(report["weights_sha256"], training["weights_sha256"])
+        self.assertEqual(report["training_code"], training["config"]["implementation"])
+        self.assertEqual(report["baseline_patches_sha256"], source["patches_sha256"])
+        self.assertEqual(report["v1_patches_sha256"], bench.data.digest(bench.views.V1 / "patches.csv"))
+        self.assertEqual(report["patches_sha256"], bench.data.digest(folder / "patches.csv"))
+        with (folder / "patches.csv").open(newline="") as stream:
+            records = [{k: v if k in ("patch", "roi") else int(v) for k, v in row.items()}
+                       for row in csv.DictReader(stream)]
+        self.assertEqual(bench.compare(records, refs, prior), report["results"])
+
     def test_vote_loss_excludes_invalid_and_handles_absent_classes(self):
         scores = torch.zeros(1, 4, 1, 2, requires_grad=True)
         votes = torch.zeros_like(scores)
