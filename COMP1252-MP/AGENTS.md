@@ -59,3 +59,11 @@
   Keep `segmentation-v2/ua-annotations-v1/` local. Do not expose predictions
   during annotation or use these labels for tuning. Retain the separate
   sensor-quality preflight and avoid all forest evaluation footprints.
+- Start the local workspace from `COMP1252-MP` with
+  `python -B Solutions/cloud_review_app.py --open`. Keep
+  `annotations.sqlite3`, masks, exports and private predictions local.
+  Never add test strokes to the real set, mark images reviewed for the
+  user or trigger the irreversible lock without their explicit request.
+  Only score locked human labels with `Solutions/score_cloud_review.py`.
+  Use disposable fixtures for software checks. Keep uncertain pixels
+  separate from unlabelled ones and report the scored denominator.

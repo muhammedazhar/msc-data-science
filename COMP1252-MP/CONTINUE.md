@@ -5,8 +5,9 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-See the [cloud annotation handoff](Docs/Handoffs/2026-12-23-cloud-review.md)
-for the new 64-observation packet and current progress.
+The [Cloud Review app](Docs/Guides/CloudReview.md) is ready for manual
+annotation. Start with the [latest handoff](Docs/Handoffs/2026-12-23-cloud-review.md)
+for verification and the label lock. Human review and scoring are pending.
 
 Completed the [Ukrainian cloud comparison](Docs/Reviews/UkraineCloudsV1/README.md).
 Read the [latest handoff](Docs/Handoffs/2026-12-23-ukraine-clouds.md)

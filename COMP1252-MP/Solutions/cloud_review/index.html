@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en-GB">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <link rel="icon" href="/icon.svg" />
+        <title>Cloud Review · Sentinel-2</title>
+        <link rel="stylesheet" href="/style.css" />
+        <script src="/app.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div class="brand">
+                <svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true">
+                    <path fill="#b9ed84" d="M17 1 33 10 17 19 1 10Z" />
+                    <path fill="#86cf85" d="m1 16 4-2.2 12 6.8 12-6.8 4 2.2-16 9Z" />
+                    <path fill="#509981" d="m1 22 4-2.2 12 6.8 12-6.8 4 2.2-16 9Z" /></svg
+                >Cloud Review
+            </div>
+            <nav>
+                <button id="annotate" class="active" data-icon="pen">Annotate</button
+                ><button id="benchmark" data-icon="chart">Benchmark</button>
+            </nav>
+            <div class="grow"></div>
+            <span id="saved" role="status">Connecting…</span>
+            <button
+                id="help"
+                class="icon"
+                title="Annotation guide (?)"
+                aria-label="Annotation guide"
+                data-icon="help"
+            ></button>
+            <button id="export" data-icon="download" class="outlined">
+                Export<span class="wide"> labels</span>
+            </button>
+        </header>
+        <main id="workspace">
+            <aside id="queue">
+                <div class="summary">
+                    <div class="row">
+                        <h2>Observations</h2>
+                        <span id="count" class="number"></span>
+                    </div>
+                    <div class="progress"><i id="overall"></i></div>
+                    <div class="row muted">
+                        <span>Ukraine · Sentinel-2</span><span id="overallPct"></span>
+                    </div>
+                    <label class="field" data-icon="filter"
+                        ><select id="filter" aria-label="Filter observations">
+                            <option value="all">All observations</option>
+                            <option value="todo">Not started</option>
+                            <option value="draft">In progress</option>
+                            <option value="done">Reviewed</option>
+                        </select></label
+                    >
+                </div>
+                <div id="list"></div>
+            </aside>
+            <section id="editor">
+                <div class="sceneHead">
+                    <button
+                        class="icon narrow"
+                        data-icon="list"
+                        id="showList"
+                        title="Observation queue"
+                    ></button>
+                    <div class="dateBlock">
+                        <h1 id="date">Loading images…</h1>
+                        <span id="place" class="muted"></span>
+                    </div>
+                    <div class="grow"></div>
+                    <label class="field" data-icon="layers"
+                        ><select id="mode" aria-label="Spectral view">
+                            <option value="rgb">True colour</option>
+                            <option value="nir">Near infrared</option>
+                            <option value="swir">Shortwave IR</option>
+                        </select></label
+                    >
+                    <button
+                        id="compare"
+                        data-icon="split"
+                        class="outlined"
+                        title="Compare dates side by side"
+                    >
+                        Compare
+                    </button>
+                    <button
+                        id="adjust"
+                        data-icon="sliders"
+                        class="outlined icon"
+                        title="Display adjustments"
+                        aria-label="Display adjustments"
+                    ></button>
+                    <div id="settings" class="float" hidden>
+                        <div class="row">
+                            <h3>Image display</h3>
+                            <button id="reset" class="link">Reset</button>
+                        </div>
+                        <label for="brightness" class="row"
+                            >Brightness <output id="exposure"></output
+                        ></label>
+                        <input type="range" id="brightness" min="40" max="260" value="154" />
+                        <label class="row" for="contrast"
+                            >Contrast <output id="contrastText"></output
+                        ></label>
+                        <input type="range" id="contrast" min="40" max="220" value="114" />
+                        <p class="muted">Applies to both views. Labels are unaffected.</p>
+                    </div>
+                </div>
+                <div id="stage">
+                    <div id="tools" class="float" role="toolbar" aria-label="Drawing tools">
+                        <button
+                            data-tool="brush"
+                            class="icon active"
+                            data-icon="brush"
+                            title="Brush (B)"
+                        ></button>
+                        <button data-tool="poly" class="icon" data-icon="poly" title="Polygon (P)"></button>
+                        <button
+                            data-tool="fill"
+                            class="icon"
+                            data-icon="bucket"
+                            title="Fill connected area (F)"
+                        ></button>
+                        <button
+                            data-tool="erase"
+                            class="icon"
+                            data-icon="erase"
+                            title="Eraser (E)"
+                        ></button>
+                        <button data-tool="pan" class="icon" data-icon="hand" title="Pan (H)"></button>
+                        <b></b
+                        ><button id="undo" class="icon" data-icon="undo" title="Undo (⌘/Ctrl Z)"></button>
+                        <button
+                            id="redo"
+                            class="icon"
+                            data-icon="redo"
+                            title="Redo (⌘/Ctrl Shift Z)"
+                        ></button>
+                        <b></b
+                        ><button
+                            id="eye"
+                            class="icon"
+                            data-icon="eye"
+                            title="Show or hide labels (V)"
+                        ></button>
+                    </div>
+                    <div id="panes">
+                        <div class="pane" id="primary">
+                            <div id="liveTag" class="tag" hidden></div>
+                            <div class="sheet" id="sheet">
+                                <img alt="Active satellite observation" id="photo" draggable="false" />
+                                <canvas width="256" height="256" id="mask"></canvas
+                                ><canvas width="256" height="256" id="outline"></canvas>
+                            </div>
+                            <i id="cursor"></i>
+                        </div>
+                        <div class="pane" id="reference" hidden>
+                            <label class="tag"
+                                ><select id="other" aria-label="Reference date"></select
+                            ></label>
+                            <span class="tag" id="binaryKey" hidden>White = cloud</span>
+                            <div class="sheet" id="refSheet">
+                                <img alt="Read-only comparison" id="refPhoto" draggable="false" /><canvas
+                                    id="refMask"
+                                    width="256"
+                                    height="256"
+                                ></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="north">
+                        <span>N</span
+                        ><svg viewBox="0 0 18 19" width="17" height="18">
+                            <path fill="currentColor" d="M9 0 1 18l8-4 8 4Z" />
+                            <path fill="#889697" d="M9 0v14l8 4Z" />
+                        </svg>
+                    </div>
+                    <span id="scale"></span>
+                    <div class="float" id="zoom">
+                        <button class="icon" data-icon="minus" id="out" title="Zoom out (−)"></button
+                        ><output id="level">100%</output>
+                        <button class="icon" data-icon="plus" id="in" title="Zoom in (+)"></button><b></b>
+                        <button class="icon" data-icon="fit" id="fit" title="Fit image (0)"></button>
+                    </div>
+                    <div id="polyHelp" class="float" hidden>
+                        <span>Click to add corners</span><button id="cancelPoly">Cancel</button
+                        ><button id="finish" class="link">Finish ↵</button>
+                    </div>
+                </div>
+                <footer>
+                    <span data-icon="crosshair" id="coords">256 × 256 px</span
+                    ><span class="wide">10 m / px</span>
+                    <div class="grow"></div>
+                    <span id="position"></span
+                    ><button class="icon" data-icon="left" id="prev" title="Previous observation"></button
+                    ><button class="icon" data-icon="right" id="next" title="Next observation"></button>
+                </footer>
+            </section>
+            <aside id="controls">
+                <div class="panel">
+                    <div class="row">
+                        <h2>Classes</h2>
+                        <span class="badge" id="blind" data-icon="lock">Blind review</span>
+                    </div>
+                    <div id="classes"></div>
+                    <button
+                        class="outlined full"
+                        id="remainder"
+                        data-icon="bucket"
+                        title="Apply the selected class to every unlabelled pixel"
+                    >
+                        Fill unlabelled
+                    </button>
+                </div>
+                <div class="panel sliders">
+                    <label for="size" class="row">Brush size <output id="sizeText"></output></label>
+                    <input type="range" id="size" min="1" max="80" value="12" />
+                    <label for="opacity" class="row">Label opacity <output id="alphaText"></output></label>
+                    <input type="range" id="opacity" min="0" max="100" value="50" />
+                    <button id="clear" data-icon="trash" class="link">Clear labels</button>
+                </div>
+                <div class="bottom">
+                    <div class="row">
+                        <h3 id="status">Labelled</h3>
+                        <strong id="percent">0%</strong>
+                    </div>
+                    <div class="progress" id="distribution"></div>
+                    <div class="muted" id="remaining"></div>
+                    <button id="review" class="primary full" disabled>Mark reviewed</button>
+                </div>
+            </aside>
+        </main>
+        <section id="report" hidden></section>
+        <dialog id="dialog">
+            <div id="copy"></div>
+            <div class="actions">
+                <button id="cancel" class="outlined">Cancel</button
+                ><button id="confirm" class="primary">OK</button>
+            </div>
+        </dialog>
+        <div id="notice" role="alert" hidden></div>
+    </body>
+</html>
