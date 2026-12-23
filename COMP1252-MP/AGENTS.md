@@ -37,3 +37,7 @@
   the partial 16-crop attempt separate. Compare only the final checkpoint
   with `Solutions/benchmark_cloudseg.py`. Keep shadow distinct from cloud.
   `Solutions/plot_cloudseg.py` uses the fixed comparison examples.
+- For thin cloud and shadow work use `Docs/Guides/CloudSegmentationV2.md`.
+  Preserve V1 and both training caches. Use `Datasets/CloudSEN12/segmentation-v2/`
+  for all new local results. Keep the evaluation roster, combination of
+  scales and native-only diagnostic fixed. Never tune on validation scores.

@@ -23,6 +23,8 @@ and show where the existing detector missed cloud or raised false alarms.
 The [four-class segmentation guide](Docs/Guides/CloudSegmentation.md) covers
 the dense training split, location checks, training and comparison with the
 existing cloud detector. See the [segmentation results](Docs/Reviews/CloudSegmentationV1/README.md).
+The [V2 guide](Docs/Guides/CloudSegmentationV2.md) explains how wider
+training views and class weights target thin cloud and shadow.
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

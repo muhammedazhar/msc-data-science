@@ -1,0 +1,28 @@
+{
+  "implementation": "50d8a42cf6ce9b634ff9428ed1e611731a1cabed21f1dccf5250f312222c4e05",
+  "original_samples_sha256": "b61cd46d989c7970aeff2d276c57fc7b65218bd50c5dd558b73a7cb59232d030",
+  "selection_sha256": "3ffd7c7fc7ba56be0b90e605aa4b0287078d9cfa9e7e25302b434f3ef741210f",
+  "source_files_sha256": "d3a8dbe737586cc38bcdc34c9e7f39416a412038b2ffff214504568c2801ff4d",
+  "original_views": 20131,
+  "images": 9014,
+  "images_without_context": 0,
+  "additional_views": 20194,
+  "context_sha256": "62f30651f4c70662dd036bc49830098f1e24bb9c67ea430ccc64cd3724ea6527",
+  "views_by_stride": {
+    "2": 10086,
+    "4": 10108
+  },
+  "context_label_counts": {
+    "clear": 102615398,
+    "thick": 47532736,
+    "thin": 18881376,
+    "shadow": 16259674
+  },
+  "resources": {
+    "workers_completed": 17,
+    "elapsed_seconds_sum": 204.52,
+    "longest_seconds": 18.02,
+    "max_high_water_mib": 281.33,
+    "minimum_available_gib": 3.92
+  }
+}

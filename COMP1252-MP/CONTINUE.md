@@ -5,6 +5,9 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
+For the thin-cloud and shadow experiment read the
+[V2 handoff](Docs/Handoffs/2026-12-23-cloud-context.md).
+
 Completed the [four-class cloud comparison](Docs/Reviews/CloudSegmentationV1/README.md).
 For the final model location and checks see the
 [segmentation handoff](Docs/Handoffs/2026-12-23-cloud-segmentation.md).
