@@ -1,0 +1,26 @@
+{
+  "weights": "d9de7681b9f684eee14874c9449cfee6d9ea1406315d5e29d7014270df7b9fa6",
+  "max_absolute_probability_difference": {
+    "1": 0.0,
+    "2": 0.0,
+    "4": 0.0
+  },
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 432.8,
+    "worker_high_water_rss_mib": 432.2,
+    "minimum_available_gib_sampled": 4.59,
+    "elapsed_seconds": 2.29,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 120,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

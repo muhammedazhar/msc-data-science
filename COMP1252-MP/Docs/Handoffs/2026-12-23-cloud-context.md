@@ -16,5 +16,15 @@ the crop hashes. Peak worker RSS was 281.33 MiB. The first six guarded checks
 included sampling alignment, vote masking and paired group checks. See
 [the preparation record](../Reviews/CloudSegmentationV2/views.json).
 
-Training is running at this checkpoint. The protocol records the intended
-training and evaluation. No new validation scores have been computed.
+## Fine-tuning complete
+
+Context checkpoint `e3adb26` fixed the protocol. The [new training record](../Reviews/CloudSegmentationV2/training.json)
+covers all four epochs of 40,325 views and 20,164 updates. All 26 checkpoints
+under `model/` replayed. The final model is `model/025/weights.pt`. Worker
+RSS reached 500.75 MiB. The native-only and combined inference decisions are
+fixed before scoring. All 13 relevant guarded tests passed. A synthetic
+256 × 256 decision grid gave identical class probabilities with and without
+tiling at all three scales for the final checkpoint.
+
+The full validation run and independent mask audit are pending at this
+checkpoint. Keep V1, s2cloudless and the held-out test split unchanged.

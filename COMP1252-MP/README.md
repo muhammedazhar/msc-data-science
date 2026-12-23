@@ -178,3 +178,6 @@ source previews and verify without re-downloading them.
 From `COMP1252-MP` replay the supplementary site-09 map metadata offline
 with `python Solutions/check_dated_references.py --mode verify --source Docs/Reviews/ValidationSite09V40/later_retry --output Datasets/ValidationPilot/new-release-replay`.
 The one-off transport retry is complete. Retain both archives.
+
+The V2 [fine-tuning record](Docs/Reviews/CloudSegmentationV2/training.json)
+identifies the V1 starting weights, training views and final checkpoint.

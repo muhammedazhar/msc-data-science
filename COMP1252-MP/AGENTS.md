@@ -41,3 +41,6 @@
   Preserve V1 and both training caches. Use `Datasets/CloudSEN12/segmentation-v2/`
   for all new local results. Keep the evaluation roster, combination of
   scales and native-only diagnostic fixed. Never tune on validation scores.
+- V2 fine-tunes the published V1 checkpoint with `Solutions/train_cloudseg_v2.py`.
+  Run `Solutions/benchmark_cloudseg_v2.py` only on the last V2 checkpoint.
+  Retain the control counts alongside the combined predictions.
