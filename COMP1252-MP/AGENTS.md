@@ -47,3 +47,10 @@
 - V2 results are in `Docs/Reviews/CloudSegmentationV2/`. For the five fixed
   comparisons run `Solutions/plot_cloudseg_v2.py` with a fresh output path.
   Report shadow precision alongside recall. Keep test imagery untouched.
+- For the Ukrainian cloud comparison follow `Docs/Guides/UkraineClouds.md`.
+  Run `prepare_ukraine_clouds.py`, `compare_ukraine_clouds.py`,
+  `audit_ukraine_clouds.py` and `plot_ukraine_clouds.py` in `Solutions/`
+  sequentially from the project root. Keep the reviewed roster and masks
+  fixed. Retain local inputs and predictions under
+  `Datasets/CloudSEN12/segmentation-v2/ukraine-v1/`.
+  Treat agreement as descriptive only. Preserve V40 and the forest test split.

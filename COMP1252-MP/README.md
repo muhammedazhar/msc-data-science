@@ -27,6 +27,9 @@ The [V2 guide](Docs/Guides/CloudSegmentationV2.md) explains how wider
 training views and class weights target thin cloud and shadow. See the
 [three-model benchmark](Docs/Reviews/CloudSegmentationV2/README.md) and
 [fine-tuning record](Docs/Reviews/CloudSegmentationV2/training.json).
+The [Ukrainian cloud comparison](Docs/Reviews/UkraineCloudsV1/README.md)
+shows how the three detectors screen site-09 and 13 other forest locations.
+See the [offline guide](Docs/Guides/UkraineClouds.md) for commands and grid alignment.
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

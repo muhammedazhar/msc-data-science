@@ -1,0 +1,31 @@
+{
+  "regions_checked": 201,
+  "crop_pixels_checked": 610304,
+  "reviewed_pair_pixels": 2791,
+  "s2_flagged_on_either_date": 0,
+  "s2_reviewed_flagged_on_either_date": 0,
+  "v1_flagged_on_either_date": 88,
+  "v1_reviewed_flagged_on_either_date": 0,
+  "v2_flagged_on_either_date": 112,
+  "v2_reviewed_flagged_on_either_date": 0,
+  "observations_sha256": "cf50d42fe07f9bc380cdfc1967c7d2f1dbd2ef2aea628ae993dc5a4ffc2d7342",
+  "implementation": "55d1cd29634085a2cd12962915724f9a548f4b77c88f946f6bfca09e2dca0480",
+  "resources": {
+    "logical_cpu_count": 10,
+    "machine_ram_gib": 16.0,
+    "worker_peak_rss_mib_sampled": 58.5,
+    "worker_high_water_rss_mib": 72.38,
+    "minimum_available_gib_sampled": 4.38,
+    "elapsed_seconds": 0.76,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 32,
+    "warp_memory_mib": 16,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}
