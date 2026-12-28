@@ -37,6 +37,10 @@ Open [Cloud Review](http://127.0.0.1:8765/) locally or double-click
 The [AI reference comparison](Docs/Handoffs/2026-12-28-ai-cloud-reference.md)
 measures agreement with separate AI annotations on the same images.
 Human review remains independent and pending.
+The [agreement dashboard](Docs/Guides/CloudReview.md#compare-human-and-ai-annotations)
+offers a synthetic demo now. Once the reviewer locks all 64 human labels,
+the [Mac launcher](Solutions/CloudAgreement.command) opens a separate
+offline report with linked masks and disagreement maps.
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

@@ -99,6 +99,69 @@ scores as performance against this reviewer's annotations on this pilot.
 Adjacent pixels and repeated views are correlated. Do not tune models on
 the review labels or use these results to validate forest loss.
 
+## Compare human and AI annotations
+
+The agreement dashboard compares two sets of annotations. It runs
+separately from Cloud Review and the three-model benchmark. During blind
+review, use the synthetic demo. From `COMP1252-MP` with the project
+environment active, run
+
+```bash
+python -B Solutions/compare_cloud_labels.py --demo --open
+```
+
+The demo generates eight fictional mask pairs without opening either
+real label set. One pair agrees exactly and another has no pixels with
+two definite labels. Its numbers are examples only.
+
+After all 64 observations have been reviewed and the reviewer has
+chosen to lock them, double-click [CloudAgreement.command](../../Solutions/CloudAgreement.command)
+on the Mac. Alternatively, from the same folder and environment run
+
+```bash
+python -B Solutions/compare_cloud_labels.py --open
+```
+
+The launcher checks the existing human database in read-only mode.
+Until the review is complete and locked, it prints progress and stops
+before reading the AI files. It cannot lock, save or mark anything
+reviewed. The comparison verifies the original roster and inputs, both
+label fingerprints and the shared 10 m grid. It needs the prepared
+human packet and the [frozen AI reference](../Handoffs/2026-12-28-ai-cloud-reference.md).
+It does not need model predictions or a running server.
+
+1. **Overview** pools counts from all observations or a selected location.
+   Read the confusion matrix by human row and AI column. Switch to
+   **Row %** to see where each human class went. Select a populated cell
+   or one of the frequent differences to inspect the affected observations.
+2. **Inspect masks** shows human labels, AI labels and highlights on
+   linked maps. Use the imagery selector for true colour, near infrared
+   or shortwave infrared. Adjust opacity to expose the underlying image.
+   Select a point to zoom, or move with the arrow keys and zoom with Enter.
+   The readout gives column and row from the upper left, starting at zero.
+3. Coral indicates the selected match or difference. Amber marks uncertainty.
+   Select **Uncertain on either side** to focus on excluded pixels. The
+   observation list can be ordered by count, disagreement rate or date.
+4. **Save data** downloads the complete CSV or JSON regardless of filters.
+   Each run already saves both files, a self-contained `index.html` and
+   verification metadata in a new subdirectory of
+   `Datasets/CloudSEN12/segmentation-v2/ua-agreement-v1/`.
+   Optionally pass `--output PATH` for a fresh directory outside the
+   source packets. Keep these files local. The real HTML includes both
+   sets of masks and the satellite previews.
+
+The denominator contains only pixels where both sides assigned a definite
+class. Coverage lists uncertainty on each side alone and on both sides.
+The four-class score measures exact matches. Cohen's kappa adjusts for
+agreement expected from the class frequencies. Binary agreement groups
+thick and thin cloud together and groups clear sky with shadow. Class
+precision and recall use human labels as the reference. The CSV repeats
+the group totals once per class. Avoid summing those repeated columns.
+The JSON includes the matrices, source fingerprints and all observations.
+Undefined rates appear as dashes in the dashboard, blanks in CSV and
+`null` in JSON. A repeated difference may indicate a labelling issue.
+Inspect the imagery before interpreting it as an error by either reviewer.
+
 ## Rebuild the local packet
 
 The prepared copy is under

@@ -5,6 +5,11 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
+The [human and AI agreement dashboard](Docs/Handoffs/2026-12-28-cloud-agreement.md)
+is ready. Use its synthetic demo during review. The human packet is
+unlocked at this checkpoint. Check progress without editing the database.
+The comparison needs the reviewer's completed, locked labels.
+
 The [AI cloud comparison](Docs/Handoffs/2026-12-28-ai-cloud-reference.md)
 is complete. Keep its reference and scores local and separate from human
 review. The [Cloud Review app](Docs/Guides/CloudReview.md) is ready for

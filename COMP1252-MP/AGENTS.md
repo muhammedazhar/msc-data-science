@@ -72,3 +72,8 @@
   Preserve its frozen labels and the original `ua-01-ai-drafts-v1/` packet.
   Keep AI masks, individual decisions and scores out of the human app.
   Use the separate local AI scorer for replays. Never tune on either set.
+- For [human and AI agreement](Docs/Guides/CloudReview.md#compare-human-and-ai-annotations)
+  use `Solutions/compare_cloud_labels.py --demo` during review. The real
+  comparison requires the completed human lock. Preserve its read-only
+  checks and the frozen AI receipt. Keep `segmentation-v2/ua-agreement-v1/`
+  and all exported reports local. Test only with disposable fixtures.
