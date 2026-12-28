@@ -34,6 +34,9 @@ Open [Cloud Review](http://127.0.0.1:8765/) locally or double-click
 [the Mac launcher](Solutions/CloudReview.command). The
 [annotation guide](Docs/Guides/CloudReview.md) covers the 64 images at
 16 locations, saving labels and benchmarking V1, V2 and s2cloudless.
+The [AI reference comparison](Docs/Handoffs/2026-12-28-ai-cloud-reference.md)
+measures agreement with separate AI annotations on the same images.
+Human review remains independent and pending.
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

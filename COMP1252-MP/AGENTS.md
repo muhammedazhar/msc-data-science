@@ -67,3 +67,8 @@
   Only score locked human labels with `Solutions/score_cloud_review.py`.
   Use disposable fixtures for software checks. Keep uncertain pixels
   separate from unlabelled ones and report the scored denominator.
+- The [AI comparison](Docs/Handoffs/2026-12-28-ai-cloud-reference.md) uses
+  the separate local `segmentation-v2/ua-ai-reference-v1/` directory.
+  Preserve its frozen labels and the original `ua-01-ai-drafts-v1/` packet.
+  Keep AI masks, individual decisions and scores out of the human app.
+  Use the separate local AI scorer for replays. Never tune on either set.
