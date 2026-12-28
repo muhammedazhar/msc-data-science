@@ -1,13 +1,16 @@
 :root {
     color-scheme: dark;
-    --bg: #111619;
-    --side: #171d21;
-    --line: #2c353a;
-    --text: #eff3f5;
-    --muted: #a0aeb6;
-    --lime: #bbef8e;
-    --tint: #29382d;
-    --pane: #0d1215;
+    --bg: #364234;
+    --lime: #b5d280;
+    --pane: #253124;
+    --surface: #2a3529;
+    --hover: #455342;
+    --line: #586752;
+    --outline: #95a58b;
+    --text: #f7f9ed;
+    --muted: #c8d1bd;
+    --track: #62715b;
+    --tint: #414f3e;
     --top: 64px;
     font:
         14px -apple-system,
@@ -53,7 +56,7 @@ button {
 }
 button:hover:not(:disabled),
 .field:hover {
-    background-color: #30393f;
+    background-color: var(--hover);
 }
 button.active,
 .icon.active {
@@ -74,7 +77,7 @@ button.icon {
     width: 34px;
     height: 34px;
     padding: 0;
-    color: #cad4d8;
+    color: var(--text);
 }
 button svg,
 span svg,
@@ -86,19 +89,19 @@ svg {
 }
 button.outlined,
 .field {
-    border: 1px solid #354147;
-    background: #20282d;
+    border: 1px solid var(--outline);
+    background: var(--surface);
     font-size: 13px;
     min-height: 36px;
 }
 button.primary {
     background: var(--lime);
-    color: #1b2a1c;
+    color: var(--bg);
     font-weight: 650;
     padding: 12px 16px;
 }
 button.primary:hover:not(:disabled) {
-    background: #cdf9a7;
+    background: #c8e397;
 }
 button.full {
     width: 100%;
@@ -113,6 +116,7 @@ button.link:hover:not(:disabled) {
     color: var(--text);
 }
 h1 {
+    color: var(--lime);
     font-size: 18px;
     letter-spacing: -0.4px;
 }
@@ -153,7 +157,7 @@ output,
 }
 header {
     height: var(--top);
-    background: #151a1e;
+    background: var(--surface);
     border-bottom: 1px solid var(--line);
     display: flex;
     align-items: center;
@@ -161,6 +165,7 @@ header {
     padding: 0 22px;
 }
 .brand {
+    color: var(--lime);
     display: flex;
     gap: 10px;
     align-items: center;
@@ -211,7 +216,7 @@ aside {
     min-height: 0;
     display: flex;
     flex-direction: column;
-    background: var(--side);
+    background: var(--bg);
 }
 #queue {
     border-right: 1px solid var(--line);
@@ -220,14 +225,14 @@ aside {
     padding: 22px 18px 14px;
 }
 .summary .number {
-    color: #d4dee2;
+    color: var(--text);
     font-size: 12px;
     font-weight: 550;
 }
 .progress {
     height: 5px;
     border-radius: 5px;
-    background: #343e43;
+    background: var(--track);
     display: flex;
     overflow: hidden;
     margin: 14px 0 9px;
@@ -246,7 +251,7 @@ aside {
     position: absolute;
     left: 10px;
     pointer-events: none;
-    color: #bdcbce;
+    color: var(--muted);
 }
 select {
     appearance: none;
@@ -281,13 +286,13 @@ select {
     min-height: 0;
     padding: 0 10px 20px;
     scrollbar-width: thin;
-    scrollbar-color: #465157 transparent;
+    scrollbar-color: var(--outline) transparent;
 }
 .group {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: #9aabb4;
+    color: var(--muted);
     letter-spacing: 1.15px;
     font-size: 11px;
     font-weight: 650;
@@ -309,16 +314,16 @@ button.item {
     border-radius: 9px;
 }
 button.item.active {
-    background: #27352e;
-    border-color: #729962;
-    color: var(--text);
+    background: var(--surface);
+    border-color: var(--lime);
+    color: var(--lime);
 }
 .item img {
     width: 48px;
     height: 48px;
     object-fit: cover;
     border-radius: 6px;
-    background: #2d3639;
+    background: var(--surface);
     filter: brightness(1.55) contrast(1.12);
 }
 .item span {
@@ -337,7 +342,7 @@ button.item.active {
     width: 13px;
     height: 13px;
     flex: none;
-    border: 1px solid #667279;
+    border: 1px solid var(--outline);
     border-radius: 50%;
 }
 .item.draft i {
@@ -364,7 +369,7 @@ footer {
     display: flex;
     align-items: center;
     gap: 10px;
-    background: #181e22;
+    background: var(--surface);
 }
 .sceneHead {
     position: relative;
@@ -383,14 +388,14 @@ footer {
 }
 #compare.active {
     background: var(--tint);
-    border-color: #61845a;
+    border-color: var(--lime);
 }
 .float,
 .tag {
     position: absolute;
     z-index: 4;
-    border: 1px solid #394449;
-    background: #212a2eee;
+    border: 1px solid var(--line);
+    background: #2a3529f5;
     box-shadow: 0 5px 20px #0003;
     border-radius: 11px;
     backdrop-filter: blur(14px);
@@ -417,7 +422,7 @@ footer {
     overflow: hidden;
     isolation: isolate;
     background:
-        radial-gradient(#263036 1px, transparent 1px) 0 0/21px 21px,
+        radial-gradient(#43533e 1px, transparent 1px) 0 0/21px 21px,
         var(--pane);
 }
 #panes {
@@ -435,7 +440,7 @@ footer {
     -webkit-user-select: none;
 }
 .pane#reference {
-    border-left: 1px solid #435159;
+    border-left: 1px solid var(--line);
     cursor: grab;
 }
 .sheet {
@@ -443,7 +448,7 @@ footer {
     transform-origin: top left;
     pointer-events: none;
     box-shadow:
-        0 0 0 1px #64727666,
+        0 0 0 1px #95a58b66,
         0 7px 40px #0005;
 }
 .sheet > * {
@@ -507,16 +512,16 @@ footer {
 }
 #tools button:hover,
 #zoom button:hover {
-    background: #394449;
+    background: var(--hover);
 }
 #tools button.active {
-    color: var(--lime);
-    background: #394d39;
+    color: var(--bg);
+    background: var(--lime);
 }
 .float b {
     height: 21px;
     width: 1px;
-    background: #414c50;
+    background: var(--line);
     margin: 0 3px;
 }
 #zoom {
@@ -582,7 +587,7 @@ footer .wide {
 footer .icon {
     height: 31px;
     width: 31px;
-    background: #222b30;
+    background: var(--tint);
 }
 #controls {
     overflow: auto;
@@ -598,8 +603,8 @@ footer .icon {
 }
 .badge {
     font-size: 11px;
-    border: 1px solid #3a4847;
-    color: #b6c8c6;
+    border: 1px solid var(--outline);
+    color: var(--muted);
     border-radius: 20px;
     padding: 5px 8px;
 }
@@ -623,11 +628,11 @@ footer .icon {
     padding: 9px;
 }
 #classes button:hover {
-    background: #232d32;
+    background: var(--hover);
 }
 #classes button.active {
-    border-color: color-mix(in srgb, var(--class) 55%, #131719);
-    background: color-mix(in srgb, var(--class) 10%, #151b1f);
+    border-color: color-mix(in srgb, var(--class) 70%, var(--surface));
+    background: color-mix(in srgb, var(--class) 10%, var(--pane));
     color: white;
 }
 .swatch {
@@ -641,27 +646,27 @@ footer .icon {
 .stat {
     margin-left: auto;
     font-size: 12px;
-    color: #afbec4;
+    color: var(--muted);
 }
 kbd {
     font:
         11px -apple-system,
         sans-serif;
-    color: #c1ccd0;
-    border: 1px solid #445056;
+    color: var(--muted);
+    border: 1px solid var(--line);
     border-radius: 4px;
     text-align: center;
     padding: 3px 5px;
     min-width: 18px;
-    background: #192025;
+    background: var(--surface);
 }
 .sliders label,
 output {
     font-size: 13px;
 }
 label output {
-    color: #c2cdd1;
-    background: #232c31;
+    color: var(--muted);
+    background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 5px;
     padding: 4px 7px;
@@ -674,7 +679,7 @@ input[type="range"] {
     appearance: none;
     display: block;
     height: 4px;
-    background: linear-gradient(to right, var(--lime) var(--pos), #3b454a var(--pos));
+    background: linear-gradient(to right, var(--lime) var(--pos), var(--track) var(--pos));
     width: 100%;
     border-radius: 4px;
     margin: 14px 0;
@@ -708,22 +713,22 @@ input[type="range"]::-webkit-slider-thumb {
     margin-top: 18px;
 }
 dialog {
-    border: 1px solid #425157;
+    border: 1px solid var(--line);
     border-radius: 16px;
-    background: #1b2328;
+    background: var(--surface);
     color: var(--text);
     padding: 25px;
     width: min(510px, 94vw);
     box-shadow: 0 30px 80px #0006;
 }
 dialog::backdrop {
-    background: #03090db5;
+    background: #10190eb5;
     backdrop-filter: blur(4px);
 }
 dialog p,
 #report p {
     line-height: 1.55;
-    color: #bcc9cf;
+    color: var(--muted);
     margin: 12px 0;
 }
 dialog h2 {
@@ -756,6 +761,7 @@ dialog .actions {
     padding: 0 24px 48px;
 }
 #report h1 {
+    color: var(--lime);
     font-size: 28px;
 }
 #report h2 {
@@ -766,7 +772,7 @@ dialog .actions {
     padding: 22px;
     border: 1px solid var(--line);
     border-radius: 12px;
-    background: var(--side);
+    background: var(--surface);
     margin-top: 20px;
     overflow: auto;
 }
@@ -848,6 +854,7 @@ tr:last-child td {
         padding-inline: 14px;
     }
     .brand {
+    color: var(--lime);
         margin-right: 10px;
     }
     header {
@@ -890,6 +897,7 @@ tr:last-child td {
         padding-inline: 12px;
     }
     .brand {
+    color: var(--lime);
         font-size: 16px;
     }
     nav button {
@@ -911,6 +919,7 @@ tr:last-child td {
         --top: 52px;
     }
     .brand {
+    color: var(--lime);
         font-size: 0;
         gap: 0;
         margin: 0;

@@ -47,3 +47,17 @@ overlays and downloads. Highlight counts matched the rendered pixels.
 The full-size fixture exercised 192 generated image previews, used
 100.09 MiB peak worker memory and required no network requests.
 Desktop and narrow layouts were checked down to 320 pixels.
+
+## Cloud Review colours
+
+Cloud Review and newly generated agreement reports now use forest green
+(`#364234`) and pale green (`#B5D280`). The class colours, uncertainty
+and disagreement highlights remain fixed. The app still uses system fonts.
+Earlier reports embed their own styles and retain their original appearance.
+The new synthetic preview is in `demo-green/index.html` under the local
+agreement directory above.
+
+All 472 tests passed again. Offline browser checks covered the annotation
+tools, benchmark view and dashboard on desktop and narrow screens using
+disposable data. The new demo's JSON and CSV matched the previous demo
+byte for byte. The human database checksum and review status were unchanged.

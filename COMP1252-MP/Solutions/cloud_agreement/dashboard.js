@@ -8,7 +8,7 @@ const records = data.records;
 const size = data.size;
 const names = ["Clear sky", "Thick cloud", "Thin cloud", "Shadow"];
 const colours = ["#67d6a2", "#e1ecfc", "#67baff", "#b497fe"];
-const grey = "#40525c",
+const demoBackdrop = "#364234",
     coral = "#ff937b",
     gold = "#f4bb66";
 const number = (n) => n.toLocaleString("en-GB");
@@ -152,7 +152,7 @@ function summary() {
             if (i !== j && n > 0) patterns.push({ i, j, n });
             const rate = count === 0 ? null : n / count;
             const strength = Math.sqrt(rate || 0);
-            const fill = i === j ? "99, 207, 148" : "255, 128, 103";
+            const fill = i === j ? "var(--accent)" : "var(--diff)";
             const text = unit === "count" ? number(n) : percent(rate);
             const hint =
                 "Human " +
@@ -173,7 +173,7 @@ function summary() {
                 hint +
                 '" ' +
                 (n
-                    ? 'style="background:rgba(' + fill + "," + (0.08 + 0.29 * strength) + ')"'
+                    ? `style="background:color-mix(in srgb, ${fill} ${8 + 24 * strength}%, var(--panel))"`
                     : "disabled") +
                 ">" +
                 text +
@@ -334,7 +334,7 @@ function drawMap(view, colourAt) {
     const context = view.querySelector("canvas").getContext("2d");
     const image = context.createImageData(size, size);
     const rgb = {};
-    for (const hex of [...colours, gold, coral, grey]) {
+    for (const hex of [...colours, gold, coral, demoBackdrop]) {
         const value = Number.parseInt(hex.slice(1), 16);
         rgb[hex] = [value >> 16, (value >> 8) & 255, value & 255, 255];
     }
@@ -384,7 +384,7 @@ function choose(index) {
         if (h === 99 || a === 99) return gold;
         const focus = filter === "diff" ? h !== a : filter === "match" ? h === a : h === from && a === to;
         if (focus) return coral;
-        return data.demo ? grey : null;
+        return data.demo ? demoBackdrop : null;
     });
     const legend = names.map((name, j) => swatch(colours[j]) + name);
     legend.push(swatch(gold) + "Uncertain", swatch(coral) + "Highlighted");
