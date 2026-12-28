@@ -24,6 +24,11 @@ connection or web framework is required. Keep the terminal running while
 annotating. Stop it with Ctrl+C after the saved indicator appears.
 A different local packet directory can be opened with `--root PATH`.
 
+The app serves its [fonts](../../Solutions/cloud_fonts/README.md) locally.
+If you have a server running from before the font update, wait for the saved
+indicator, stop the server and relaunch it once. New agreement reports
+include the fonts in the HTML file. Earlier reports retain their own styles.
+
 ## Annotate an observation
 
 1. Pick an image in the queue. Use **Compare** to check another date at

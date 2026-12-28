@@ -33,6 +33,20 @@ class ReviewTests(unittest.TestCase):
             self.app = app.Review(self.root)
         self.db = self.app.db
 
+    def test_offline_font_assets_are_allowlisted(self):
+        self.assertIn(b'href="/fonts/typography.css"', self.app.get("/")[1])
+        mime, css = self.app.get("/fonts/typography.css")
+        self.assertEqual(mime, "text/css")
+        for name in ("dmsans", "dmmono", "prata", "prata-digits"):
+            self.assertIn(f'url("{name}.woff2")'.encode(), css)
+            mime, font = self.app.get(f"/fonts/{name}.woff2")
+            self.assertEqual(mime, "font/woff2")
+            self.assertTrue(font.startswith(b"wOF2"))
+        self.assertIn(b"SIL OPEN FONT LICENSE", self.app.get("/fonts/OFL.txt")[1])
+        for path in ("/fonts/build_digits.py", "/fonts/__init__.py", "/fonts/../cloud_review_db.py"):
+            with self.assertRaises(FileNotFoundError):
+                self.app.get(path)
+
     def test_empty_is_not_clear(self):
         self.assertEqual(self.db.get("a"), (0, 0, BLANK))
         self.assertEqual(summary(BLANK), (0, 0))

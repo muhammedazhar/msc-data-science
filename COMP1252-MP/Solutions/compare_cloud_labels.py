@@ -14,6 +14,7 @@ from zipfile import BadZipFile
 
 import cloud_agreement_inputs as inputs
 import cloud_agreement_metrics as metrics
+import cloud_fonts
 from cloud_review_db import CLASSES, Conflict, UNCERTAIN
 from prepare_cloud_review import DEFAULT, MODES, SIZE, data, folder, require
 
@@ -104,7 +105,8 @@ def write_dashboard(path, report, human, ai, root):
     template = (ASSETS / "index.html").read_text(encoding="utf-8")
     before, after = template.split("<!-- DATA -->")
     with path.open("x", encoding="utf-8") as stream:
-        stream.write(before.replace("/* STYLE */", (ASSETS / "style.css").read_text(encoding="utf-8")))
+        styles = cloud_fonts.embedded_css() + "\n" + (ASSETS / "style.css").read_text(encoding="utf-8")
+        stream.write(before.replace("/* STYLE */", styles))
         stream.write(f'<script type="application/json" id="report">{inline(report)}</script>\n')
         csv_text = path.with_name("agreement.csv").read_text(encoding="utf-8")
         stream.write(f'<script type="application/json" id="table-data">{inline(csv_text)}</script>\n')
@@ -127,7 +129,8 @@ def build(stage, demo=False, root=DEFAULT, reference=inputs.REFERENCE):
     write_dashboard(stage / "index.html", report, human, ai, root)
     files = {name: data.digest(stage / name) for name in ("agreement.json", "agreement.csv", "index.html")}
     sources = [Path(__file__), Path(inputs.__file__), Path(metrics.__file__),
-               *(ASSETS / name for name in ("index.html", "style.css", "dashboard.js"))]
+               *(ASSETS / name for name in ("index.html", "style.css", "dashboard.js")),
+               Path(cloud_fonts.__file__), cloud_fonts.CSS, cloud_fonts.LICENCE, *cloud_fonts.FONTS]
     data.finish(stage, dict(demo=demo, files=files, provenance=provenance,
                             implementation={p.name: data.digest(p) for p in sources},
                             observations=len(rows), scored=report["pooled"]["scored"]))

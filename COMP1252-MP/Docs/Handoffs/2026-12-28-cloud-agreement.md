@@ -19,7 +19,7 @@ the packet, review flags, mask counts, observation order and human lock.
 Only then can it load the frozen AI reference. It checks the prepared
 input hashes, AI receipt, archive, manifest, observation grids, palette
 indices and pixel hashes. It never reads model predictions or writes to
-the original packets. The Cloud Review app and its scoring code are unchanged.
+the original packets. The Cloud Review scoring code is unchanged.
 
 Each run uses one guarded worker and writes a fresh local directory under
 `Datasets/CloudSEN12/segmentation-v2/ua-agreement-v1/`. Keep the HTML,
@@ -52,14 +52,30 @@ Desktop and narrow layouts were checked down to 320 pixels.
 
 Cloud Review and new agreement reports use the Turf palette. The background
 is `#0C230F` and the accent is `#5DB441` (6.39:1 contrast). Class colours,
-uncertainty and disagreement highlights are unchanged. Both interfaces
-still use system fonts pending a separate typography decision.
+uncertainty and disagreement highlights are unchanged.
 
-Open `demo-turf/index.html` under the local agreement directory above for
-the synthetic preview. Earlier reports embed their own styles, including
-the forest green and pale green preview in `demo-green/index.html`.
+The earlier `demo-turf/index.html` retains the system fonts. The forest
+green and pale green preview remains in `demo-green/index.html`.
 
 All 472 tests passed again. Offline browser checks covered the annotation
 tools, benchmark view and dashboard on desktop and narrow screens using
 disposable data. The Turf demo's JSON and CSV matched the forest green demo
 byte for byte. The human database checksum and review status were unchanged.
+
+## Offline typography
+
+Open `demo-turf-type/index.html` under the local agreement directory for
+the current synthetic preview. The [shared fonts](../../Solutions/cloud_fonts/README.md)
+use Prata for headings, DM Sans for text and controls, and DM Mono for
+technical labels, code, keys and table headings. Numeric cells use a
+ten-digit subset of Prata with equal spacing. The app serves the files
+locally. New standalone reports embed the fonts and their licence.
+
+All 474 tests passed with no skips. A repeat build of the digits matched
+byte for byte. All ten outlines matched the original after centring.
+Offline Chrome checks on disposable data confirmed equal figure widths,
+the review and benchmark views, linked masks, all 19 filters, exports
+and layouts down to 320 pixels. The temporary local server served all
+four fonts. The new demo's CSV and JSON matched `demo-turf` byte for byte.
+The human database checksum and review state were unchanged. Independent
+human annotation is still pending.

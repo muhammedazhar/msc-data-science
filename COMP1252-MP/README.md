@@ -41,6 +41,10 @@ The [agreement dashboard](Docs/Guides/CloudReview.md#compare-human-and-ai-annota
 offers a synthetic demo now. Once the reviewer locks all 64 human labels,
 the [Mac launcher](Solutions/CloudAgreement.command) opens a separate
 offline report with linked masks and disagreement maps.
+Cloud Review and new reports share the Turf palette and
+[local fonts](Solutions/cloud_fonts/README.md). Prata headings and table
+figures sit alongside DM Sans controls and DM Mono technical labels.
+
 The [reviewed pilot guide](./Docs/Guides/CuratedPilot.md) describes the 13 accepted
 training pairs, stable-forest control regions, observed date intervals and
 partial labels that require an ignore-aware loader and loss.

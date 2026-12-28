@@ -77,3 +77,6 @@
   comparison requires the completed human lock. Preserve its read-only
   checks and the frozen AI receipt. Keep `segmentation-v2/ua-agreement-v1/`
   and all exported reports local. Test only with disposable fixtures.
+- Keep [Cloud Review fonts](Solutions/cloud_fonts/README.md) and their
+  licence in `Solutions/cloud_fonts/`. Serve the listed assets locally
+  and embed them in new standalone reports. Check table alignment offline.

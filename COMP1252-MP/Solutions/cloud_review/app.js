@@ -765,9 +765,9 @@ function scoreTable(items) {
         items
             .map(
                 ([model, m]) =>
-                    "<tr><td>" +
+                    '<tr><th scope="row">' +
                     model +
-                    "</td>" +
+                    "</th>" +
                     ["precision", "recall", "f1", "iou"]
                         .map((k) => "<td>" + percent(m[k]) + "</td>")
                         .join("") +

@@ -42,6 +42,19 @@ class DashboardTests(unittest.TestCase):
         self.assertNotIn("UA-01", page)
         self.assertNotIn("annotations.sqlite3", page)
 
+    def test_standalone_report_bundles_fonts_and_licence(self):
+        report.build(self.out, demo=True)
+        page = (self.out / "index.html").read_text(encoding="utf-8")
+        self.assertIn("font-src data:;", page)
+        self.assertIn(report.cloud_fonts.LICENCE.read_text(encoding="utf-8"), page)
+        self.assertNotRegex(page, r'url\(["\']?(?:https?:|[^)]+\.woff2)')
+        fonts = re.findall(r'url\("data:font/woff2;base64,([^"]+)"\)', page)
+        self.assertCountEqual([base64.b64decode(font, validate=True) for font in fonts],
+                              [path.read_bytes() for path in report.cloud_fonts.FONTS])
+        hashes = report.data.json_read(self.out / "metadata.json")["implementation"]
+        for path in (report.cloud_fonts.CSS, report.cloud_fonts.LICENCE, *report.cloud_fonts.FONTS):
+            self.assertEqual(hashes[path.name], report.data.digest(path))
+
     def test_real_path_requires_lock_and_emits_nothing_early(self):
         with synthetic_packet(locked=False) as (root, ref, db):
             original = report.data.digest(db.path)

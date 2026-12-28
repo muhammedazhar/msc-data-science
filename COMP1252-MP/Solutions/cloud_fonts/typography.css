@@ -1,0 +1,52 @@
+/* Local Latin web fonts. See OFL.txt for credits and redistribution terms. */
+@font-face {
+    font-family: "DM Sans";
+    src: url("dmsans.woff2") format("woff2");
+    font-weight: 100 1000;
+    font-display: swap;
+}
+@font-face {
+    font-family: "DM Mono";
+    src: url("dmmono.woff2") format("woff2");
+    font-display: swap;
+}
+@font-face {
+    font-family: Prata;
+    src: url("prata.woff2") format("woff2");
+    font-display: swap;
+}
+@font-face {
+    font-family: "Prata Table Digits";
+    src: url("prata-digits.woff2") format("woff2");
+    unicode-range: U+0030-0039;
+    font-display: swap;
+}
+:root {
+    --sans: "DM Sans", system-ui, sans-serif;
+    --serif: Prata, Georgia, serif;
+    --mono: "DM Mono", ui-monospace, monospace;
+    --figures: "Prata Table Digits", var(--serif);
+}
+.brand,
+h1,
+h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+}
+code,
+pre,
+kbd,
+samp,
+output,
+thead th {
+    font-family: var(--mono);
+    font-weight: 400;
+}
+/* Keep decimal points aligned and the underlying numbers selectable as text. */
+td {
+    font-family: var(--figures);
+    font-size: 15px;
+    font-weight: 400;
+    font-kerning: none;
+    font-variant-numeric: tabular-nums;
+}

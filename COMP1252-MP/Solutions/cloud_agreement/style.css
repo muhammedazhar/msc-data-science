@@ -9,11 +9,7 @@
     --diff: #ff937b;
     --outline: #869484;
     --tint: #122f13;
-    font:
-        14px/1.5 -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        sans-serif;
+    font: 14px/1.5 var(--sans);
     color: var(--ink);
     background: var(--bg);
     font-variant-numeric: tabular-nums;
@@ -52,17 +48,13 @@ header > .wrap {
 }
 .brand {
     color: var(--accent);
-    font-weight: 650;
-    letter-spacing: -0.02em;
-    font-size: 18px;
+    font-size: 22px;
 }
 .brand svg {
     color: var(--accent);
 }
 #badge {
-    font:
-        600 11px/1.6 ui-monospace,
-        monospace;
+    font: 11px/1.6 var(--mono);
     text-transform: uppercase;
     letter-spacing: 0.06em;
     border: 1px solid var(--outline);
@@ -121,14 +113,10 @@ button:disabled {
 h1 {
     color: var(--accent);
     font-size: clamp(26px, 3vw, 36px);
-    line-height: 1.18;
-    letter-spacing: -0.036em;
-    font-weight: 650;
+    line-height: 1.25;
 }
 h2 {
-    font-size: 18px;
-    letter-spacing: -0.02em;
-    font-weight: 630;
+    font-size: 19px;
 }
 p,
 small,
@@ -254,12 +242,13 @@ td,
 th {
     border-bottom: 1px solid var(--edge);
     padding: 10px;
-    font-weight: 450;
 }
 thead th {
     font-size: 13px;
-    font-weight: 500;
     color: var(--secondary);
+}
+tbody th {
+    font-weight: 500;
 }
 th:first-child,
 td:first-child {
@@ -291,7 +280,7 @@ th:last-child {
     border: 1px solid transparent;
     border-radius: 5px;
     min-height: 44px;
-    font-size: 15px;
+    font: inherit;
     padding: 4px 6px;
     background: var(--bg);
 }
@@ -367,13 +356,13 @@ th:last-child {
 }
 #classTable td:nth-child(6) {
     color: var(--accent);
-    font-weight: 600;
 }
 .controls {
     justify-content: flex-start;
     gap: 10px 22px;
 }
 #position {
+    font-family: var(--mono);
     min-width: 4em;
     text-align: center;
 }
@@ -428,9 +417,7 @@ figcaption {
     min-width: 38px;
 }
 #probe {
-    font:
-        13px/1.5 ui-monospace,
-        monospace;
+    font: 13px/1.5 var(--mono);
     color: var(--accent);
 }
 .key {
@@ -609,7 +596,7 @@ dialog strong {
         margin-right: 3px;
     }
     .brand {
-    color: var(--accent);
+        font-size: 18px;
         gap: 8px;
     }
     .brand svg {

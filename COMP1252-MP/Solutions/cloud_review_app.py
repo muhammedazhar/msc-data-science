@@ -15,13 +15,21 @@ from urllib.parse import urlsplit
 import webbrowser
 import zipfile
 
+import cloud_fonts
 import score_cloud_review as benchmark
 from cloud_review_db import CLASSES, EMPTY, UNCERTAIN, Labels, Conflict
 from prepare_cloud_review import DEFAULT, MODES, SIZE, data, folder, require
 
 STATIC = Path(__file__).with_name("cloud_review")
-ASSETS = {"/icon.svg": ("icon.svg", "image/svg+xml"), "/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"),
-          "/style.css": ("style.css", "text/css")}
+ASSETS = {
+    "/": (STATIC / "index.html", "text/html"),
+    "/app.js": (STATIC / "app.js", "text/javascript"),
+    "/icon.svg": (STATIC / "icon.svg", "image/svg+xml"),
+    "/style.css": (STATIC / "style.css", "text/css"),
+    "/fonts/typography.css": (cloud_fonts.CSS, "text/css"),
+    "/fonts/OFL.txt": (cloud_fonts.LICENCE, "text/plain"),
+    **{"/fonts/" + font.name: (font, "font/woff2") for font in cloud_fonts.FONTS},
+}
 JSON = "application/json"
 BINARY = "application/octet-stream"
 
@@ -88,7 +96,7 @@ class Review:
     def get(self, path):
         if path in ASSETS:
             file, mime = ASSETS[path]
-            return mime, (STATIC / file).read_bytes()
+            return mime, file.read_bytes()
         if path == "/api/session":
             state = self.db.state()
             report = self.results(state["frozen"]) if state["frozen"] else None
