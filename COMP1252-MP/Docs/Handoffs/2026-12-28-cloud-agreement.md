@@ -50,14 +50,16 @@ Desktop and narrow layouts were checked down to 320 pixels.
 
 ## Cloud Review colours
 
-Cloud Review and newly generated agreement reports now use forest green
-(`#364234`) and pale green (`#B5D280`). The class colours, uncertainty
-and disagreement highlights remain fixed. The app still uses system fonts.
-Earlier reports embed their own styles and retain their original appearance.
-The new synthetic preview is in `demo-green/index.html` under the local
-agreement directory above.
+Cloud Review and new agreement reports use the Turf palette. The background
+is `#0C230F` and the accent is `#5DB441` (6.39:1 contrast). Class colours,
+uncertainty and disagreement highlights are unchanged. Both interfaces
+still use system fonts pending a separate typography decision.
+
+Open `demo-turf/index.html` under the local agreement directory above for
+the synthetic preview. Earlier reports embed their own styles, including
+the forest green and pale green preview in `demo-green/index.html`.
 
 All 472 tests passed again. Offline browser checks covered the annotation
 tools, benchmark view and dashboard on desktop and narrow screens using
-disposable data. The new demo's JSON and CSV matched the previous demo
+disposable data. The Turf demo's JSON and CSV matched the forest green demo
 byte for byte. The human database checksum and review status were unchanged.

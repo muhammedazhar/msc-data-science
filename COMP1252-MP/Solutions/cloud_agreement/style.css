@@ -1,14 +1,14 @@
 :root {
     color-scheme: dark;
-    --bg: #364234;
-    --panel: #2a3529;
-    --edge: #586752;
-    --secondary: #c8d1bd;
+    --bg: #0c230f;
+    --panel: #0a1e0d;
+    --edge: #394d39;
+    --secondary: #bcc6b8;
     --ink: #f7f9ed;
-    --accent: #b5d280;
+    --accent: #5db441;
     --diff: #ff937b;
-    --outline: #95a58b;
-    --tint: #414f3e;
+    --outline: #869484;
+    --tint: #122f13;
     font:
         14px/1.5 -apple-system,
         BlinkMacSystemFont,
@@ -101,7 +101,7 @@ button.light {
     border-color: var(--accent);
 }
 button.light:hover:not(:disabled) {
-    background: #c8e397;
+    background: color-mix(in srgb, var(--accent) 85%, white);
 }
 button:disabled {
     opacity: 0.4;
@@ -331,7 +331,7 @@ th:last-child {
 }
 .track {
     display: block;
-    background: #51614b;
+    background: var(--edge);
     height: 6px;
     border-radius: 4px;
     margin-top: 6px;
@@ -390,7 +390,7 @@ figcaption {
     position: relative;
     aspect-ratio: 1;
     overflow: hidden;
-    background: #253124;
+    background: #091a0b;
     border-radius: 6px;
     cursor: crosshair;
     touch-action: manipulation;
@@ -478,7 +478,7 @@ dialog {
     background: var(--panel);
 }
 dialog::backdrop {
-    background: #10190ebd;
+    background: #040f06bd;
 }
 dialog p {
     margin-top: 16px;

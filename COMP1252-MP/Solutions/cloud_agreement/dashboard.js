@@ -8,7 +8,7 @@ const records = data.records;
 const size = data.size;
 const names = ["Clear sky", "Thick cloud", "Thin cloud", "Shadow"];
 const colours = ["#67d6a2", "#e1ecfc", "#67baff", "#b497fe"];
-const demoBackdrop = "#364234",
+const demoBackdrop = "#0c230f",
     coral = "#ff937b",
     gold = "#f4bb66";
 const number = (n) => n.toLocaleString("en-GB");

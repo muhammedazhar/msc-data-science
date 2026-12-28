@@ -1,16 +1,16 @@
 :root {
     color-scheme: dark;
-    --bg: #364234;
-    --lime: #b5d280;
-    --pane: #253124;
-    --surface: #2a3529;
-    --hover: #455342;
-    --line: #586752;
-    --outline: #95a58b;
+    --bg: #0c230f;
+    --lime: #5db441;
+    --pane: #091a0b;
+    --surface: #0a1e0d;
+    --hover: #173616;
+    --line: #394d39;
+    --outline: #869484;
     --text: #f7f9ed;
-    --muted: #c8d1bd;
-    --track: #62715b;
-    --tint: #414f3e;
+    --muted: #bcc6b8;
+    --track: #496048;
+    --tint: #122f13;
     --top: 64px;
     font:
         14px -apple-system,
@@ -101,7 +101,7 @@ button.primary {
     padding: 12px 16px;
 }
 button.primary:hover:not(:disabled) {
-    background: #c8e397;
+    background: color-mix(in srgb, var(--lime) 85%, white);
 }
 button.full {
     width: 100%;
@@ -395,7 +395,7 @@ footer {
     position: absolute;
     z-index: 4;
     border: 1px solid var(--line);
-    background: #2a3529f5;
+    background: color-mix(in srgb, var(--surface) 96%, transparent);
     box-shadow: 0 5px 20px #0003;
     border-radius: 11px;
     backdrop-filter: blur(14px);
@@ -422,7 +422,7 @@ footer {
     overflow: hidden;
     isolation: isolate;
     background:
-        radial-gradient(#43533e 1px, transparent 1px) 0 0/21px 21px,
+        radial-gradient(var(--hover) 1px, transparent 1px) 0 0/21px 21px,
         var(--pane);
 }
 #panes {
@@ -448,7 +448,7 @@ footer {
     transform-origin: top left;
     pointer-events: none;
     box-shadow:
-        0 0 0 1px #95a58b66,
+        0 0 0 1px color-mix(in srgb, var(--outline) 40%, transparent),
         0 7px 40px #0005;
 }
 .sheet > * {
@@ -722,7 +722,7 @@ dialog {
     box-shadow: 0 30px 80px #0006;
 }
 dialog::backdrop {
-    background: #10190eb5;
+    background: #040f06b5;
     backdrop-filter: blur(4px);
 }
 dialog p,
