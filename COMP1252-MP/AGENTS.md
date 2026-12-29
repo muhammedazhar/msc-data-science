@@ -88,3 +88,8 @@
   fictional AI choices. Recount them with its offline check.py script.
   Keep them separate from any future human responses and field outcomes.
   Keep private farm records, interviews and raw service responses out of Git.
+- For the [field quality tool](Docs/Guides/FieldQuality.md) run
+  `Solutions/field_round.py` from this folder with the project environment.
+  Use a fresh output under `Datasets/LandMonitoring/` and the existing CPU
+  guard. Keep local polygons, tiles, worksheets and generated reports out of
+  Git. Separate fictional decisions, public probe checks and field truth.

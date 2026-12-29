@@ -5,7 +5,9 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-The latest [land monitoring research handoff](Docs/Handoffs/2026-12-29-land-monitoring-research.md)
+The [field quality handoff](Docs/Handoffs/2026-12-29-field-quality.md)
+covers the automated satellite checks and their verification.
+The earlier [land monitoring research handoff](Docs/Handoffs/2026-12-29-land-monitoring-research.md)
 describes the four-region comparison, pilot proposal and remaining work.
 All [12 research loops](Research/LandMonitoring/overnight.md) are complete.
 The [East Anglia rehearsal](Research/LandMonitoring/rehearsal/README.md)

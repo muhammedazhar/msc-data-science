@@ -221,3 +221,6 @@ Keys/
 
 # Machine-local download receipts contain absolute paths. Portable pins are in prepare/.
 /Docs/Reviews/ValidationSite09V38/publication/
+
+# Private field boundaries, local SCL tiles and decision exports
+/Datasets/LandMonitoring/
