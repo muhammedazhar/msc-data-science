@@ -125,6 +125,19 @@ def reply_budget():
     print("One decision changed, none and one with chasing", net)
 
 
+def disclosure_cases():
+    """Loop 04. A proposed task release rule, independent of correction duties."""
+    combinations = list(product((False, True), repeat=3))
+    issue = [(allowed, dispute, expired) for allowed, dispute, expired in combinations
+             if allowed and not dispute and not expired]
+    assert issue == [(True, False, False)]
+    recipients = {"former operator", "adviser"}
+    acknowledged = {"adviser"}
+    outstanding = recipients - acknowledged
+    assert outstanding == {"former operator"}
+    print("Release scenarios, permitted, unacknowledged", len(combinations), len(issue), len(outstanding))
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -133,3 +146,4 @@ if __name__ == "__main__":
     marginal_time()
     optional_checks()
     reply_budget()
+    disclosure_cases()

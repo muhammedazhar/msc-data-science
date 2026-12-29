@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 03](rounds/03.md).** Use the ordinary diary and a single optional question in both comparisons. Default to the scheduled round when a reply is late or missing. Track the time spent by both sides, including failed contacts.
+**Latest decision · [Loop 04](rounds/04.md).** Store each account separately. A boundary dispute blocks dependent recommendations, including queued sends. Trace old copies and recheck permission before releasing a correction.
 
 ## What I would build
 

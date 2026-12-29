@@ -72,3 +72,7 @@ real discretion to redirect time.
 ### Loop 03 · 29 December
 
 [Ask once at the usual contact](../../Research/LandMonitoring/rounds/03.md). Limit requests to one optional weekly contact and treat silence as unknown. The eight-operator example reproduced +2, −8 and zero net minutes. No reply rate was inferred from adoption surveys. How should a contested tenant reply affect access?
+
+### Loop 04 · 29 December
+
+[Keep the observation separate from the reply](../../Research/LandMonitoring/rounds/04.md). Separate accounts by purpose and version. Withdraw stale copies without leaking the replacement. All eight combinations of authority, dispute and expiry matched the proposed release rule. A missing acknowledgement remained unresolved. Which agreed parcels can actually be observed?

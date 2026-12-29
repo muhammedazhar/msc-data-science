@@ -116,7 +116,7 @@ If two users claim the same parcel, suspend contested sharing and verify the aut
 1. **Explain.** Show source, acquisition and processing dates, valid area, excluded pixels, rule version and plausible alternative explanations. Separate an image observation from the manager's account.
 2. **Challenge.** Offer wrong boundary, planned work, weather, image quality, other and unable to verify. Accept a phone or written challenge without requiring a photograph. Never request travel to unsafe land.
 3. **Resolve.** Pause further sharing of disputed conclusions. A reviewer with authority to overturn the result examines the material. Record outcome, reasons and the new version. A second reviewer handles an appeal. Proposed service targets are acknowledgement in two working days and a decision or progress update in ten.
-4. **Repair.** Notify authorised recipients of a correction. Correct public estimates through their independent survey process and publish material revisions. Keep the audit history under a defined retention schedule. Never convert a dispute into a training label by default.
+4. **Repair.** Trace previous recipients, issue any required withdrawal notices and share the replacement only with those currently authorised. Correct public estimates through their independent survey process and publish material revisions. Keep the audit history under a defined retention schedule. Never convert a dispute into a training label by default.
 
 ### Release checks for the public service
 
@@ -143,3 +143,7 @@ If two users claim the same parcel, suspend contested sharing and verify the aut
 Give a survey statistician, a committee staff member, a tenant representative and a landowner representative two fictional briefs in counterbalanced order. One shows only the 1,200 flagged hectares. The other shows the worked brief above. Ask each person to allocate a fixed advisory budget, explain the denominator, identify what they cannot infer and respond to a request for named farms. Repeat with the cloudy sample removed.
 
 Record time to decision, misinterpretations, unjustified sanctions, whether the group requests evidence from silent areas and the reason for each change of mind. Any apparent permission for enforcement or unsafe visits triggers redesign. If both briefs support the same well-reasoned choice at the same cost, test a simpler printed bulletin before funding a dashboard. These are proposed research sessions. No participants have been contacted.
+
+## Keep the observation separate from the reply · [loop 04](rounds/04.md)
+
+A dispute blocks decisions based on the affected version. Recheck authorisation at synchronisation as well as download. Record failures to reach previous recipients and keep a separate incident route. A change of operator starts with new permissions and an empty private history. Even the existence of a reply can be sensitive.
