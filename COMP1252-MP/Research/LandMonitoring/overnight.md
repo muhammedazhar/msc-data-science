@@ -45,3 +45,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | --- | --- | --- | --- |
 | 01 | 29 Dec 2026, 21:27 | Measure the extra contribution of satellite evidence after the same operator call and existing tools. Count only time genuinely saved. | [Test and arithmetic](rounds/01.md) · Which region offers independent evidence and a real choice about visits? |
 | 02 | 29 Dec 2026, 21:33 | Require a real choice inside a protected visit. No region currently qualifies for a live launch. | [Test and decision](rounds/02.md) · Can an operator reply in time without using up the benefit? |
+| 03 | 29 Dec 2026, 21:35 | Limit requests to one optional weekly contact and treat silence as unknown. | [Test and decision](rounds/03.md) · How should a contested tenant reply affect access? |

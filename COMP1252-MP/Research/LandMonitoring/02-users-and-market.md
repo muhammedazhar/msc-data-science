@@ -285,3 +285,7 @@ survives the full labour cost, missed cases remain within agreed bounds,
 small holdings have a usable route and someone can pay for another cycle.
 If the main benefit is organising dated records, test that smaller product
 without automated alerts. If the diary already wins, stop.
+
+## Ask once at the usual contact · [loop 03](rounds/03.md)
+
+Trial an operator-chosen channel, paper or staffed voice alternative and an explicit planning deadline. Aim for a one-minute answer. An invitation may cover several fields, but ask only the highest-value unresolved question. Never infer consent from silence. Keep the same wording in both arms without clues about satellite results. Use the existing plan when the decision expires.

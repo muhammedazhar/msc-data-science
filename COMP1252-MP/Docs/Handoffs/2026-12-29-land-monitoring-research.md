@@ -68,3 +68,7 @@ real discretion to redirect time.
 ### Loop 02 · 29 December
 
 [Protect scheduled work](../../Research/LandMonitoring/rounds/02.md). Require a real choice inside a protected visit. No region currently qualifies for a live launch. The four-region evidence review and offline slot calculation gave four, zero and three optional checks. Can an operator reply in time without using up the benefit?
+
+### Loop 03 · 29 December
+
+[Ask once at the usual contact](../../Research/LandMonitoring/rounds/03.md). Limit requests to one optional weekly contact and treat silence as unknown. The eight-operator example reproduced +2, −8 and zero net minutes. No reply rate was inferred from adoption surveys. How should a contested tenant reply affect access?

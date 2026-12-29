@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 02](rounds/02.md).** Start with East Anglia as a place to disprove the idea. Verify one genuinely optional check inside a protected visit and two independently checkable alternatives. Move discovery to Maharashtra if it has that evidence and funded access and England does not.
+**Latest decision · [Loop 03](rounds/03.md).** Use the ordinary diary and a single optional question in both comparisons. Default to the scheduled round when a reply is late or missing. Track the time spent by both sides, including failed contacts.
 
 ## What I would build
 

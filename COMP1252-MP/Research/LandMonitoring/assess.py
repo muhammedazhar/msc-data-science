@@ -116,6 +116,15 @@ def optional_checks():
     print("Optional checks for 0, 36 and 10 minutes preparation", counts)
 
 
+def reply_budget():
+    """Loop 03. Include the operator's time even when the service pays nothing."""
+    minutes = 8 * 0.5 + 4 * 1
+    chase = 4 * 0.5
+    net = [10 - minutes, -minutes, 10 - minutes - chase]
+    assert net == [2, -8, 0]
+    print("One decision changed, none and one with chasing", net)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -123,3 +132,4 @@ if __name__ == "__main__":
     economics()
     marginal_time()
     optional_checks()
+    reply_budget()
