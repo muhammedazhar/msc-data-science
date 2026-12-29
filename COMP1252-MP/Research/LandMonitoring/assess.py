@@ -229,6 +229,25 @@ def verification_limits():
     print("Effective size, upper prevalence and usefulness percentages", counts, round(upper, 4), rates)
 
 
+def two_ledgers():
+    """Loop 10. Do not double count time, transfers or the research budget."""
+    from math import ceil
+
+    extra = (2 + 4 / 4) * 30
+    cost = 465 + extra
+    price = cost / 0.6
+    burden = 2 * 60 + 2 * 30
+    benefit = 12 * 60 - burden
+    assert (cost, price, benefit) == (555, 925, 540)
+    assert (600 - cost) / 600 == 0.075
+    assert ceil((price + burden) / 60) == 19
+    fixed = 2 * 465 + (24 + 12) * 30
+    assert [fixed + n * 60 for n in (40, 120)] == [4410, 9210]
+    stress = fixed + 2 * extra + 120 * (2 * 60 + 0.10 * 60)
+    assert stress == 17310
+    print("Provider cost, target fee, buyer benefit, trial stress cost", cost, price, benefit, stress)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -243,3 +262,4 @@ if __name__ == "__main__":
     survey_budget()
     supply_limits()
     verification_limits()
+    two_ledgers()

@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 09](rounds/09.md).** Fund verification of displaced and unflagged choices. Eight weeks can test whether the process works. Under the example assumptions even 40 independent quiet checks finding nothing would leave room for 7.2% actionable prevalence among non-candidates.
+**Latest decision · [Loop 10](rounds/10.md).** Do not sell a subscription on the present assumptions. Extra support brings the illustrative four-week cost to £555 and the buyer’s benefit to £540 before fees. First test a lighter service and price independent evaluation separately.
 
 ## What I would build
 

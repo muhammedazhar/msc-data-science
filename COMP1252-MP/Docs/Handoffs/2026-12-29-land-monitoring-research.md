@@ -96,3 +96,7 @@ real discretion to redirect time.
 ### Loop 09 · 29 December
 
 [Audit the choices neither method suggested](../../Research/LandMonitoring/rounds/09.md). Test the union of both methods’ recommendations and sample the rest. Keep unknown outcomes explicit. Checked both cluster scenarios, unresolved bounds and the 40-check example. Clarified the fixed common footprint, planned work and labour accounting in earlier notes. Who would pay for verification and support?
+
+### Loop 10 · 29 December
+
+[Separate the buyer’s return from the cost of evaluation](../../Research/LandMonitoring/rounds/10.md). The worked buyer and seller figures have no viable price overlap, even before development. Reproduced £540 buyer benefit, £555 provider cost, a £925 target fee and £17,310 stress budget. These are assumptions. What cheaper method could preserve the benefit?

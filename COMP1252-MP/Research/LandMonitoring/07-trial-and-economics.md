@@ -98,3 +98,7 @@ An eight-week **feasibility budget** at the middle case starts with 2 × £465 o
 ## Audit the choices neither method suggested · [loop 09](rounds/09.md)
 
 Freeze the plan and evidence available at the deadline. Record whether a reported operation was actually completed. Protect the time in the adviser’s round and separately total everybody’s minutes. Price the union of both shortlists. Report what the methods missed with independent sampling and sensitivity to missing verification. A silent comparison cannot establish realised benefit.
+
+## Separate the buyer’s return from the cost of evaluation · [loop 10](rounds/10.md)
+
+The initial budgets assume £60 buys a complete independent check. If it buys only one reviewer, two reviews plus 10% needing adjudication and extra support raise the 120-case example to £17,310. Seek a separately funded evaluation. Reprice against the best existing method and verify actual savings, recurring support and willingness to repeat before selling.
