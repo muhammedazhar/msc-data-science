@@ -147,3 +147,7 @@ Record time to decision, misinterpretations, unjustified sanctions, whether the 
 ## Keep the observation separate from the reply · [loop 04](rounds/04.md)
 
 A dispute blocks decisions based on the affected version. Recheck authorisation at synchronisation as well as download. Record failures to reach previous recipients and keep a separate incident route. A change of operator starts with new permissions and an empty private history. Even the existence of a reply can be sensitive.
+
+## Spend the survey budget where uncertainty changes the vote · [loop 07](rounds/07.md)
+
+In the worked example even 100 extra assessments in the most helpful group would still leave 1,500 ha inside the planning interval at the same estimated rates. If 90 of 300 quiet references are missing, the sensitivity range instead spans 1,476–3,516 ha before sampling error. Keep general support available, report uncertainty and avoid targeting farms from these figures.

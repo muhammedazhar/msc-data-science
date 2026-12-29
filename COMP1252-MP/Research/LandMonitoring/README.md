@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 06](rounds/06.md).** Suppress only the part of a change matching the reported work and date. Ask an adviser to compare any remaining persistent patch with a similar area. Check broad declines separately when the reference falls too.
+**Latest decision · [Loop 07](rounds/07.md).** Keep the lawmaker’s sample wholly independent. In the fictional winter decision, 100 extra checks on quiet land improve precision most, yet every tested allocation still leaves the funding threshold inside the interval.
 
 ## What I would build
 

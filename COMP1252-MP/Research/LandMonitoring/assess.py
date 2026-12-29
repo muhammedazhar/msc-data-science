@@ -184,6 +184,23 @@ def residual_change():
           falls, round((157 - 76) / 21, 2))
 
 
+def survey_budget():
+    """Loop 07. Planning variance with fixed rates, then a separate missingness test."""
+    groups = [(1200, 200, 0.5), (6800, 300, 0.1), (2000, 150, 0.2)]
+    widths = []
+    for selected in range(len(groups)):
+        variance = 0
+        for index, (area, size, rate) in enumerate(groups):
+            n = size + (100 if index == selected else 0)
+            variance += area**2 * (1 - n / (100 * area)) * rate * (1 - rate) / (n - 1)
+        widths.append(round(1.96 * sqrt(variance)))
+    assert widths == [273, 252, 265]
+    scenarios = [1000 + 6800 * (21 + x) / 300 for x in (0, 1, 2, 90)]
+    assert scenarios[0] == 1476 and scenarios[-1] == 3516
+    assert scenarios[1] < 1500 < scenarios[2]
+    print("Survey half-widths, and conditional missingness scenarios in hectares", widths, scenarios)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -195,3 +212,4 @@ if __name__ == "__main__":
     disclosure_cases()
     visibility()
     residual_change()
+    survey_budget()
