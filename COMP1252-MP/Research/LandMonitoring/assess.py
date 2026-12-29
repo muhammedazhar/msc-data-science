@@ -138,6 +138,31 @@ def disclosure_cases():
     print("Release scenarios, permitted, unacknowledged", len(combinations), len(issue), len(outstanding))
 
 
+def visibility():
+    """Loop 05. Equal annual summaries can conceal opposite seasonal answers."""
+    from datetime import date, timedelta
+    from catalogue import summarise
+
+    one_hectare = [(100, 100), (20, 500), (40, 250)]
+    interiors = [(w // 10 - 2, h // 10 - 2) for w, h in one_hectare]
+    assert [w * h for w, h in interiors] == [64, 0, 46]
+    assert [min(pair) >= 3 for pair in interiors] == [True, False, False]
+    first = [200, 205, 210]
+    calendars = [first, sorted(366 - d for d in first)]
+    summaries = []
+    for days in calendars:
+        rows = [(str(d), (date(2025, 1, 1) + timedelta(days=d-1)).isoformat(), 0) for d in days]
+        summaries.append(summarise(rows, 2025))
+    assert summaries[0] == summaries[1] and summaries[0]["low_pairs"] == 14
+    assert [sum(199 <= d <= 212 for d in days) for days in calendars] == [3, 0]
+    with (HERE / "catalogue-summary.csv").open(encoding="utf-8") as handle:
+        data = list(csv.DictReader(handle))
+    empty = [max(int(r["low_gap"]) for r in data if r["region"] == name) - 13
+             for name in ("East Anglia", "Maharashtra")]
+    assert empty == [49, 141]
+    print("Trimmed grids, annual pairs and empty windows", interiors, summaries[0]["low_pairs"], empty)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -147,3 +172,4 @@ if __name__ == "__main__":
     optional_checks()
     reply_budget()
     disclosure_cases()
+    visibility()

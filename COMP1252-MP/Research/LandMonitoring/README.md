@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 04](rounds/04.md).** Store each account separately. A boundary dispute blocks dependent recommendations, including queued sends. Trace old copies and recheck permission before releasing a correction.
+**Latest decision · [Loop 05](rounds/05.md).** Screen each comparison for a shared clear patch and reference, receipt before planning and stable location. Keep unobservable fields in the denominator. Use human checks for narrow or persistently obscured plots.
 
 ## What I would build
 

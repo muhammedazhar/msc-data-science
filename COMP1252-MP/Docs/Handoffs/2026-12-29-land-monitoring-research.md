@@ -76,3 +76,7 @@ real discretion to redirect time.
 ### Loop 04 · 29 December
 
 [Keep the observation separate from the reply](../../Research/LandMonitoring/rounds/04.md). Separate accounts by purpose and version. Withdraw stale copies without leaking the replacement. All eight combinations of authority, dispute and expiry matched the proposed release rule. A missing acknowledgement remained unresolved. Which agreed parcels can actually be observed?
+
+### Loop 05 · 29 December
+
+[Test a patch at the decision deadline](../../Research/LandMonitoring/rounds/05.md). Replace annual eligibility with a common patch, a comparable reference and a decision deadline. The offline test checks a 46-cell strip, two mirrored calendars and empty-window lower bounds in the existing summaries. How much visible change can ordinary work explain?

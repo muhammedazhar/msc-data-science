@@ -82,3 +82,7 @@ nice -n 10 python -B Research/LandMonitoring/assess.py
 [The summary](catalogue-summary.csv) stores only counts and the SHA-256 of each sorted list of item ID, UTC timestamp and floating-point cloud estimate. Columns use `any` for no cloud cut, `loose` for any ≤50%, `low` for any ≤20%, and `strict` for all ≤20%. Within each rule, `days` counts dates, `empty` and `pairs` count windows, and `gap` counts days. The offline check verifies coverage and monotonicity and recomputes the table from these summaries. Raw results were not archived, so the digests allow comparison but cannot reconstruct a changed catalogue.
 
 For a future deliberate refresh only, `catalogue.py --collect NEW.csv` takes a **fresh local output path** and performs 24 sequential metadata queries with a delay and a one MB cap per response. It stops on an incomplete result, missing cloud value or network failure. Never replace this dated summary. A changed result needs investigation. No validation packet, historic acquisition worker or credential is involved.
+
+## Test a patch at the decision deadline · [loop 05](rounds/05.md)
+
+The aggregated catalogue can test a proposed filter but cannot give the harvest-specific success rate. For a rehearsal, require a baseline and two confirmations within 14 days, the latest at most seven days old. Start with a shared 3 × 3 block at the native feature resolution, then perturb alignment. These cut-offs are proposals. Publish reasons for abstention and charge any manual alternative.

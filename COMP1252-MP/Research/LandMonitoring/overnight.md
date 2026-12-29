@@ -47,3 +47,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | 02 | 29 Dec 2026, 21:33 | Require a real choice inside a protected visit. No region currently qualifies for a live launch. | [Test and decision](rounds/02.md) · Can an operator reply in time without using up the benefit? |
 | 03 | 29 Dec 2026, 21:35 | Limit requests to one optional weekly contact and treat silence as unknown. | [Test and decision](rounds/03.md) · How should a contested tenant reply affect access? |
 | 04 | 29 Dec 2026, 21:35 | Separate accounts by purpose and version. Withdraw stale copies without leaking the replacement. | [Test and decision](rounds/04.md) · Which agreed parcels can actually be observed? |
+| 05 | 29 Dec 2026, 21:36 | Replace annual eligibility with a common patch, a comparable reference and a decision deadline. | [Test and decision](rounds/05.md) · How much visible change can ordinary work explain? |
