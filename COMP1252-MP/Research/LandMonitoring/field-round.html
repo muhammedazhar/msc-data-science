@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The next field round · decision exercise</title>
+<link rel="stylesheet" href="../../Solutions/cloud_fonts/typography.css">
+<style>
+:root{color-scheme:dark;--bg:#0c230f;--panel:#091a0b;--line:#394d39;--muted:#bcc6b8;--ink:#f7f9ed;--lime:#5db441;--gold:#f5c56e;--accent:#a7dd85}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans,system-ui,sans-serif)}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+.wrap{width:min(1140px,93%);margin:auto}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .wrap{padding:16px 0}
+.brand{font-size:22px;color:var(--lime)}
+.brand svg{vertical-align:middle;margin-right:10px}
+small,.eyebrow,legend{font:12px/1.5 var(--mono,monospace);letter-spacing:.045em;text-transform:uppercase}
+small{color:var(--gold)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(29px,4.4vw,50px);line-height:1.22;letter-spacing:-.02em}
+h2{font-size:clamp(22px,2.4vw,30px);line-height:1.26}
+h3{font-weight:550;font-size:16px}
+p{color:var(--muted)}
+.intro{padding:32px 0 23px}
+.intro p{margin-top:10px;max-width:70ch}
+button,select{font:500 15px/1.35 var(--sans,system-ui);color:var(--ink);background:var(--panel);border:1px solid #6d826c;padding:10px 15px;min-height:44px;border-radius:7px;cursor:pointer;max-width:100%}
+button:hover,select:hover{background:#214624}
+button[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:var(--panel)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+nav button{flex:0 1 auto}
+.grid{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(0,1fr);align-items:start;gap:22px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pad{padding:22px}
+.eyebrow,legend{color:var(--accent)}
+section p{font-size:15px}
+section h2{margin:6px 0 10px}
+#drawing{display:block;width:100%;background:#18291b;aspect-ratio:600/254}
+.key{justify-content:start;gap:8px 20px;border-bottom:1px solid var(--line);padding:13px 22px;color:var(--muted);font-size:13px}
+.key span:before{content:"";display:inline-block;width:13px;height:10px;margin-right:7px;background:var(--gold)}
+.key span:last-child:before{background:repeating-linear-gradient(125deg,#bcc6b8 0 2px,transparent 2px 4px)}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;padding:0;margin:17px 0 0}
+li{padding-top:10px;border-top:2px solid var(--accent);font-size:14px}
+li b{display:block;font:13px var(--mono,monospace);color:var(--muted);margin-bottom:5px}
+li.gap{border-color:var(--gold)}
+label{display:block;font-size:14px;margin-top:16px}
+select{display:block;width:100%;margin-top:6px}
+.result{margin-top:20px;background:#122f13;border-left:4px solid var(--lime);padding:17px 19px;border-radius:0 10px 10px 0}
+.result.hold{border-color:var(--gold)}
+.result .eyebrow{color:var(--muted)}
+.result h2{color:var(--ink)}
+.note{margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+footer{margin:24px 0 32px;color:var(--muted);font-size:14px}
+.policyrow{margin:20px 0 0}
+.bar{display:flex;overflow:hidden;min-height:36px;border-radius:4px;margin:15px 0}
+.bar span{display:flex;align-items:center;justify-content:center;color:var(--bg);font-weight:650}
+.bar span:nth-child(1){background:var(--gold);width:12%}
+.bar span:nth-child(2){background:var(--accent);width:68%}
+.bar span:nth-child(3){background:#bdc9cb;width:20%}
+dl{margin-bottom:0}dt,dd{margin:0}dt{color:var(--muted)}dd{font:21px var(--figures,Georgia)}
+dl div{padding:12px 0;border-top:1px solid var(--line)}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.pad{padding:18px}.intro{padding:25px 0 19px}.key{padding:12px 18px}}
+@media(max-width:490px){nav button{flex:1;padding:8px 10px;font-size:14px}.wrap{width:92%}li{font-size:13px}.brand{font-size:20px}.grid{gap:12px}select{font-size:16px}header .wrap{gap:6px}.bar span{font-size:12px}.pad{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap row">
+<div class="brand"><svg width="29" height="31" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M2 10 16 3l14 7-14 7Z"/><path d="m3 16 13 6.5L29 16M3 22l13 6.5L29 22" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>Land monitoring</div>
+<small>Research exercise · fictional data</small>
+</div></header>
+<main class="wrap">
+<div class="intro"><h1>What needs a closer look?</h1><p id="intro"></p></div>
+<nav aria-label="Example decision">
+<button type="button" data-role="farm" aria-pressed="true">Farmer</button>
+<button type="button" data-role="wood" aria-pressed="false">Landowner</button>
+<button type="button" data-role="policy" aria-pressed="false">Lawmaker</button>
+</nav>
+<div class="grid">
+<section id="private">
+<div class="pad"><div class="eyebrow" id="site"></div><h2 id="subject"></h2><p id="description"></p></div>
+<svg id="drawing" viewBox="0 0 600 254" role="img" aria-labelledby="sketch">
+<title id="sketch">Fictional parcel diagram. A west patch is marked for comparison.</title>
+<defs>
+<pattern id="rows" width="10" height="10" patternTransform="rotate(29)" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#426236"/><path d="M2 0V10 M5 0V10" stroke="#597944" stroke-width="1.5"/></pattern>
+<pattern id="trees" width="30" height="25" patternUnits="userSpaceOnUse"><rect width="30" height="25" fill="#204027"/><circle cx="7" cy="8" r="7" fill="#486e38"/><circle cx="22" cy="17" r="9" fill="#386039"/><circle cx="6" cy="6" r="4" fill="#57794b"/></pattern>
+<pattern id="hatch" width="8" height="8" patternTransform="rotate(30)" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#374c4a"/><path d="M2 0V8" stroke="#bdc9cb" stroke-width="3"/></pattern>
+</defs>
+<path fill="#29472e" d="M0 0H170L48 220L0 207Z"/>
+<path fill="#495334" d="M186 0H520L544 77Z"/>
+<path fill="#415236" d="M558 0H600V254H487L567 102Z"/>
+<path fill="#274c25" d="M0 254V227L52 247L68 217L208 254Z"/>
+<path fill="#656238" d="M227 254L436 229L450 254Z"/>
+<path d="M0 209 Q127 265 308 229 T600 242" fill="none" stroke="#54817b" stroke-width="6"/>
+<path id="parcel" d="M72 196L187 11L532 90L462 205L242 231Z" fill="url(#rows)" stroke="#edf9da" stroke-width="2"/>
+<path d="M140 139L177 77L233 88L248 115L225 151L177 158Z" fill="#f5c56e" fill-opacity=".88" stroke="#fff3be" stroke-width="2"/>
+<path id="veil" d="M285 180 Q365 90 442 118L500 155L462 205L335 220Z" fill="url(#hatch)"/>
+<path id="heavy" d="M95 156L179 25L314 55L266 213L150 206Z" fill="url(#hatch)"/>
+<path d="M185 117L118 73H20" stroke="#fff" stroke-width="2" fill="none"/>
+<rect x="13" y="36" width="130" height="36" rx="4" fill="#0c230f"/>
+<text x="78" y="61" font-family="system-ui" font-size="21" fill="#f7f9ed" text-anchor="middle">West patch</text>
+</svg>
+<div class="row key"><span>Earlier change signal</span><span>Missing in latest view</span></div>
+<div class="pad"><h3>Observation history</h3><ol>
+<li><b>03 JUN</b>Baseline</li><li><b>11 JUN</b>Lower cover</li><li id="lastDay"><b>16 JUN</b><span id="last"></span></li>
+</ol><p class="note" id="timing"></p></div>
+</section>
+<section id="public" class="pad" hidden>
+<div class="eyebrow">Separate survey · 10,000 ha</div><h2>Winter green cover</h2>
+<p>How much arable land had little live green cover on 15 January? This sample includes farms outside the service.</p>
+<div class="bar" aria-label="Survey frame. 12% flagged, 68% other observable land, 20% unassessed."><span>12%</span><span>68%</span><span>20%</span></div>
+<p>Flagged · Other observable land · Unassessed</p>
+<dl>
+<div class="row"><dt>Low cover in flagged land</dt><dd>600 ha</dd></div>
+<div class="row"><dt>Low cover in other visible land</dt><dd>680 ha</dd></div>
+<div class="row"><dt>Low cover in obscured land</dt><dd id="missing"></dd></div>
+</dl>
+<p class="note" id="sample"></p>
+</section>
+<section class="pad" aria-label="Decision controls">
+<div class="eyebrow" id="role"></div>
+<div id="personal">
+<label>Latest evidence<select id="quality">
+<option value="usable">Both areas visible</option>
+<option value="cloud">Patch obscured by cloud</option>
+<option value="reference">Reference hidden</option>
+<option value="late">Review expired</option>
+</select></label>
+<label id="answerLabel"><span id="context"></span><select id="reply"></select></label>
+</div>
+<div id="survey" hidden>
+<label>Evidence for the missing 20%<select id="audit"><option value="yes">150 checks</option><option value="no">No checks</option></select></label>
+<label>Proposed threshold for extra outreach<select id="threshold"><option value="1500">1,500 ha</option><option value="1200">1,200 ha</option><option value="2200">2,200 ha</option></select></label>
+</div>
+<div aria-live="polite" aria-atomic="true" class="result" id="result">
+<div class="eyebrow">Proposed decision</div>
+<h2 id="action"></h2><p id="why"></p>
+</div>
+<p class="note" id="limit"></p>
+</section>
+</div>
+<footer class="row"><span>Illustrations only. Nothing is sent or saved. Each role has a separate example.</span><button type="button" id="reset">Reset example</button></footer>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const set = (id, value) => { byId(id).textContent = value; };
+let mode;
+function choose(role) {
+  mode = role;
+  const policy = role === "policy", wood = role === "wood";
+  document.querySelectorAll("nav button").forEach(button =>
+    button.setAttribute("aria-pressed", String(button.dataset.role === role)));
+  byId("private").hidden = byId("personal").hidden = policy;
+  byId("public").hidden = byId("survey").hidden = !policy;
+  set("intro", policy ? "Decide whether the evidence justifies extra voluntary support. Private replies cannot affect this estimate." :
+    "The satellite picked up a change between two dates. Change the evidence and see what would earn a place on the next round.");
+  set("role", policy ? "Programme decision" : wood ? "Steward’s review" : "Before the next round");
+  set("site", wood ? "Alder Wood · canopy" : "Brook Field · crop cover");
+  set("subject", wood ? "A new opening in the west" : "Lower cover on the west side");
+  set("description", wood ? "The earlier land class and cause are uncertain. Compare dated records before drawing a conclusion." :
+    "The west patch changed more than the rest of the field. Planned work could explain the difference.");
+  byId("parcel").setAttribute("fill", wood ? "url(#trees)" : "url(#rows)");
+  set("context", wood ? "Permitted management record" : "Operator’s private reply");
+  const labels = wood ? ["No shared explanation","Thinning reported","Review requested","Boundary disputed"] :
+    ["No reply yet","Work was planned","Unexpected change","Boundary disputed"];
+  byId("reply").replaceChildren(...labels.map((label, i) => new Option(label, ["none","planned","check","dispute"][i])));
+  ["quality","audit","threshold"].forEach(id => { byId(id).selectedIndex = 0; });
+  update();
+}
+function decision(action, why, hold) {
+  set("action", action);
+  set("why", why);
+  byId("result").classList.toggle("hold", hold);
+}
+function update() {
+  if (mode === "policy") {
+    const checked = byId("audit").value === "yes", trigger = Number(byId("threshold").value);
+    set("missing", checked ? "400 ha" : "Unknown");
+    set("sample", checked ? "650 independently checked cells. Each group is weighted by its share of the catchment." :
+      "500 independently checked cells. The remaining 2,000 ha have no independent evidence.");
+    set("limit", "This estimate concerns live green cover. It cannot establish erosion, fault or compliance.");
+    if (!checked) return decision("Commission missing checks","The range is 1,280–3,280 ha before sampling error. Withhold a catchment estimate until there is evidence from obscured land.",true);
+    const where = trigger < 1403 ? "above" : trigger > 1957 ? "below" : "across";
+    const outcome = {above:"Consider extra outreach",below:"Keep general support",across:"Improve the estimate first"};
+    decision(outcome[where], "Estimated low cover is 1,680 ha. The approximate 95% interval of 1,403–1,957 ha lies " + where +
+      " the proposed threshold. " + (where === "across" ? "More checks of apparently quiet land would help most at equal cost." : "Review survey quality before deciding."),where === "across");
+    return;
+  }
+  const wood = mode === "wood", q = byId("quality").value, reply = byId("reply").value;
+  const gap = q === "cloud" || q === "reference";
+  byId("heavy").style.display = q === "cloud" ? "" : "none";
+  byId("veil").setAttribute("d", q === "reference" ? "M280 35L532 90L462 205L310 222Z" : "M437 204L498 146L462 205Z");
+  byId("lastDay").classList.toggle("gap", gap);
+  set("last", q === "cloud" ? "Patch hidden" : q === "reference" ? "Reference hidden" : "Still lower");
+  set("timing", gap ? "Only the 11 June image shows a comparable change. The latest view cannot confirm persistence." :
+      "First visible after 3 June and by 11 June. The exact time and cause are unknown.");
+  set("limit", wood ? "Only the permitted record is shown. An opening cannot establish unlawful felling." :
+      "No diagnosis or treatment advice. A missing reply remains unknown. Keep routine and essential checks.");
+  if (reply === "dispute") return decision("Pause the case","Resolve the boundary with the authorised parties before making or sharing any recommendation.",true);
+  if (q === "late") return decision("Close as unresolved","The last useful decision date has passed. Keep the observation history and request a fresh comparison if needed.",true);
+  if (gap) return decision("Wait for comparable evidence","Do not rely on this image for a repeat signal. Use an independent record or a normal authorised visit if a decision cannot wait.",true);
+  if (reply === "planned") return decision("Record the explanation","Mark the change as reported work. Suppress repeat messages and agree when to check recovery. The explanation is still unverified.",false);
+  if (reply === "none") return decision("Ask before travelling",wood ? "Ask for an authorised management record. Keep other people's work diaries private." :
+    "Check whether the field was cut. An answer may save a special visit. A missing reply never justifies escalation.",false);
+  decision(wood ? "Request a specialist review" : "Suggest a check on the next round", wood ?
+    "Check authorised records and the earlier land class. Ask a specialist whether an inspection would resolve the difference." :
+    "With permission, compare the west patch with unaffected plants. Record any difference and the optional stop this would replace.",false);
+}
+document.querySelectorAll("nav button").forEach(button => button.onclick = () => choose(button.dataset.role));
+document.querySelectorAll("select").forEach(control => control.onchange = update);
+byId("reset").onclick = () => choose(mode);
+choose("farm");
+</script>
+</body>
+</html>

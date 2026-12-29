@@ -1,0 +1,57 @@
+# Land monitoring product research
+
+Start with the [decision brief](../../Research/LandMonitoring/README.md).
+Preserve the [Cloud Review handoff](2026-12-28-cloud-agreement.md) and all
+earlier evidence. This stream is product discovery. The forest study,
+cloud models, human review and locked evaluation arrangements are unchanged.
+
+## First research cycle
+
+The user requested a comparison of several regions before choosing one.
+The dossier covers East Anglia, Maharashtra, Mato Grosso and western
+Ukraine. Test a private shortlist for discretionary visits, including
+overlooked and obscured areas. Keep the public survey and budget brief
+independent of subscriber activity. No field trial or purchase has been
+authorised by this research.
+
+The preliminary first discovery exercise is a harvest false-alarm check
+in East Anglia. Maharashtra leads with equal weights. The ranking is
+conditional on dated reference quality, inclusive support and local
+partners. None has agreed to participate. The [regional analysis](../../Research/LandMonitoring/01-region-choice.md)
+explains when to change the choice.
+
+The [observation audit](../../Research/LandMonitoring/05-observation-audit.md)
+uses 5,075 public catalogue matches across 24 probe-years, previously
+published cloud counts and WFS count-only requests for 2025 management
+observations. No satellite images, individual farm records or private
+labels were retrieved for it. Keep the small derived summary and code.
+Do not repeat network collection during the overnight review.
+
+## Verification
+
+From `COMP1252-MP` with the project environment active, run sequentially.
+
+```sh
+nice -n 10 python -B Research/LandMonitoring/catalogue.py
+nice -n 10 python -B Research/LandMonitoring/assess.py
+```
+
+Both offline checks passed. The checks covered the 24-row roster, cloud
+threshold ordering, published counts, 375 weighting combinations per
+filter, the policy example and cost calculations. A synthetic leap-year
+check covered duplicate dates and the inclusive 20% threshold. Markdown
+tables, local links and headings were checked. Offline Chrome exercised
+all 38 fictional combinations at 320, 390, 810 and 1,190 pixels and reset
+each role without network requests. The guarded project suite passed all
+474 tests with no skips. No production code changed.
+
+## Continuing the research
+
+Use the [single-night queue and completion log](../../Research/LandMonitoring/overnight.md)
+for completed rounds, gaps and the stopping condition. Read the current
+clock before choosing a task. Only count documented results. At the end
+write the morning synthesis with the actual range of evidence, revised
+recommendation and remaining uncertainties. Check the research notes,
+re-run affected calculations and update this handoff before each verified
+checkpoint. Commit and push only the completed public-safe work to
+`codex/curated-deforestation-pilot`.

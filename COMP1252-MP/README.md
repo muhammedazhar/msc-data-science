@@ -3,6 +3,11 @@
 For continuation with Codex, Gemini Antigravity or another coding agent, start
 with [CONTINUE.md](./CONTINUE.md) on `codex/curated-deforestation-pilot`.
 
+The [land monitoring research](Research/LandMonitoring/README.md) compares
+four possible pilot regions and the needs of farmers, landowners and
+lawmakers. Try the [fictional decision exercise](Research/LandMonitoring/field-round.html)
+in a local browser. The proposed service remains at the discovery stage.
+
 The [project results report](./Docs/ProjectResults.md) summarises training fit,
 held-out screening and the site-09 and Area B observations. See the
 [dissertation results and conclusions](Docs/DissertationResults.md)

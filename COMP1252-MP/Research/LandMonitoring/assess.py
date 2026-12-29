@@ -1,0 +1,106 @@
+"""Recheck published counts, illustrative choices and synthetic costs. Standard library only."""
+from collections import Counter
+import csv
+from itertools import product
+from math import sqrt
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+# Judgements for discovery only, in the order reference, channel, inclusion.
+RATINGS = {
+    "East Anglia": (4, 3, 2),
+    "Maharashtra": (2, 3, 4),
+    "Mato Grosso": (2, 3, 2),
+    "Western Ukraine": (1, 2, 3),
+}
+
+
+def shortlist():
+    with (HERE / "catalogue-summary.csv").open(encoding="utf-8") as handle:
+        data = list(csv.DictReader(handle))
+    def scores(weights, policy="low", ratings=RATINGS):
+        result = {}
+        for name, marks in ratings.items():
+            rows = [r for r in data if r["region"] == name]
+            rate = sum(int(r[policy + "_pairs"]) for r in rows) / sum(int(r["windows"]) for r in rows)
+            result[name] = sum(w*m for w, m in zip(weights, (*marks, 4*rate))) / 4
+        return result
+    default = (40, 25, 15, 20)
+    for weights, rule in [(default, "low"), (default, "loose"), (default, "strict"),
+                          ((25, 25, 25, 25), "low"), ((20, 20, 45, 15), "low")]:
+        print(weights, rule, {k: round(v, 1) for k, v in scores(weights, rule).items()})
+    for region, mark in [("East Anglia", 3), ("East Anglia", 2),
+                         ("Maharashtra", 3), ("Mato Grosso", 4)]:
+        alternatives = {**RATINGS, region: (mark, *RATINGS[region][1:])}
+        print(region, "reference", mark, round(scores(default, ratings=alternatives)[region], 1))
+    for rule in ("low", "strict", "loose"):
+        winners = Counter()
+        for weights in product(range(10, 55, 5), repeat=4):
+            if sum(weights) == 100:
+                table = scores(weights, rule)
+                best = [k for k, v in table.items() if abs(v-max(table.values())) < 1e-9]
+                winners[" + ".join(best)] += 1
+        print(rule, sum(winners.values()), winners)
+
+
+def quality():
+    path = HERE.parents[1] / "Docs/Reviews/UkraineCloudsV1/observations.csv"
+    with path.open(encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    crops = [r for r in rows if r["region"] == "crop"]
+    assert len(crops) == len({(r["site"], r["date"]) for r in crops}) == 149
+    def both(row):
+        return int(row["qa_flagged"]) == 0, int(row["v2_clear"]) == int(row["pixels"])
+    counts = Counter(map(both, crops))
+    assert [counts[key] for key in product((True, False), repeat=2)] == [90, 11, 1, 47]
+    print("Whole crops", counts)
+    contexts = [r for r in rows if r["region"] in ("anchor_context", "control_context")]
+    assert len(contexts) == 26 and {r["site"] for r in contexts} == {"site-09"}
+    pairs = Counter()
+    for day in sorted({r["date"] for r in contexts}):
+        scans = [r for r in contexts if r["date"] == day]
+        assert len(scans) == len({r["region"] for r in scans}) == 2
+        pairs[tuple(all(v) for v in zip(*map(both, scans)))] += 1
+    assert pairs == {(True, True): 7, (False, False): 6}
+    print("Paired contexts", pairs)
+
+
+def policy():
+    strata = [(1200, 200, 100), (6800, 300, 30), (2000, 150, 30)]
+    area = sum(a for a, n, y in strata)
+    estimate = variance = 0
+    for a, n, y in strata:
+        p = y/n
+        estimate += a*p
+        variance += (a/area)**2 * (1-n/(100*a)) * p*(1-p)/(n-1)
+    half = area * 1.96 * sqrt(variance)
+    assert estimate == 1680 and round(half) == 277
+    print("Policy example", estimate, variance, estimate-half, estimate+half)
+
+
+def economics():
+    # All values are hypotheses, GBP, per group per four-week cycle.
+    for minutes in (5, 15, 30):
+        direct = (40 * minutes / 60 + 4) * 30 + 45
+        price = 600
+        margin = price - direct
+        print("Review minutes, direct cost, contribution, price for 40% gross margin",
+              minutes, round(direct), round(margin), round(direct/0.6, 2))
+    for prior in (0.01, 0.05, 0.15):
+        useful = 1000 * prior * 0.8
+        false = 1000 * (1-prior) * 0.05
+        print("Prior, expected useful flags, false flags and precision",
+              prior, useful, false, round(useful/(useful+false), 4))
+    print("Illustrative cluster sample", 1.96**2 * 0.7 * 0.3 / 0.1**2, 1 + (5-1)*0.1)
+    operating = 2 * ((40 * 15 / 60 + 4) * 30 + 45)
+    for checks in (40, 120):
+        print("Pilot checks and cost", checks, operating + (24 + 12) * 30 + checks * 60)
+    print("Minutes per case at 40% gross margin", (600*0.6 - 45 - 4*30) / 30 * 60 / 40)
+
+
+if __name__ == "__main__":
+    quality()
+    shortlist()
+    policy()
+    economics()

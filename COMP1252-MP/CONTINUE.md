@@ -5,6 +5,11 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
+The latest [land monitoring research handoff](Docs/Handoffs/2026-12-29-land-monitoring-research.md)
+describes the four-region comparison, pilot proposal and remaining work.
+Check the [research log](Research/LandMonitoring/overnight.md) for completed
+rounds. This work makes no change to the frozen models or research labels.
+
 The [human and AI agreement dashboard](Docs/Handoffs/2026-12-28-cloud-agreement.md)
 is ready. Use its synthetic demo during review. The human packet is
 unlocked at this checkpoint. Check progress without editing the database.

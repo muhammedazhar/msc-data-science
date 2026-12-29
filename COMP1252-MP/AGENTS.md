@@ -80,3 +80,7 @@
 - Keep [Cloud Review fonts](Solutions/cloud_fonts/README.md) and their
   licence in `Solutions/cloud_fonts/`. Serve the listed assets locally
   and embed them in new standalone reports. Check table alignment offline.
+- Keep [land monitoring product research](Research/LandMonitoring/README.md)
+  separate from the frozen study. Use public summaries or fictional cases
+  for checks. The catalogue and assessment scripts default to offline.
+  Keep private farm records, interviews and raw service responses out of Git.
