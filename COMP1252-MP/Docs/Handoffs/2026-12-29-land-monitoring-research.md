@@ -52,7 +52,8 @@ loops**. The [completion log](../../Research/LandMonitoring/overnight.md)
 replaces the earlier list of 20 independent topics. The baseline does not
 count. Each loop inherits the preceding decision and updates the proposal
 and its test. Resume at the first incomplete number. Loop 12 includes
-the final challenge and morning synthesis. Then pause the heartbeat.
+the final challenge and decision brief before 23:00 GMT on 29 December.
+Run consecutively and retire the schedule when finished.
 Keep the project verification and same-branch checkpoint rules.
 
 ### Loop 01 · 29 December
@@ -63,3 +64,7 @@ the product and trial chapters. The offline calculation checks three
 synthetic cases, with −6, +84 and −36 net minutes. These are examples.
 The next question is which region offers both verifiable changes and
 real discretion to redirect time.
+
+### Loop 02 · 29 December
+
+[Protect scheduled work](../../Research/LandMonitoring/rounds/02.md). Require a real choice inside a protected visit. No region currently qualifies for a live launch. The four-region evidence review and offline slot calculation gave four, zero and three optional checks. Can an operator reply in time without using up the benefit?

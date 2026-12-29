@@ -29,13 +29,13 @@ The question in each row is a starting point. Refine it to address what the prev
 | 09 | How would an independent trial uncover missed cases and harm? | Comparison design, verification effort, sensitivity to clustering and stopping criteria |
 | 10 | Does the buyer still benefit after including human labour, support and false visits? | Price or sponsorship hypothesis, sensitivity, renewal test and conditions to walk away |
 | 11 | Could a cheaper alternative or a more creative approach beat the revised service? | Head-to-head comparison, strongest rival, features to cut and remaining failure risk |
-| 12 | Does the revised idea survive a realistic failure rehearsal and evidence audit? | Final recommendation, first-week test, release gates and morning synthesis |
+| 12 | Does the revised idea survive a realistic failure rehearsal and evidence audit? | Final recommendation, first-week test, release gates and final decision brief |
 
 ## Timing and completion
 
-The existing device schedule wakes every 30 minutes. Count work completed in this chat too. The target is overnight by 07:15 GMT on 30 December. If wakes are missed, resume at the next unfinished number and complete any backlog sequentially at the first opportunity. Be explicit about actual timing. Never fabricate a result to meet the target. No raw imagery, live farms, private data, model changes, outreach, purchases or deployment. Leave all frozen research alone.
+The revised deadline is **before 23:00 GMT on 29 December 2026**. Complete the remaining loops consecutively in the current session, checking each result before proceeding. The times below record documentation of each decision, before its Git checkpoint. Be explicit about actual timing. Never fabricate a result to meet the target. No raw imagery, live farms, private data, model changes, outreach, purchases or deployment. Leave all frozen research alone.
 
-Loop 12 includes the final challenge **and** `morning.md`. Link it from [the decision brief](README.md). Report all 12 decisions, the most important reversals, evidence gaps, region choice and switch conditions, one decision per audience, cost range, a buildable first week and a go, revise or stop recommendation. Deliver the verified result in the originating chat and pause the existing heartbeat. If 12 are already complete, only recover any missing final delivery and pause. No thirteenth loop.
+Loop 12 includes the final challenge **and** `decision.md`. Link it from [the decision brief](README.md). Report all 12 decisions, the most important reversals, evidence gaps, region choice and switch conditions, one decision per audience, cost range, a buildable first week and a go, revise or stop recommendation. Deliver the verified result in the originating chat and retire the schedule on completion. No thirteenth loop.
 
 ## Verified completion log
 
@@ -44,3 +44,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | Loop | London time | What changed | Evidence and next decision |
 | --- | --- | --- | --- |
 | 01 | 29 Dec 2026, 21:27 | Measure the extra contribution of satellite evidence after the same operator call and existing tools. Count only time genuinely saved. | [Test and arithmetic](rounds/01.md) · Which region offers independent evidence and a real choice about visits? |
+| 02 | 29 Dec 2026, 21:33 | Require a real choice inside a protected visit. No region currently qualifies for a live launch. | [Test and decision](rounds/02.md) · Can an operator reply in time without using up the benefit? |

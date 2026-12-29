@@ -59,3 +59,7 @@ Start with **East Anglia for a low-cost test of routine management false alarms*
 | Value | Equal-capacity comparison against the best incumbent and a feasible repeat price | Integrate with that incumbent or stop |
 
 All four currently lack a committed pilot and independent target-event truth. The first commercial market remains open. Keep the geography behind the outcome, safety and affordability tests.
+
+## Protect scheduled work · [loop 02](rounds/02.md)
+
+Before scoring demand, ask an organiser to show two permissible uses of the **same** spare minutes and an independent way of judging both. Prefer a choice within an existing round. Under the example time budget, even ten extra minutes remove one optional check. Keep required visits and probability samples intact. Use East Anglia to test harvest errors first, with Maharashtra as the alternative if it can pass these gates with funded local support.

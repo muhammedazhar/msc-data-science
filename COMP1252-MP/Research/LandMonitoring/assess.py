@@ -109,9 +109,17 @@ def marginal_time():
     print("Break-even minutes per stop for three or one avoided", extra_minutes/3, extra_minutes)
 
 
+def optional_checks():
+    """Loop 02. Floor at whole optional checks after protected work."""
+    counts = [max(0, 120 - 80 - brief) // 10 for brief in (0, 36, 10)]
+    assert counts == [4, 0, 3]
+    print("Optional checks for 0, 36 and 10 minutes preparation", counts)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
     policy()
     economics()
     marginal_time()
+    optional_checks()

@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 01](rounds/01.md).** Freeze the adviser's plan after checking existing tools and making the same short call about planned work. Test whether showing the part of the change that remains unexplained earns a different, better use of the next visit. If the call alone achieves the same result with less work, keep the call. The next loop tests where that decision can actually be studied.
+**Latest decision · [Loop 02](rounds/02.md).** Start with East Anglia as a place to disprove the idea. Verify one genuinely optional check inside a protected visit and two independently checkable alternatives. Move discovery to Maharashtra if it has that evidence and funded access and England does not.
 
 ## What I would build
 
