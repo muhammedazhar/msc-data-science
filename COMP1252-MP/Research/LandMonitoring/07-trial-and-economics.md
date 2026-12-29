@@ -23,6 +23,8 @@ Record role, voluntary consent scope, existing steps, frequency, optional versus
 
 **Target.** An unexpected, spatially coherent change in broad vegetation cover with a specific action still possible within a pre-agreed window. Distinguish three outcomes on separate forms. Did the surface change? Was the change explained by planned work? Did a timely check change a decision? A routine harvest can be a correct detection and a useless visit.
 
+**Control for the phone call.** Both arms get the same access to existing tools and the same optional question about planned work. Record the plan before and after that question, then compare the remaining decisions with and without the added evidence. For a cancelled stop count only travel and effort actually removed from the route. For a replacement stop measure improved outcomes at the same time budget. [Loop 01 worked comparison](rounds/01.md).
+
 **Reference.** Define eligible holdings, crops, event scale, in-season weeks, field boundaries, action window, minimum evidence and cost ceilings with the partner. Freeze a versioned protocol. Label every scheduled field-week as assessable, uncertain or missing. Keep reference conclusions separate from what the system predicted. An owner report alone cannot settle an externally consequential claim.
 
 1. **Discovery replay.** Use 12 fictional or independently documented historical dilemmas. Include errors and abstentions. Simulate the normal process, an incumbent with a diary and the proposed service. Counterbalance presentation order. Identify unwanted work and unsafe interpretations. Do not report predictive accuracy.

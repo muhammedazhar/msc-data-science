@@ -99,8 +99,19 @@ def economics():
     print("Minutes per case at 40% gross margin", (600*0.6 - 45 - 4*30) / 30 * 60 / 40)
 
 
+def marginal_time():
+    """Loop 01. Count only stops saved beyond the same call and existing tools."""
+    extra_minutes = 12 + 8*3
+    scenarios = [(3, 10), (3, 40), (0, 0)]
+    savings = [stops*minutes - extra_minutes for stops, minutes in scenarios]
+    assert savings == [-6, 84, -36]
+    print("Extra minutes saved for adjacent stops, detours and no added value", savings)
+    print("Break-even minutes per stop for three or one avoided", extra_minutes/3, extra_minutes)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
     policy()
     economics()
+    marginal_time()

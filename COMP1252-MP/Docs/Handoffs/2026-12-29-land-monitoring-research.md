@@ -5,7 +5,7 @@ Preserve the [Cloud Review handoff](2026-12-28-cloud-agreement.md) and all
 earlier evidence. This stream is product discovery. The forest study,
 cloud models, human review and locked evaluation arrangements are unchanged.
 
-## First research cycle
+## Initial dossier · baseline 00
 
 The user requested a comparison of several regions before choosing one.
 The dossier covers East Anglia, Maharashtra, Mato Grosso and western
@@ -47,11 +47,19 @@ each role without network requests. The guarded project suite passed all
 
 ## Continuing the research
 
-Use the [single-night queue and completion log](../../Research/LandMonitoring/overnight.md)
-for completed rounds, gaps and the stopping condition. Read the current
-clock before choosing a task. Only count documented results. At the end
-write the morning synthesis with the actual range of evidence, revised
-recommendation and remaining uncertainties. Check the research notes,
-re-run affected calculations and update this handoff before each verified
-checkpoint. Commit and push only the completed public-safe work to
-`codex/curated-deforestation-pilot`.
+The user clarified the scope to exactly **12 sequential product refinement
+loops**. The [completion log](../../Research/LandMonitoring/overnight.md)
+replaces the earlier list of 20 independent topics. The baseline does not
+count. Each loop inherits the preceding decision and updates the proposal
+and its test. Resume at the first incomplete number. Loop 12 includes
+the final challenge and morning synthesis. Then pause the heartbeat.
+Keep the project verification and same-branch checkpoint rules.
+
+### Loop 01 · 29 December
+
+[The first challenge](../../Research/LandMonitoring/rounds/01.md) isolated
+what imagery adds after a diary check and an identical call. It revised
+the product and trial chapters. The offline calculation checks three
+synthetic cases, with −6, +84 and −36 net minutes. These are examples.
+The next question is which region offers both verifiable changes and
+real discretion to redirect time.

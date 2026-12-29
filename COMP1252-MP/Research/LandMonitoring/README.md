@@ -1,6 +1,8 @@
 # Satellite land monitoring · product research
 
-**Decision brief · 29 December 2026 · first research cycle.** [Overnight work log and remaining questions](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
+**Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
+
+**Latest decision · [Loop 01](rounds/01.md).** Freeze the adviser's plan after checking existing tools and making the same short call about planned work. Test whether showing the part of the change that remains unexplained earns a different, better use of the next visit. If the call alone achieves the same result with less work, keep the call. The next loop tests where that decision can actually be studied.
 
 ## What I would build
 
@@ -58,7 +60,7 @@ An illustrative eight-week test of 100 parcels costs **£4,410** for operations,
 | Can the service work economically and fairly? | [07 · Discovery, sampling, thresholds and cost model](07-trial-and-economics.md) |
 | What should change in this repository? | [08 · Reuse, architecture, delivery stages and rollback](08-release-plan.md) |
 | How can we challenge it tomorrow? | [09 · No-data rehearsal and blank decision record](09-rehearsal.md) |
-| What will the next research rounds test? | [Challenge queue and completion log](overnight.md) |
+| What changed across the 12 loops? | [Decision sequence and verified completion log](overnight.md) |
 
 ## Evidence standard and limits
 

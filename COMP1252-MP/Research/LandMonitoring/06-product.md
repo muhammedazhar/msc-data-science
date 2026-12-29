@@ -2,6 +2,8 @@
 
 A farmer can explain a change in a sentence that a satellite cannot explain in a year. A satellite can look across hundreds of places that a farmer cannot visit in a day. Let each do what they are good at. Start with one weekly briefing for someone who already plans visits. Keep essential, safety-related and regulatory inspections outside the ranking.
 
+**First version after [loop 01](rounds/01.md).** Give the adviser an extra comparison only where a decision remains after ordinary checks. Show the operation reported, any visible change beyond its footprint and which parts could not be compared. For example, a cut reported in the west could explain the average decline while a separate patch in the east needs a check. Where only a whole-field answer is available, retain uncertainty about the extent. Count the value of the extra comparison separately from the benefit of a phone call.
+
 ## A day in the proposed service
 
 Fictional example. A farmer and adviser agree which whole fields to cover, when the adviser normally visits and what changes would matter. The adviser records their intended stops **before** opening the brief. Each candidate needs a decision, an expiry time and someone authorised to act. A partner can use existing field IDs, a spreadsheet, a printed sheet or a low-bandwidth phone call.
