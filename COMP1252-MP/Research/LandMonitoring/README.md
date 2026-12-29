@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 10](rounds/10.md).** Do not sell a subscription on the present assumptions. Extra support brings the illustrative four-week cost to £555 and the buyer’s benefit to £540 before fees. First test a lighter service and price independent evaluation separately.
+**Latest decision · [Loop 11](rounds/11.md).** Test one optional swap on paper. Name the check it would replace, the evidence needed to justify that swap and the available minutes. If an ordinary diary or the existing tool does the job, stop the separate build.
 
 ## What I would build
 

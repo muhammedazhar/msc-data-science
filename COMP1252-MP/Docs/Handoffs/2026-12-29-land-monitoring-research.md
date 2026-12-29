@@ -100,3 +100,7 @@ real discretion to redirect time.
 ### Loop 10 · 29 December
 
 [Separate the buyer’s return from the cost of evaluation](../../Research/LandMonitoring/rounds/10.md). The worked buyer and seller figures have no viable price overlap, even before development. Reproduced £540 buyer benefit, £555 provider cost, a £925 target fee and £17,310 stress budget. These are assumptions. What cheaper method could preserve the benefit?
+
+### Loop 11 · 29 December
+
+[Ask for one comparison that could change a visit](../../Research/LandMonitoring/rounds/11.md). Compare one possible swap with a rotating check, an incumbent tool and a full list. The narrower offer still fails on travel savings alone. The clock example gave three, three, two and zero checks. Eight cases cost an illustrative £315 yet cannot yield the twelve saved detours needed at £525. Can the proposal survive a combined failure rehearsal?

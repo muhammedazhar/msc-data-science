@@ -1,6 +1,6 @@
 # The service to test · which checks are worth the next two hours?
 
-A farmer can explain a change in a sentence that a satellite cannot explain in a year. A satellite can look across hundreds of places that a farmer cannot visit in a day. Let each do what they are good at. Start with one weekly briefing for someone who already plans visits. Keep essential, safety-related and regulatory inspections outside the ranking.
+A farmer can explain a change in a sentence that a satellite cannot explain in a year. A satellite can look across hundreds of places that a farmer cannot visit in a day. Let each do what they are good at. Begin with one optional decision in a weekly briefing for someone who already plans visits. Keep essential, safety-related and regulatory inspections outside the ranking.
 
 **First version after [loop 01](rounds/01.md).** Give the adviser an extra comparison only where a decision remains after ordinary checks. Show the operation reported, any visible change beyond its footprint and which parts could not be compared. For example, a cut reported in the west could explain the average decline while a separate patch in the east needs a check. Where only a whole-field answer is available, retain uncertainty about the extent. Count the value of the extra comparison separately from the benefit of a phone call.
 
@@ -21,7 +21,7 @@ The first three are separate examples. One person's access never grants the othe
 
 > **Brook Field · west block · check at the next agreed visit**
 >
-> Green cover was lower on 11 and 16 June than on 3 June. The same area could be compared on all three dates. A recent cut could also explain this. Please check the work diary first. If unexplained, compare plants inside and outside the patch during your normal visit.
+> Green cover was lower on 11 and 16 June than on 7 June. The same area could be compared on all three dates. A recent cut could also explain this. Please check the work diary first. If unexplained, compare plants inside and outside the patch during your normal visit.
 >
 > Last image 16 June. Review by 20 June. If the evidence gets too old, we will mark it unresolved. You can correct the boundary or decline to respond.
 
@@ -79,3 +79,7 @@ Fictional example. A special visit costs £60. A call costs £4 in combined time
 | Radar-first community monitoring | Persistent optical gaps make the service late | Admit only after a region-specific false-alarm and time-to-useful-answer comparison. Include fields the model cannot cover. |
 | Public sampling and coverage service | The real buyer is a policy team that needs unbiased measurements | Show two anonymised briefs with different missingness to decision makers. If survey procurement improves, fund this as a separate programme. |
 | Bespoke model or finer imagery from day one | The action depends on sub-field detail or a narrow time window | Obtain paired lawful examples and compare the **change in decisions per extra pound**. Quit if field geometry or latency still excludes the user. |
+
+## Ask for one comparison that could change a visit · [loop 11](rounds/11.md)
+
+Keep a rotating check of an overlooked place, all required stops and a separate independent audit. Ask the adviser to name one unresolved choice and its alternative before revealing the image. Return a dated comparison only if it could change that choice. The screen should fit on a printed sheet. Use the group’s existing tool if it can do this within the same time, with comparable misses and fewer costs.

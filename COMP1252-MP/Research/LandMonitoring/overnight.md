@@ -53,3 +53,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | 08 | 29 Dec 2026, 21:39 | Budget requests and processing separately. Late imagery can update history only. | [Test and decision](rounds/08.md) · How can a trial detect misses and misleading exclusions? |
 | 09 | 29 Dec 2026, 21:40 | Test the union of both methods’ recommendations and sample the rest. Keep unknown outcomes explicit. | [Test and decision](rounds/09.md) · Who would pay for verification and support? |
 | 10 | 29 Dec 2026, 21:40 | The worked buyer and seller figures have no viable price overlap, even before development. | [Test and decision](rounds/10.md) · What cheaper method could preserve the benefit? |
+| 11 | 29 Dec 2026, 21:41 | Compare one possible swap with a rotating check, an incumbent tool and a full list. The narrower offer still fails on travel savings alone. | [Test and decision](rounds/11.md) · Can the proposal survive a combined failure rehearsal? |

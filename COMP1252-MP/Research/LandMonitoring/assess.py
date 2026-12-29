@@ -248,6 +248,21 @@ def two_ledgers():
     print("Provider cost, target fee, buyer benefit, trial stress cost", cost, price, benefit, stress)
 
 
+def single_choice():
+    """Loop 11. Model time on the round separately from provider preparation."""
+    from math import ceil
+
+    spare = 120 - 80 - 5
+    slots = [max(0, spare - extra) // 10 for extra in (0, 5, 6, 36)]
+    assert slots == [3, 3, 2, 0] and 36 > spare
+    cost = 4 * 30 + 45 + 90 + 8 * 15 / 60 * 30
+    price = cost / 0.6
+    detours = ceil((price + 180) / 60)
+    assert (cost, price, detours) == (315, 525, 12)
+    assert 8 * 60 < price + 180
+    print("Available checks, provider cost, price and required detours", slots, cost, price, detours)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -263,3 +278,4 @@ if __name__ == "__main__":
     supply_limits()
     verification_limits()
     two_ledgers()
+    single_choice()
