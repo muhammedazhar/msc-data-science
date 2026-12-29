@@ -1,6 +1,8 @@
 # Land monitoring product research
 
-Start with the [decision brief](../../Research/LandMonitoring/README.md).
+All twelve loops are complete. Start with the [final decision](../../Research/LandMonitoring/decision.md)
+and [printable rehearsal](../../Research/LandMonitoring/field-card.md).
+The [research index](../../Research/LandMonitoring/README.md) links the full dossier.
 Preserve the [Cloud Review handoff](2026-12-28-cloud-agreement.md) and all
 earlier evidence. This stream is product discovery. The forest study,
 cloud models, human review and locked evaluation arrangements are unchanged.
@@ -45,15 +47,15 @@ all 38 fictional combinations at 320, 390, 810 and 1,190 pixels and reset
 each role without network requests. The guarded project suite passed all
 474 tests with no skips. No production code changed.
 
-## Continuing the research
+## Completed research sequence
 
 The user clarified the scope to exactly **12 sequential product refinement
 loops**. The [completion log](../../Research/LandMonitoring/overnight.md)
 replaces the earlier list of 20 independent topics. The baseline does not
 count. Each loop inherits the preceding decision and updates the proposal
-and its test. Resume at the first incomplete number. Loop 12 includes
-the final challenge and decision brief before 23:00 GMT on 29 December.
-Run consecutively and retire the schedule when finished.
+and its test. The deadline was brought forward to 23:00 GMT on 29 December.
+The final challenge and decision brief close this sequence. The next proposed
+work is a rehearsal, subject to separate agreement. No further loops are due.
 Keep the project verification and same-branch checkpoint rules.
 
 ### Loop 01 · 29 December
@@ -104,3 +106,7 @@ real discretion to redirect time.
 ### Loop 11 · 29 December
 
 [Ask for one comparison that could change a visit](../../Research/LandMonitoring/rounds/11.md). Compare one possible swap with a rotating check, an incumbent tool and a full list. The narrower offer still fails on travel savings alone. The clock example gave three, three, two and zero checks. Eight cases cost an illustrative £315 yet cannot yield the twelve saved detours needed at £525. Can the proposal survive a combined failure rehearsal?
+
+### Loop 12 · 29 December
+
+[Recheck before changing the visit](../../Research/LandMonitoring/rounds/12.md). Complete the test by verifying a printed comparison at the point of use. If it is stale or the check cannot fit, stay with the ordinary authorised round. The offline rehearsal returned one comparison, four unknowns, three usual plans, two holds and two withdrawals. The revised 72-check budget reproduced £6,030 and £10,782. Offline checks and all 474 guarded project tests passed. The next proposed step is a fictional paper rehearsal. No launch or field work was authorised.

@@ -263,6 +263,60 @@ def single_choice():
     print("Available checks, provider cost, price and required detours", slots, cost, price, detours)
 
 
+def combined_rehearsal():
+    """Loop 12. Exercise a paper decision rule with fictional inputs only."""
+    # Days relative to route freeze. The two blocks must remain in all three views.
+    good = {"permitted": True, "disputed": False, "current_source": True,
+            "ages": (13, 6, 2), "received": True, "overlap": True,
+            "unexplained": True, "discretion": True, "minutes": 5,
+            "issued": False, "confirmed_current": True}
+
+    def review(case):
+        if case["issued"] and (case["disputed"] or not case["current_source"]
+                               or not case["permitted"]):
+            return "withdraw"
+        if not case["permitted"] or case["disputed"]:
+            return "hold"
+        if not case["current_source"] or not case["received"] or not case["overlap"]:
+            return "unknown"
+        dates = case["ages"]
+        if (len(set(dates)) != 3 or max(dates) > 14 or min(dates) > 7 or min(dates) < 0):
+            return "unknown"
+        if not case["confirmed_current"]:
+            return "hold"
+        if not case["unexplained"] or not case["discretion"] or case["minutes"] > 5:
+            return "usual"
+        return "compare"
+
+    scenarios = [
+        ({}, "compare"),
+        ({"received": False}, "unknown"),
+        ({"ages": (13, 2, 2)}, "unknown"),
+        ({"ages": (13, 10, 8)}, "unknown"),
+        ({"overlap": False}, "unknown"),
+        ({"unexplained": False}, "usual"),
+        ({"discretion": False}, "usual"),
+        ({"minutes": 6}, "usual"),
+        ({"issued": True, "confirmed_current": False}, "hold"),
+        ({"disputed": True}, "hold"),
+        ({"issued": True, "current_source": False}, "withdraw"),
+        ({"issued": True, "permitted": False, "disputed": True,
+          "current_source": False, "received": False}, "withdraw"),
+    ]
+    outcomes = [review({**good, **changes}) for changes, _ in scenarios]
+    assert outcomes == [expected for _, expected in scenarios]
+    print("Synthetic paper decisions", dict(Counter(outcomes)))
+
+    # Two rounds weekly for eight weeks, at most two distinct choices per round.
+    rounds = 2 * 8
+    reviewed = 2 * rounds + 40
+    fixed = 2 * 315 + 36 * 30
+    budgets = [fixed + reviewed * unit for unit in (60, 126)]
+    assert (35 - 15) // 10 == 2
+    assert reviewed == 72 and budgets == [6030, 10782]
+    print("Narrower eight-week example, checks and two cost assumptions", reviewed, budgets)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -279,3 +333,4 @@ if __name__ == "__main__":
     verification_limits()
     two_ledgers()
     single_choice()
+    combined_rehearsal()

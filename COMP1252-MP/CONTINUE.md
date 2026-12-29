@@ -7,8 +7,9 @@ point works for Codex, Gemini Antigravity or another agent without chat history.
 
 The latest [land monitoring research handoff](Docs/Handoffs/2026-12-29-land-monitoring-research.md)
 describes the four-region comparison, pilot proposal and remaining work.
-Check the [research log](Research/LandMonitoring/overnight.md) for completed
-rounds. This work makes no change to the frozen models or research labels.
+All [12 research loops](Research/LandMonitoring/overnight.md) are complete.
+The [decision](Research/LandMonitoring/decision.md) recommends a paper
+rehearsal. No live pilot has been authorised. The frozen study is unchanged.
 
 The [human and AI agreement dashboard](Docs/Handoffs/2026-12-28-cloud-agreement.md)
 is ready. Use its synthetic demo during review. The human packet is

@@ -83,4 +83,6 @@
 - Keep [land monitoring product research](Research/LandMonitoring/README.md)
   separate from the frozen study. Use public summaries or fictional cases
   for checks. The catalogue and assessment scripts default to offline.
+  The [twelve-loop decision](Research/LandMonitoring/decision.md) and
+  [paper exercise](Research/LandMonitoring/field-card.md) are proposals only.
   Keep private farm records, interviews and raw service responses out of Git.

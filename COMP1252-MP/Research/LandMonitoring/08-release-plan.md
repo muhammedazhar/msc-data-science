@@ -80,7 +80,7 @@ The weeks are planning estimates conditional on access, tooling and the crop cal
 | Survey lacks independent checks in obscured areas | Withhold the full-area point estimate, show sensitivity bounds and recommend sampling. |
 | Input service goes down or the model version is withdrawn | Display stale or unknown, withdraw affected cases, fall back to the prior authorised manual process. |
 
-**Rollback.** A named operator can switch off recommendations while leaving read-only case history and corrections available to authorised people. Quarantine the affected build, identify dependent reports, notify only permitted recipients, offer correction and require a safe replay before re-enabling. Rehearse this before charging anyone.
+**Rollback.** A named operator can switch off recommendations while leaving read-only case history and corrections available to authorised people. Quarantine the affected build, identify dependent reports, issue required withdrawal notices without disclosing new material, offer corrections to authorised people and require a safe replay before re-enabling. Rehearse this before charging anyone.
 
 ## Operate through missing and corrected inputs · [loop 08](rounds/08.md)
 

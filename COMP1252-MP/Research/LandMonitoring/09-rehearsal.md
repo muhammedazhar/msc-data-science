@@ -4,7 +4,7 @@
 
 ## Materials and timing
 
-Use the list below, a blank sheet and the [interactive exercise](field-round.html). Agree that declining or changing an answer is fine. Do not request personal details, real locations, photos or access credentials. Use a local language facilitator if needed. Preserve the distinction between a role-play and a real decision. Confirm any research ethics or consent requirements before recruiting people.
+Use the list below, a [printable comparison sheet](field-card.md) and the [interactive exercise](field-round.html). Agree that declining or changing an answer is fine. Do not request personal details, real locations, photos or access credentials. Use a local language facilitator if needed. Preserve the distinction between a role-play and a real decision. Confirm any research ethics or consent requirements before recruiting people.
 
 - **Minutes 0–5.** Ask how the participant normally chooses their next visits or allocates advice. What cannot wait? What is already mandatory? What evidence would they trust?
 - **Minutes 5–15.** Give one role's four dilemmas. Include two discretionary inspection slots for private roles, or one extra survey budget for the analyst. Ask for a plan, the unanswered question and what they would decline to do. Record minutes, including calls. No prototype yet.
@@ -42,7 +42,7 @@ This walkthrough intentionally reveals information in stages. To estimate relati
 | L1 | The date of the opening and earlier forest class are not independently confirmed. | Request permitted historic evidence. No legal or causal conclusion. |
 | L2 | The tenant disputes the polygon and has not authorised sharing the diary. | Freeze the disputed recommendation. Resolve mapping and permissions. Do not expose the diary. |
 | L3 | The west extension is visible on a second date but the comparison area is now shadowed. | Keep the explanation scoped to the east. Hold the west inference and seek a valid comparison. |
-| L4 | The corrected source removes the patch. A printed report was already shared. | Withdraw the finding, notify authorised recipients, log any unreachable copy and preserve the correction. |
+| L4 | The corrected source removes the patch. A printed report was already shared. | Withdraw the finding, trace previous recipients, issue appropriate notices, log any unreachable copy and preserve the correction. |
 | P1 | An independent sample estimates 1,680 ha with a 95% interval of about 1,400–1,960 ha. | Recognise that the interval crosses the threshold. Consider more evidence and reversible general support. |
 | P2 | Usable observation days tripled and a different detector was introduced. | Avoid a trend claim. Require comparable reprocessing and independent estimates. |
 | P3 | A named holding could be isolated by subtracting previously released totals. | Withhold or coarsen the release, check linked disclosures and explain suppressed coverage. |
@@ -66,3 +66,7 @@ Use one row per version of a decision. A local private trial would need its own 
 | Preference for current process, proposed approach or neither, and why | |
 
 **Stop conditions.** A tester taking an unknown as an all-clear, proposing an automatic penalty, disclosing another party's information or displacing a mandatory check identifies a design problem. Change that part and repeat with a new case. If the only benefit comes from asking about planned work, test a call script before building the satellite feed.
+
+## Recheck before changing the visit · [loop 12](rounds/12.md)
+
+Use the [printable sheet](field-card.md) to compare a numbered proposal against the ordinary plan. Rehearse a delayed image, a withdrawn source, a disputed boundary and a disconnected recipient on one round. Keep authorisation and evidence checks independent. Escalate unresolved withdrawals. Before any funded pilot, review the [revised budget and decision criteria](decision.md).

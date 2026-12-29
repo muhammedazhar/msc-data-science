@@ -1,12 +1,12 @@
 # Satellite land monitoring · product research
 
-**Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
+**[Read the final recommendation](decision.md)** · [Print the field sheet](field-card.md) · [12 verified loops](overnight.md) · [Interactive exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 11](rounds/11.md).** Test one optional swap on paper. Name the check it would replace, the evidence needed to justify that swap and the available minutes. If an ordinary diary or the existing tool does the job, stop the separate build.
+**Latest decision · [Loop 12](rounds/12.md).** All 12 loops are complete. Rehearse one optional field check in East Anglia, using a dated comparison that can be withdrawn. Keep the ordinary route if it cannot be revalidated. Hold commercial release and new model work until an independent trial shows the improvement justifies the cost.
 
 ## What I would build
 
-**Help someone decide where their next two hours in the field will do the most good.** Start with a weekly sheet for an adviser or farmer group. It names the few places worth checking, the places the satellite could not assess, the easiest question that could avoid a trip, and what changed since the previous round. Each recommendation expires. Each correction follows the report.
+**Help someone decide where their next two hours in the field will do the most good.** Start with a single paper comparison for one optional check on a scheduled visit. Show the alternative it would displace, the part of the change that work records do not explain, any gaps and the deadline. Confirm the version before changing plans. Keep the original visit if there is no useful choice.
 
 A farmer might recognise a planned cut in seconds. A steward might use the same style of comparison to request an independent inspection of a woodland opening. A lawmaker needs a separate, representative estimate to decide where extra support would help. Keep those three decisions connected by the quality of the evidence and separated by permission.
 
@@ -45,7 +45,7 @@ Open [field-round.html](field-round.html) from the local checkout in a browser. 
 
 **Spend the first week on the decision.** Rehearse 12 cases, verify whether a group has discretionary visits and ordinary work records, and price a manual brief. If asking about planned work solves the problem, keep the call script. No imagery purchase or new training is justified yet.
 
-An illustrative eight-week test of 100 parcels costs **£4,410** for operations, setup, analysis and 40 sampled checks, or **£9,210** for 80 candidate and 40 additional checks. These are scenario calculations before software development and other exclusions. Neither budget establishes performance. [Cost assumptions and stop rules](07-trial-and-economics.md).
+The revised [eight-week illustration](decision.md#what-it-would-cost) tests one decision per round and funds 72 assessments. It costs **£6,030 or £10,782** under different verification assumptions before development and other exclusions. The [earlier full-list examples](07-trial-and-economics.md) use different workloads. The buyer and seller arithmetic does not yet justify charging for the service.
 
 ## Reading guide
 
@@ -59,7 +59,7 @@ An illustrative eight-week test of 100 parcels costs **£4,410** for operations,
 | What should the product do? | [06 · Decisions, service rules and alternatives](06-product.md) |
 | Can the service work economically and fairly? | [07 · Discovery, sampling, thresholds and cost model](07-trial-and-economics.md) |
 | What should change in this repository? | [08 · Reuse, architecture, delivery stages and rollback](08-release-plan.md) |
-| How can we challenge it tomorrow? | [09 · No-data rehearsal and blank decision record](09-rehearsal.md) |
+| How can we challenge it in a rehearsal? | [09 · No-data rehearsal and blank decision record](09-rehearsal.md) |
 | What changed across the 12 loops? | [Decision sequence and verified completion log](overnight.md) |
 
 ## Evidence standard and limits
