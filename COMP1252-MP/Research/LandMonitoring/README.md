@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 07](rounds/07.md).** Keep the lawmaker’s sample wholly independent. In the fictional winter decision, 100 extra checks on quiet land improve precision most, yet every tested allocation still leaves the funding threshold inside the interval.
+**Latest decision · [Loop 08](rounds/08.md).** Start with Level-2A quality screening. Keep V2 behind a separately validated Level-1C reader. Reject over-budget work in advance. If both optical and radar feeds fail, keep the existing plan, label the gap and preserve survey denominators.
 
 ## What I would build
 

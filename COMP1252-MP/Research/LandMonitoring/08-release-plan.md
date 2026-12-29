@@ -81,3 +81,7 @@ The weeks are planning estimates conditional on access, tooling and the crop cal
 | Input service goes down or the model version is withdrawn | Display stale or unknown, withdraw affected cases, fall back to the prior authorised manual process. |
 
 **Rollback.** A named operator can switch off recommendations while leaving read-only case history and corrections available to authorised people. Quarantine the affected build, identify dependent reports, notify only permitted recipients, offer correction and require a safe replay before re-enabling. Rehearse this before charging anyone.
+
+## Operate through missing and corrected inputs · [loop 08](rounds/08.md)
+
+Set a provisional ceiling of 8,000 general-tier requests and 8,000 processing units per month including retries. Check entitlements and minute limits first. Retain the planned sample during outages, freeze the decision on time and never treat a missing source as a clear field. Measure the cost of manual recovery independently.

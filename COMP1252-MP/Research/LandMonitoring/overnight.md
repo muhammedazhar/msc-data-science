@@ -50,3 +50,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | 05 | 29 Dec 2026, 21:36 | Replace annual eligibility with a common patch, a comparable reference and a decision deadline. | [Test and decision](rounds/05.md) · How much visible change can ordinary work explain? |
 | 06 | 29 Dec 2026, 21:37 | Require spatially matched explanations and a separate whole-field check. | [Test and decision](rounds/06.md) · How should a public survey handle quiet and unknown ground? |
 | 07 | 29 Dec 2026, 21:38 | Prioritise unresolved reference work and measure the gain from sampling apparently quiet land. | [Test and decision](rounds/07.md) · Which service dependencies can create misleading gaps? |
+| 08 | 29 Dec 2026, 21:39 | Budget requests and processing separately. Late imagery can update history only. | [Test and decision](rounds/08.md) · How can a trial detect misses and misleading exclusions? |

@@ -88,3 +88,7 @@ real discretion to redirect time.
 ### Loop 07 · 29 December
 
 [Spend the survey budget where uncertainty changes the vote](../../Research/LandMonitoring/rounds/07.md). Prioritise unresolved reference work and measure the gain from sampling apparently quiet land. The sampling calculation verified half-widths of 273, 252 and 265 ha and the separate missing-data scenarios. Which service dependencies can create misleading gaps?
+
+### Loop 08 · 29 December
+
+[Operate through missing and corrected inputs](../../Research/LandMonitoring/rounds/08.md). Budget requests and processing separately. Late imagery can update history only. Offline examples reproduced 1,440, 3,840 and 15,360 units and the effect of missing or doubling a radiometric offset. No data were ordered. How can a trial detect misses and misleading exclusions?

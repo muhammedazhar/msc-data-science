@@ -201,6 +201,22 @@ def survey_budget():
     print("Survey half-widths, and conditional missingness scenarios in hectares", widths, scenarios)
 
 
+def supply_limits():
+    """Loop 08. One sample, 16-bit outputs, no additional multipliers."""
+    plans = [(512, [6]), (512, [6, 10]), (1024, [6, 10])]
+    jobs = 100 * 6 * 1.2
+    loads = [(jobs * len(bands), jobs * (side / 512)**2 * sum(bands) / 3)
+             for side, bands in plans]
+    assert loads == [(720, 1440), (1440, 3840), (1440, 15360)]
+    assert [max(plan) <= 8000 for plan in loads] == [True, True, False]
+    values = []
+    for count in (1, 0, 2):
+        red, nir = [(dn - 1000 * count) / 10000 for dn in (3000, 7000)]
+        values.append(round((nir - red) / (nir + red), 3))
+    assert values == [0.5, 0.4, 0.667]
+    print("Monthly requests and units, NDVI with one, zero and two corrections", loads, values)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -213,3 +229,4 @@ if __name__ == "__main__":
     visibility()
     residual_change()
     survey_budget()
+    supply_limits()
