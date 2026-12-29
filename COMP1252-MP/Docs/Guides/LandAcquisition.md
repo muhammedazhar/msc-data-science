@@ -59,6 +59,42 @@ Open `index.html` in the fresh output folder. Compare `original` with `assisted`
 
 Only the first two options supply decision measurements. The [protocol](../../Research/LandMonitoring/acquisition/protocol.md) explains the gates. `compare` retains the original optical threshold. `review_radar` only offers an extra desk check when `review` was the previous action. It never clears a cloud flag or reallocates a visit. Preserve human checks, disputes and withdrawals. Times on historical files approximate availability. Actual first delivery, harvest dates and field truth remain unknown.
 
+## Morning radar replay
+
+Read the [timing results](../../Research/LandMonitoring/delivery/README.md)
+and [protocol](../../Research/LandMonitoring/delivery/protocol.md). Run the
+following in order from `COMP1252-MP` with the project environment active.
+The original acquisition must pass its snapshot check. The paths below
+use the retained local copy and the original 32 optical masks. A fresh
+checkout needs those inputs restored first.
+
+```sh
+base=Datasets/LandMonitoring
+trial="$base/delivery-v1"
+python -B Research/LandMonitoring/delivery/collect.py \
+  --original "$base/acquisition-v1/verified" \
+  --cache "$trial/cache-direct" --output "$trial/recheck"
+python -B Research/LandMonitoring/delivery/compare.py \
+  --original "$base/acquisition-v1/verified" \
+  --masks "$base/east-anglia-v1/inputs" \
+  --delivery "$trial/recheck" --output "$trial/review"
+```
+
+Both commands default to offline operation. Always choose new output directories.
+Open `$trial/review/index.html` locally. `decisions.csv` shows both deadlines
+in UTC, `timings.csv` has one row per acquisition, and `evidence.json` records
+the eligible pairs. Network times in an offline replay come from the original
+receipts. The replay itself makes no requests.
+
+For fresh timings use a new cache path and add `--download` to the first
+command. Optionally set `--recent-until` to a UTC time in ISO 8601 format
+ending in Z. This anchors a separate seven-day AWS search, defaulting to
+`2026-12-29T22:49:00Z`. Its latest pass stays outside the score. The collector
+has a five-minute limit and the comparison has a two-minute limit. Both
+use the same single-worker resource guard. Changed upstream files or an
+incomplete inventory can stop verification. Preserve the previous run and
+investigate any mismatch before comparing results.
+
 ## How to extend it
 
 The design applies [Hunt and Thomas's programming principles](https://books.pragprog.com/tips/) in a small working pipeline.

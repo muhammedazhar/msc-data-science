@@ -103,3 +103,9 @@
   under `Datasets/LandMonitoring/`. Preserve the benchmark roster, timings
   and optical rules. Keep annual or undated evidence separate from decisions.
   Verify complete replays with [the offline check](Research/LandMonitoring/acquisition/README.md#verification).
+- For the [morning radar replay](Docs/Guides/LandAcquisition.md#morning-radar-replay)
+  run `Research/LandMonitoring/delivery/collect.py` then `compare.py` sequentially
+  from this folder. Keep the original roster, sensing windows and archive
+  receipts fixed. Use new outputs and a fresh cache for new measurements.
+  Keep publication, file version, actual retrieval and field outcome separate.
+  Never mix processing chains in a pair or count a catalogue match as a review.

@@ -5,8 +5,14 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Start with the [East Anglia acquisition handoff](Docs/Handoffs/2026-12-29-land-acquisition.md)
-and [replay guide](Docs/Guides/LandAcquisition.md). The [verified comparison](Research/LandMonitoring/acquisition/README.md)
+Start with the [morning radar handoff](Docs/Handoffs/2026-12-29-radar-delivery.md)
+and [timing results](Research/LandMonitoring/delivery/README.md). Two pairs
+added six potential radar reviews at 08:00 UK time. First usable receipt
+and field benefit still need prospective measurement.
+
+The [East Anglia acquisition handoff](Docs/Handoffs/2026-12-29-land-acquisition.md)
+and [replay guide](Docs/Guides/LandAcquisition.md) cover the original run.
+The [verified comparison](Research/LandMonitoring/acquisition/README.md)
 found two timely opportunities out of twelve, unchanged with radar.
 The public retrieval and local replay are separate from the frozen MSc evaluation.
 

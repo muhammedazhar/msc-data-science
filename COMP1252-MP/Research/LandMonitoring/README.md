@@ -1,5 +1,7 @@
 # Satellite land monitoring · product research
 
+**[Morning radar results and delivery measurements](delivery/README.md)** · At 08:00 UK time, Microsoft and the direct UK archive together supported six extra radar reviews across two passes with suitable references. Historical file times give an estimate. The proposed field trial needs actual receipts.
+
 **[Free data acquisition and replay](acquisition/README.md)** · [Run the pipeline](../../Docs/Guides/LandAcquisition.md). Two of twelve comparisons were supported on time. Radar pairs for six other assessments missed the archive cut-offs.
 
 **[Read the final recommendation](decision.md)** · [Print the field sheet](field-card.md) · [12 verified loops](overnight.md) · [Interactive exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)

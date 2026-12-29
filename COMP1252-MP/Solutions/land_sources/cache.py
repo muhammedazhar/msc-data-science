@@ -16,6 +16,8 @@ from .radar import HOST
 
 LIMIT = 8 * 2**20
 HOSTS = {HOST, "planetarycomputer.microsoft.com", "sentinel-cogs.s3.us-west-2.amazonaws.com",
+         "sentinel-s1-l1c.s3.eu-central-1.amazonaws.com", "catalogue.dataspace.copernicus.eu",
+         "dap.ceda.ac.uk", "api.stac.ceda.ac.uk",
          "landsatlook.usgs.gov", "cmr.earthdata.nasa.gov", "services2.arcgis.com",
          "environment.data.gov.uk", "earth-search.aws.element84.com", "data.source.coop"}
 
@@ -61,8 +63,12 @@ class Cache:
         if not path.exists():
             if not self.download:
                 raise FileNotFoundError("Missing cache entry " + key)
+            started = iso(datetime.now(timezone.utc))
+            before = time.perf_counter()
             data, info = self._fetch(url, bounds)
+            elapsed = time.perf_counter() - before
             record = dict(request=request, **info, sha256=sha256(data).hexdigest(),
+                          started=started, seconds=round(elapsed, 6),
                           fetched=iso(datetime.now(timezone.utc)), length=len(data))
             self.root.mkdir(parents=True, exist_ok=True)
             with TemporaryDirectory(dir=self.root) as temp:
@@ -122,7 +128,9 @@ class Cache:
                             or int(info.get("Content-Length", len(data))) != len(data)):
                         raise OSError("Unexpected response length")
                     modified = info.get("Last-Modified")
+                    created = info.get("x-ms-creation-time")
                     return data, dict(size=size or len(data), etag=info.get("ETag"),
+                                      created=iso(parsedate_to_datetime(created)) if created else None,
                                       modified=iso(parsedate_to_datetime(modified)) if modified else None)
             except (requests.RequestException, HTTPError):
                 if attempt:

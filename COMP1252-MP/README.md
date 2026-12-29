@@ -3,6 +3,11 @@
 For continuation with Codex, Gemini Antigravity or another coding agent, start
 with [CONTINUE.md](./CONTINUE.md) on `codex/curated-deforestation-pilot`.
 
+The [08:00 East Anglia replay](Research/LandMonitoring/delivery/README.md)
+compares five free Sentinel-1 sources. With two radar archives, potential
+review coverage increased from 2 to 8 of 12 checks. Field outcomes remain
+unknown. [Replay the timing experiment](Docs/Guides/LandAcquisition.md#morning-radar-replay).
+
 The [East Anglia data pipeline](Docs/Guides/LandAcquisition.md) acquires
 free imagery and local context, records provenance and replays the
 original decision deadlines offline. Run `python -B Solutions/acquire_land.py --help`
