@@ -92,3 +92,7 @@ real discretion to redirect time.
 ### Loop 08 · 29 December
 
 [Operate through missing and corrected inputs](../../Research/LandMonitoring/rounds/08.md). Budget requests and processing separately. Late imagery can update history only. Offline examples reproduced 1,440, 3,840 and 15,360 units and the effect of missing or doubling a radiometric offset. No data were ordered. How can a trial detect misses and misleading exclusions?
+
+### Loop 09 · 29 December
+
+[Audit the choices neither method suggested](../../Research/LandMonitoring/rounds/09.md). Test the union of both methods’ recommendations and sample the rest. Keep unknown outcomes explicit. Checked both cluster scenarios, unresolved bounds and the 40-check example. Clarified the fixed common footprint, planned work and labour accounting in earlier notes. Who would pay for verification and support?

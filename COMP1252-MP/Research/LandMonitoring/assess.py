@@ -217,6 +217,18 @@ def supply_limits():
     print("Monthly requests and units, NDVI with one, zero and two corrections", loads, values)
 
 
+def verification_limits():
+    """Loop 09. Approximate effective size for one proportion, not trial power."""
+    evaluated = 80 - 16
+    counts = [round(evaluated / (1 + 4 * rho)) for rho in (0.10, 0.20)]
+    upper = 1 - 0.05 ** (1 / 40)
+    rates = [100 * 45 / evaluated, 100 * 45 / 80, 100 * (45 + 16) / 80]
+    assert counts == [46, 36] and round(upper * 100, 1) == 7.2
+    assert rates == [70.3125, 56.25, 76.25]
+    assert 2 - 4 * 0.5 == 0
+    print("Effective size, upper prevalence and usefulness percentages", counts, round(upper, 4), rates)
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -230,3 +242,4 @@ if __name__ == "__main__":
     residual_change()
     survey_budget()
     supply_limits()
+    verification_limits()

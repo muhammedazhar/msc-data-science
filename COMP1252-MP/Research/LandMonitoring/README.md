@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 08](rounds/08.md).** Start with Level-2A quality screening. Keep V2 behind a separately validated Level-1C reader. Reject over-budget work in advance. If both optical and radar feeds fail, keep the existing plan, label the gap and preserve survey denominators.
+**Latest decision · [Loop 09](rounds/09.md).** Fund verification of displaced and unflagged choices. Eight weeks can test whether the process works. Under the example assumptions even 40 independent quiet checks finding nothing would leave room for 7.2% actionable prevalence among non-candidates.
 
 ## What I would build
 

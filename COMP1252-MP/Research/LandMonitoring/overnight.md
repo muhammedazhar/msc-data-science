@@ -51,3 +51,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | 06 | 29 Dec 2026, 21:37 | Require spatially matched explanations and a separate whole-field check. | [Test and decision](rounds/06.md) · How should a public survey handle quiet and unknown ground? |
 | 07 | 29 Dec 2026, 21:38 | Prioritise unresolved reference work and measure the gain from sampling apparently quiet land. | [Test and decision](rounds/07.md) · Which service dependencies can create misleading gaps? |
 | 08 | 29 Dec 2026, 21:39 | Budget requests and processing separately. Late imagery can update history only. | [Test and decision](rounds/08.md) · How can a trial detect misses and misleading exclusions? |
+| 09 | 29 Dec 2026, 21:40 | Test the union of both methods’ recommendations and sample the rest. Keep unknown outcomes explicit. | [Test and decision](rounds/09.md) · Who would pay for verification and support? |
