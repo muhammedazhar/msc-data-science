@@ -6,7 +6,8 @@ logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
 The [field quality handoff](Docs/Handoffs/2026-12-29-field-quality.md)
-covers the automated satellite checks and their verification.
+covers the automated satellite checks and the completed [East Anglia benchmark](Research/LandMonitoring/quality/README.md).
+The desk comparison used AI. Human time and field outcomes remain unmeasured.
 The earlier [land monitoring research handoff](Docs/Handoffs/2026-12-29-land-monitoring-research.md)
 describes the four-region comparison, pilot proposal and remaining work.
 All [12 research loops](Research/LandMonitoring/overnight.md) are complete.

@@ -93,3 +93,6 @@
   Use a fresh output under `Datasets/LandMonitoring/` and the existing CPU
   guard. Keep local polygons, tiles, worksheets and generated reports out of
   Git. Separate fictional decisions, public probe checks and field truth.
+  Follow the [East Anglia benchmark](Research/LandMonitoring/quality/README.md)
+  for offline replays. Only `prepare.py --download` retrieves missing public
+  tiles. Retain the source digests and keep the manual readings fixed.

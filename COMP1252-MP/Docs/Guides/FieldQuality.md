@@ -12,6 +12,10 @@ python -B Solutions/field_round.py --demo --output Datasets/LandMonitoring/my-de
 
 Open `index.html` in that directory. Print it locally or review `checks.csv` for one row per case and `evidence.json` for pass histories and reasons. `metadata.json` records the input manifest digest for a local run, worker timing and resource limits. The report embeds local fonts. The whole directory is private and may include case labels. Never commit inputs or outputs. The [fictional rehearsal](../../Research/LandMonitoring/rehearsal/README.md) supplies the ordinary visit plan. The demo uses invented SCL grids and leaves public spending outside the visit planner.
 
+## Try the East Anglia benchmark
+
+The [benchmark and replay commands](../../Research/LandMonitoring/quality/README.md) use 32 pinned public masks from two fortnights. Review the dashboard and the individual deadlines separately. The benchmark compares existing AI decisions and a second desk reading. Field benefit and manual timing remain unmeasured.
+
 ## Run on local observations
 
 From `COMP1252-MP`, put a UTF-8 JSON manifest and the corresponding local TIFFs in a private folder. Use aliases and one authorised audience per report. Example command with a new destination follows.

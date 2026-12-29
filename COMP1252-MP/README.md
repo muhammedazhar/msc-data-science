@@ -6,7 +6,8 @@ with [CONTINUE.md](./CONTINUE.md) on `codex/curated-deforestation-pilot`.
 The [field quality tool](Docs/Guides/FieldQuality.md) checks local Sentinel-2 scene
 classifications for usable area, observation age, repeat passes and shadow.
 From `COMP1252-MP` try `python -B Solutions/field_round.py --demo --output Datasets/LandMonitoring/my-demo`
-with a new output path and open `index.html` there.
+with a new output path and open `index.html` there. The [East Anglia benchmark](Research/LandMonitoring/quality/README.md)
+compares the tool with the paper decisions and a separate reading of public SCL masks.
 
 The [land monitoring research](Research/LandMonitoring/README.md) compares
 four possible pilot regions and the needs of farmers, landowners and
