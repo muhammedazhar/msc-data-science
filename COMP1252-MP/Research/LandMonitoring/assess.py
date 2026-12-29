@@ -163,6 +163,27 @@ def visibility():
     print("Trimmed grids, annual pairs and empty windows", interiors, summaries[0]["low_pairs"], empty)
 
 
+def residual_change():
+    """Loop 06. A fictional comparison with equal blocks and the same initial NDVI."""
+    routine = (0.25, 0.25, 0.68, 0.68)
+    additional = (0.25, 0.25, 0.45, 0.68)
+    widespread = (0.40,) * 4
+    pairs = [(routine, routine), (additional, additional),
+             (widespread, widespread), (additional, routine)]
+    falls = [round(0.70 - sum(after) / 4, 4) for _, after in pairs]
+    assert falls == [0.235, 0.2925, 0.30, 0.235]
+
+    def remains(dates):
+        if any(day[3] is None for day in dates):
+            return None
+        return all(day[3] - day[2] >= 0.15 for day in dates)
+
+    assert [remains(pair) for pair in pairs] == [False, True, False, False]
+    assert remains((additional, (0.25, 0.25, 0.45, None))) is None
+    print("Mean NDVI falls on repeat, and additional false detections per extra mowing event",
+          falls, round((157 - 76) / 21, 2))
+
+
 if __name__ == "__main__":
     quality()
     shortlist()
@@ -173,3 +194,4 @@ if __name__ == "__main__":
     reply_budget()
     disclosure_cases()
     visibility()
+    residual_change()

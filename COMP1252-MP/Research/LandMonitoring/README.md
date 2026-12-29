@@ -2,7 +2,7 @@
 
 **Decision brief · 29 December 2026** · [Twelve-loop research log](overnight.md) · [Interactive decision exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 05](rounds/05.md).** Screen each comparison for a shared clear patch and reference, receipt before planning and stable location. Keep unobservable fields in the denominator. Use human checks for narrow or persistently obscured plots.
+**Latest decision · [Loop 06](rounds/06.md).** Suppress only the part of a change matching the reported work and date. Ask an adviser to compare any remaining persistent patch with a similar area. Check broad declines separately when the reference falls too.
 
 ## What I would build
 

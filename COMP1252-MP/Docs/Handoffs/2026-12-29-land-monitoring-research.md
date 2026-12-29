@@ -80,3 +80,7 @@ real discretion to redirect time.
 ### Loop 05 · 29 December
 
 [Test a patch at the decision deadline](../../Research/LandMonitoring/rounds/05.md). Replace annual eligibility with a common patch, a comparable reference and a decision deadline. The offline test checks a 46-cell strip, two mirrored calendars and empty-window lower bounds in the existing summaries. How much visible change can ordinary work explain?
+
+### Loop 06 · 29 December
+
+[Test the remainder after known work](../../Research/LandMonitoring/rounds/06.md). Require spatially matched explanations and a separate whole-field check. The synthetic test reproduced four average declines, one persistent additional patch and an abstention for missing reference. How should a public survey handle quiet and unknown ground?

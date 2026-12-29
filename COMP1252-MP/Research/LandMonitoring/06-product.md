@@ -10,7 +10,7 @@ Fictional example. A farmer and adviser agree which whole fields to cover, when 
 
 | Question | What the person sees | Decision and visible consequence |
 | --- | --- | --- |
-| Farmer, South Field | “Green cover fell across the west block after 3 June. It was still lower on 16 June. Was work planned here?” | Choose expected work, unexpected, wrong boundary, unsure or prefer not to say. Expected work closes the question privately. A materially different extent or later failure to recover can reopen it. |
+| Farmer, South Field | “Green cover fell across the west block after 3 June. It was still lower on 16 June. Was work planned here?” | Choose expected work, unexpected, wrong boundary, unsure or prefer not to say. Expected work can close the matching area and dates privately. A materially different extent or later failure to recover can reopen it. |
 | Adviser, Brook Field | “Two views show a patch smaller than the field but larger than the normal edge error. The usual seasonal pattern does not explain it. No operation was reported.” | Ask the operator first. If unexplained, propose a comparison of the patch and an unaffected part on the next authorised round. No fertiliser, pesticide or disease diagnosis. |
 | Steward, Alder Wood | “The opening is visible again. The earlier land cover is uncertain. The operator shared an inspection request only.” | Review the permitted history or request an independent check. Never infer ownership, intent, legality or a loss of forest from the patch. |
 | Analyst, catchment programme | “The extra advice budget threshold lies inside the uncertainty interval. A large part of uncertainty comes from apparently quiet land.” | Commission extra independent reference checks. Do not publish a list of suspected holdings. |

@@ -48,3 +48,4 @@ Count consecutive numbered rows here. Each must link to a verified note.
 | 03 | 29 Dec 2026, 21:35 | Limit requests to one optional weekly contact and treat silence as unknown. | [Test and decision](rounds/03.md) · How should a contested tenant reply affect access? |
 | 04 | 29 Dec 2026, 21:35 | Separate accounts by purpose and version. Withdraw stale copies without leaking the replacement. | [Test and decision](rounds/04.md) · Which agreed parcels can actually be observed? |
 | 05 | 29 Dec 2026, 21:36 | Replace annual eligibility with a common patch, a comparable reference and a decision deadline. | [Test and decision](rounds/05.md) · How much visible change can ordinary work explain? |
+| 06 | 29 Dec 2026, 21:37 | Require spatially matched explanations and a separate whole-field check. | [Test and decision](rounds/06.md) · How should a public survey handle quiet and unknown ground? |
