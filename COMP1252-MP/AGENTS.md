@@ -94,5 +94,11 @@
   guard. Keep local polygons, tiles, worksheets and generated reports out of
   Git. Separate fictional decisions, public probe checks and field truth.
   Follow the [East Anglia benchmark](Research/LandMonitoring/quality/README.md)
-  for offline replays. Only `prepare.py --download` retrieves missing public
+  for offline replays. Its `prepare.py --download` retrieves missing public
   tiles. Retain the source digests and keep the manual readings fixed.
+- For [East Anglia acquisition](Docs/Guides/LandAcquisition.md) run
+  `Solutions/acquire_land.py` from this folder under its existing guard.
+  Use the fixed public masks and a new output for replay. Only `--download`
+  may contact providers. Keep locations, receipts, caches and reports local
+  under `Datasets/LandMonitoring/`. Preserve the benchmark roster, timings
+  and optical rules. Keep annual or undated evidence separate from decisions.

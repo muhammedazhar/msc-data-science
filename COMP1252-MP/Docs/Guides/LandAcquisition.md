@@ -1,0 +1,78 @@
+# East Anglia data acquisition
+
+Run from `COMP1252-MP` with the [project environment](EnvironmentSetup.md) active. This is a local research tool. It starts one guarded worker, uses no paid provider and sends no alerts. Use the public example first. Keep private boundaries, cached requests, reports and raw data out of Git.
+
+## Run the public benchmark
+
+On this checkout, the previous [field quality study](FieldQuality.md) supplied the 32 original classification masks. The additional sources were cached in `Datasets/LandMonitoring/acquisition-v1/cache`. Use a new output every time.
+
+```sh
+python -B Solutions/acquire_land.py --east-anglia \
+  --masks Datasets/LandMonitoring/east-anglia-v1/inputs \
+  --cache Datasets/LandMonitoring/acquisition-v1/cache \
+  --output Datasets/LandMonitoring/review-01
+```
+
+On a new checkout use the following command to acquire everything. The 32 classification files must match the original SHA-256 digests. Later public catalogues and archive versions can change. Use a new cache for a deliberately new snapshot. A stopped run can resume with the same cache and a fresh output. Existing entries are immutable.
+
+```sh
+python -B Solutions/acquire_land.py --east-anglia --download \
+  --cache Datasets/LandMonitoring/public-cache-01 \
+  --output Datasets/LandMonitoring/public-run-01
+```
+
+Remove `--download` for offline use. Specify `--sources radar optical` for a small run. Otherwise all eleven adapters run. The four optical quality checks always run. A partial selection has different coverage from the full experiment.
+
+## Discover a new observation window
+
+Run this artificial example from `COMP1252-MP`. It finds its own scenes using the public probe and does not use the frozen CSVs.
+
+```sh
+python -B Research/LandMonitoring/acquisition/experiment.py \
+  --example Datasets/LandMonitoring/ea1.json
+python -B Solutions/acquire_land.py --discover --start 2025-04-01 \
+  --input Datasets/LandMonitoring/ea1.json --sources optical \
+  --cache Datasets/LandMonitoring/acquisition-v1/cache --download \
+  --output Datasets/LandMonitoring/ea1-discovery-01
+```
+
+For another authorised area, use the generated example and the [field manifest format](FieldQuality.md#run-on-local-observations). Give each open case a `probe` of [longitude, latitude] inside that field, within the East Anglia search area. Use a representative point and a separate, comparable reference. Search results cover the point and may omit partial coverage elsewhere. The 2025 map layers stay fixed for other dates. Select suitable sources for the period.
+
+* Use a 1–14 day interval ending at the UTC `as_of` timestamp. With `--discover`, omit `scenes`. Earth Search returns candidates without a cloud cut. The adapter selects the local UTM zone, rejects duplicate revisions and fetches masks created by the deadline. Empty, ambiguous or truncated searches stop the run.
+* Alternatively omit `--discover` and supply local `scenes` with honest receipt times. For the optional spectral measurements use the matching Earth Search item ID as each classification filename, followed by `.tif`. A renamed or unrelated classification could break this association. The fixed public replay additionally verifies every mask against the archived hash.
+* The spectral option expects two complete, fixed 3 × 3 interior blocks on the 20 m grid. Use 60 × 60 m squares aligned to that grid. Each must cover 36 corresponding 10 m centres. Keep arbitrary larger regions for the original quality application until a valid subset has been chosen.
+* Downloading sends search points or nearby grid coordinates to the selected public services and identifies the requested scenes and byte windows. The entire polygon and local labels stay local. Obtain permission for locations first. Store caches separately for different audiences. Use `--input` without `--download` for cached or local work.
+
+## Read the output
+
+Open `index.html` in the fresh output folder. Compare `original` with `assisted` in `decisions.csv`. The local copy includes the exact times, catalogue references and sample values in the JSON files. Review `errors.json`, `metadata.json` and `summary.json` before comparing totals. A required mask failure, conflicting file versions, corrupt cached data or failed resource guard stops publication. An unavailable optional source produces an incomplete report and exit status 2. Do not score a partial replay as complete.
+
+| Source option | Data acquired | Use |
+| --- | --- | --- |
+| `optical` | [Sentinel-2 Level-2A](https://registry.opendata.aws/sentinel-2-l2a-cogs/) B04 and B08 windows on eligible dates | Median per-pixel difference vegetation index (B08 minus B04) / 10,000 in each block. A common additive correction cancels. This avoids [offset ambiguity](https://github.com/Element84/earth-search/issues/71) in a normalised ratio. |
+| `radar` | [Sentinel-1 RTC](https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc) C-band VV and VH gamma naught | Matched pass pairs. Median positive intensity converted to decibels, on the native 10 m sampling grid. |
+| `rainfall`, `river` | [Environment Agency Hydrology](https://environment.data.gov.uk/hydrology/doc/reference) | Nearest supported gauge within 15 km. Good complete 09:00-stamped rain totals and good river days with 96 quarter-hour readings. Gauge water levels use local datums. |
+| `landsat`, `hls` | [USGS Collection 2](https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr) and [NASA HLS](https://hls.gsfc.nasa.gov/data-products/) item metadata | Search coverage only. HLS shares parent missions. Never add the archive counts together as visits. |
+| `fields` | [Fields of the World, second edition](https://source.coop/ftw/global-data-2e), 2025 GeoParquet | A unique predicted outline at a point if available. It cannot establish ownership. |
+| `crops`, `ground` | [CROME](https://environment.data.gov.uk/dataset/04dc895b-e25d-485d-9b0c-d912a0259da8) and [RPA observations](https://environment.data.gov.uk/dataset/5ab8d86d-1e14-4630-9fd0-e1a459420409) for 2025 | A crop hexagon code and source probability in Norfolk, Suffolk, Cambridgeshire or Essex. Only aggregate observation counts in a 10 km square. |
+| `terrain`, `woodland` | [Environment Agency terrain model](https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc) and [National Forest Inventory](https://environment.data.gov.uk/dataset/bc768a0a-61ac-4e88-88e4-669629cd9b26) | One 1 m elevation sample from the 2022 composite and a count of 2025 woodland polygons covering the point. A zero count cannot rule out trees. |
+
+Only the first two options supply decision measurements. The [protocol](../../Research/LandMonitoring/acquisition/protocol.md) explains the gates. `compare` retains the original optical threshold. `review_radar` only offers an extra desk check when `review` was the previous action. It never clears a cloud flag or reallocates a visit. Preserve human checks, disputes and withdrawals. Times on historical files approximate availability. Actual first delivery, harvest dates and field truth remain unknown.
+
+## How to extend it
+
+The design applies [Hunt and Thomas's programming principles](https://books.pragprog.com/tips/) in a small working pipeline.
+
+* **DRY.** The field reader and benchmark scorer remain the source of truth for the existing checks. [One cache](../../Solutions/land_sources/cache.py) handles bounded requests, retries, atomic writes, versions, checksums and offline replay.
+* **Orthogonality.** Source adapters translate a provider into ordinary Python values. [Review rules](../../Solutions/land_sources/review.py) have no network or file access. Rendering reads decisions. Context adapters cannot change the action.
+* **Design by contract.** Reject wrong grids, malformed catalogues, unsupported revisions, incomplete ranges and impossible times. A missing reading remains unknown. Tests use small synthetic responses and a native tiled TIFF.
+* **Reversibility.** Keep inputs and receipts, choose sources at runtime and replay without redownloading. Use the single-box example to test a new adapter end to end before scaling.
+* **Add one source.** Register a point lookup in `CONTEXT` or a dated lookup in `PERIOD` in [pipeline.py](../../Solutions/land_sources/pipeline.py). Allowlist its public host, document units, rights and availability, and add offline contract tests. New evidence needs an explicit decision rule and independent comparison before it can affect the plan.
+
+One nice +10 CPU worker, one native thread, no GPU, 512 MiB RSS, 1.5 GiB system reserve and 300 seconds per run. At most 900 HTTP calls per invocation, 8 MiB per data response and a 512 MiB data budget. TIFF windows use sparse local files. FTW has a further 16 MiB per-point cap. Run sequentially. A large queue, automatic refresh and service-level guarantees are outside this pilot.
+
+## Credits and reuse
+
+Contains modified Copernicus Sentinel data 2025. [Sentinel terms](https://dataspace.copernicus.eu/terms-and-conditions). Sentinel-1 terrain correction by Catalyst via Microsoft Planetary Computer. Microsoft [confirmed anonymous access](https://github.com/microsoft/PlanetaryComputer/discussions/351). The transport obtains public temporary links in memory. Never print them or save them in receipts. Sentinel-1 RTC and Global Fields of the World, second edition (Taylor Geospatial and Fields of the World), use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Local outputs contain extracts and derived statistics. Landsat data courtesy of USGS. HLS metadata from NASA Earthdata.
+
+Contains Environment Agency data licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). © Environment Agency copyright and/or database right 2022. All rights reserved. © Rural Payments Agency copyright and/or database right 2024. All rights reserved. © Forestry Commission copyright. Contains Ordnance Survey data © Crown copyright and database right 2026. Recheck provider terms and attribution before distributing derived products.
