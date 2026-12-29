@@ -5,8 +5,11 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Start with the [morning radar handoff](Docs/Handoffs/2026-12-29-radar-delivery.md)
-and [timing results](Research/LandMonitoring/delivery/README.md). Two pairs
+Start with the [direct radar handoff](Docs/Handoffs/2026-12-29-direct-radar.md)
+and [processing guide](Docs/Guides/LandAcquisition.md#process-sentinel-1-locally).
+
+The previous [morning radar handoff](Docs/Handoffs/2026-12-29-radar-delivery.md)
+and [timing results](Research/LandMonitoring/delivery/README.md) describe the archive comparison. Two pairs
 added six potential radar reviews at 08:00 UK time. First usable receipt
 and field benefit still need prospective measurement.
 

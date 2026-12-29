@@ -3,6 +3,11 @@
 For continuation with Codex, Gemini Antigravity or another coding agent, start
 with [CONTINUE.md](./CONTINUE.md) on `codex/curated-deforestation-pilot`.
 
+Use [direct Sentinel-1 processing](Docs/Guides/LandAcquisition.md#process-sentinel-1-locally)
+to discover passes through Copernicus, read the required AWS pixels and
+calibrate and geocode them locally. Microsoft and CEDA provide fallback pairs.
+The acquisition command accepts `--direct-radar` and optionally `--morning`.
+
 The [08:00 East Anglia replay](Research/LandMonitoring/delivery/README.md)
 compares five free Sentinel-1 sources. With two radar archives, potential
 review coverage increased from 2 to 8 of 12 checks. Field outcomes remain

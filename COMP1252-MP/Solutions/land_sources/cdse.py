@@ -11,8 +11,11 @@ GRD = re.compile(r"S1[A-D]_IW_GRDH_1SDV_([0-9]{8}T[0-9]{6})_([0-9]{8}T[0-9]{6})_
 ENGLAND_BOX = "POLYGON((-5.8 50, 1.85 50, 1.85 55.9, -5.8 55.9, -5.8 50))"
 
 
-def _search(client, query, limit):
-    params = urlencode({"$filter": query, "$top": limit, "$count": "true"},
+def _search(client, query, limit, *, attributes=False):
+    options = {"$filter": query, "$top": limit, "$count": "true"}
+    if attributes:
+        options["$expand"] = "Attributes"
+    params = urlencode(options,
                        safe="$'()/:,", quote_via=quote)
     data = client.json(f"{PRODUCTS}?{params}")
     if (not isinstance(data, dict) or type(data.get("@odata.count")) is not int
@@ -20,6 +23,47 @@ def _search(client, query, limit):
             or len(data["value"]) != min(limit, data["@odata.count"])):
         raise ValueError("Incomplete CDSE response")
     return data
+
+
+def discover_grd(client, lon, lat, start, end):
+    """Return standard packages only. The COG variant can have a different ID."""
+    if not (-1 <= lon <= 2 and 51 <= lat <= 54 and 0 <= (end - start).days < 14):
+        raise ValueError("Expected a local East Anglia point and up to fourteen days")
+    query = ("Collection/Name eq 'SENTINEL-1' and contains(Name,'_IW_GRDH_1SDV_')"
+             f" and ContentDate/Start ge {start}T00:00:00Z"
+             f" and ContentDate/Start lt {end+timedelta(days=1)}T00:00:00Z"
+             f" and OData.CSC.Intersects(area=geography'SRID=4326;POINT({lon} {lat})')")
+    data = _search(client, query, 100, attributes=True)
+    if data.get("@odata.nextLink") or data["@odata.count"] != len(data["value"]):
+        raise ValueError("Incomplete Copernicus inventory")
+    scenes = {}
+    try:
+        for item in data["value"]:
+            name = item["Name"]
+            if name.endswith("_COG.SAFE"):
+                continue
+            product = name.removesuffix(".SAFE")
+            match = GRD.fullmatch(product)
+            if not match or product[:-5] in scenes:
+                raise ValueError("Invalid or ambiguous standard GRD product")
+            row = _record(item, product[:-4], match.groups())
+            attrs = {a["Name"]: a["Value"] for a in item["Attributes"]}
+            orbit = attrs["relativeOrbitNumber"]
+            direction = attrs["orbitDirection"].lower()
+            absolute = int(product.split("_")[6])
+            begin, finish = _time(row["start"]), _time(row["end"])
+            if (type(orbit) is not int or not 1 <= orbit <= 175 or attrs["orbitNumber"] != absolute
+                    or direction not in ("ascending", "descending") or not start <= begin.date() <= end
+                    or not row["published"]):
+                raise ValueError("Incomplete GRD orbit or publication metadata")
+            platform = "sentinel-1" + product[2].lower()
+            scenes[product[:-5]] = dict(id=product, platform=platform, orbit=orbit,
+                                        direction=direction, pass_id=f"{platform}-{absolute}",
+                                        sensed=_iso(begin + (finish - begin) / 2), end=row["end"],
+                                        published=row["published"])
+    except (KeyError, AttributeError, TypeError) as error:
+        raise ValueError("Incomplete GRD metadata") from error
+    return sorted(scenes.values(), key=lambda row: (row["sensed"], row["id"]))
 
 
 def rtc_count(client, start, end, *, worldwide=False):

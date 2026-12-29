@@ -59,6 +59,79 @@ Open `index.html` in the fresh output folder. Compare `original` with `assisted`
 
 Only the first two options supply decision measurements. The [protocol](../../Research/LandMonitoring/acquisition/protocol.md) explains the gates. `compare` retains the original optical threshold. `review_radar` only offers an extra desk check when `review` was the previous action. It never clears a cloud flag or reallocates a visit. Preserve human checks, disputes and withdrawals. Times on historical files approximate availability. Actual first delivery, harvest dates and field truth remain unknown.
 
+## Process Sentinel-1 locally
+
+Run from `COMP1252-MP` in the project environment. The original mode stays
+available for reproducing the earlier experiment. Use `--direct-radar` for
+the new route. The two commands below use only the retained local caches.
+They write fresh day-end and morning assessments.
+
+```sh
+base=Datasets/LandMonitoring
+trial="$base/grd-v1"
+python -B Solutions/acquire_land.py --east-anglia --direct-radar \
+  --sources optical radar --masks "$base/east-anglia-v1/inputs" \
+  --cache "$trial/cold-cache" --output "$trial/check-day"
+python -B Solutions/acquire_land.py --east-anglia --direct-radar --morning \
+  --sources optical radar --masks "$base/east-anglia-v1/inputs" \
+  --cache "$trial/cold-cache" --output "$trial/check-morning"
+```
+
+For a first collection use `--download`, a fresh cache and fresh output
+paths. Omit `--masks` to retrieve the pinned optical masks when necessary.
+Run sequentially. Use the same cache for both deadlines. An online run only
+fetches missing entries. Old entries remain fixed, including search responses.
+Use another cache for a new survey. The [single-field commands](#discover-a-new-observation-window)
+also accept `--direct-radar` when `radar` is included in the sources.
+
+* **Deadline.** The manifest's `as_of` stops sensing. With `--morning` we
+  re-evaluate at 08:00 Europe/London the following day and admit deliveries
+  from the original window. See `sensing_cutoff` and `review_time` in
+  `decisions.csv`. The paper comparison stays fixed at its original deadlines.
+* **Acquisition.** The [Copernicus catalogue](https://documentation.dataspace.copernicus.eu/APIs/OData.html)
+  provides the standard product ID, pass, direction and publication time.
+  The processor constructs [AWS GRD](https://registry.opendata.aws/sentinel-1/)
+  addresses without waiting for a second index. Both bands, their annotations,
+  calibration and noise tables must match. The client downloads small ranges
+  and XML files. It never needs an authenticated Copernicus bulk download.
+* **Terrain.** Use two interior squares of 60 m on the EPSG:32631 grid,
+  36 output centres each. Both must fit inside a single GLO-30 tile, including
+  neighbours used for interpolation. We add [EGM2008 undulation](https://github.com/OSGeo/PROJ-data/blob/master/us_nga/us_nga_README.txt)
+  to [Copernicus surface heights](https://registry.opendata.aws/copernicus-dem/).
+  The range-Doppler calculation uses the product orbit and ground-range
+  polynomials. All annotated tie points must agree within half a pixel per
+  axis. This checks internal geometry. Trees and buildings can affect heights.
+* **Calibration.** Follow the [Sentinel-1 product specification](https://sentiwiki.copernicus.eu/web/s1-documents)
+  and [thermal noise procedure](https://sentiwiki.copernicus.eu/__attachments/a_fa435fb98125453ff46e9c43aa9e8cf71209788b681b2179a0d13af49655d1b9/DI-MPC-TN-0392-Thermal%20Denoising%20of%20Products%20Generated%20by%20S1IPF-v2.4.pdf).
+  Square the digital number in floating point. Unless already corrected,
+  subtract the interpolated range noise multiplied by the azimuth noise.
+  Divide by the squared sigma nought calibration factor. Bilinearly
+  resample the signed linear power, then convert each block median to dB.
+  A non-positive output centre excludes the entire observation. Inspect
+  `nonpositive` in `measurements.json` for counts. The 10 m grid is sample
+  spacing. Geometric correction does not flatten radiometric slope effects.
+* **Fallbacks.** Only a complete pair can pass. The [selection code](../../Solutions/land_sources/radar_chain.py)
+  tries local sigma nought, then Microsoft and finally direct CEDA via
+  Earth Search. Compare only like-processed measurements. Gamma nought
+  products and local sigma nought can have different values. All routes
+  keep the same track, direction, spacecraft, recency and field checks.
+  A dated input alone cannot trigger a radar review.
+* **Audit.** A file version or publication time is a proxy for availability.
+  The direct estimate includes five minutes after the latest required input.
+  Read `radar_issues.json` for service failures, including recovered failures.
+  Unresolved source errors mark the acquisition incomplete. Corrupt caches
+  stop the run. A successfully measured noise exclusion is a quality result.
+  The local acquisition report shows timing within the chosen chain. The
+  matched comparison separately considers every route under added delays.
+
+Sentinel-1 data accessed on 29 December 2026 via AWS. Defra and JNCC (2020).
+Sentinel-1 analysis-ready data processed by JNCC and supplied under the Open
+Government Licence v3 via the [CEDA Archive](https://catalogue.ceda.ac.uk/uuid/05cea0662aa54aa2b7e2c5811e09431f/).
+NGA EGM2008 via PROJ. Produced using [Copernicus WorldDEM-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM)
+© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided
+under COPERNICUS by the European Union and ESA. All rights reserved.
+See [credits and reuse](#credits-and-reuse) for the optical and Microsoft inputs.
+
 ## Morning radar replay
 
 Read the [timing results](../../Research/LandMonitoring/delivery/README.md)

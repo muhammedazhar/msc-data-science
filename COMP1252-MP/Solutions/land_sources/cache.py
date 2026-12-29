@@ -17,6 +17,7 @@ from .radar import HOST
 LIMIT = 8 * 2**20
 HOSTS = {HOST, "planetarycomputer.microsoft.com", "sentinel-cogs.s3.us-west-2.amazonaws.com",
          "sentinel-s1-l1c.s3.eu-central-1.amazonaws.com", "catalogue.dataspace.copernicus.eu",
+         "copernicus-dem-30m.s3.eu-central-1.amazonaws.com", "cdn.proj.org",
          "dap.ceda.ac.uk", "api.stac.ceda.ac.uk",
          "landsatlook.usgs.gov", "cmr.earthdata.nasa.gov", "services2.arcgis.com",
          "environment.data.gov.uk", "earth-search.aws.element84.com", "data.source.coop"}

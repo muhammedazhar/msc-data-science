@@ -16,8 +16,10 @@ SOURCES = ("radar", "optical", *CONTEXT)
 
 
 class Acquisition:
-    def __init__(self, client, sources):
+    def __init__(self, client, sources, *, direct_radar=False):
         self.client, self.sources = client, sources
+        self.direct_radar = direct_radar
+        self.radar_issues = []
         self.errors = []
         self.context = {}
         self.candidates = {}
@@ -28,7 +30,8 @@ class Acquisition:
             return function(*args)
         except (OSError, ValueError) as error:
             message = str(error)[:160]
-            self.errors.append(dict(source=source, key=key, error=message))
+            issues = self.radar_issues if self.direct_radar and source in ("grd", "rtc", "uk_direct") else self.errors
+            issues.append(dict(source=source, key=key, error=message))
             print(source, key, message, flush=True)
             return None
 
@@ -42,7 +45,7 @@ class Acquisition:
             results.append(self.samples[key])
         return results
 
-    def assess(self, case, evaluated, start, end, deadline):
+    def assess(self, case, evaluated, start, end, deadline, *, cutoff=None):
         key = f"{case['id']}/{start}/{end}"
         print(key, deadline.date(), flush=True)
         radar_data, optical_data = [], []
@@ -56,7 +59,8 @@ class Acquisition:
                 if ref not in self.context:
                     args = (*point, start, end) if daily else point
                     self.context[ref] = self.attempt(name, ref, source, *args)
-            if "radar" in self.sources and evaluated["quality"] and evaluated["quality"]["shape_ok"]:
+            radar_ok = "radar" in self.sources and evaluated["quality"] and evaluated["quality"]["shape_ok"]
+            if radar_ok and not self.direct_radar:
                 if key not in self.candidates:
                     self.candidates[key] = self.attempt("radar", key, radar, *point, start, end)
                 pairs = radar_pairs(self.candidates[key] or [], start, deadline)
@@ -66,5 +70,10 @@ class Acquisition:
                 scenes = self.attempt("optical", key, optical.scenes, case["scenes"],
                                       evaluated["quality"], deadline)
                 optical_data = self.observations("optical", case, scenes or [])
+            if radar_ok and self.direct_radar:
+                from .radar_chain import assess
+                result = assess(self, case, evaluated, optical_data, start, end, deadline, cutoff or deadline)
+                return dict(box=case["id"], deadline=deadline.date().isoformat(), **result)
         return dict(box=case["id"], deadline=deadline.date().isoformat(),
+                    **({"radar_source": None} if self.direct_radar else {}),
                     **review(evaluated, radar_data, optical_data, start, deadline))

@@ -109,3 +109,9 @@
   receipts fixed. Use new outputs and a fresh cache for new measurements.
   Keep publication, file version, actual retrieval and field outcome separate.
   Never mix processing chains in a pair or count a catalogue match as a review.
+- For [direct radar processing](Docs/Guides/LandAcquisition.md#process-sentinel-1-locally)
+  use `Solutions/acquire_land.py --direct-radar` with the existing guard.
+  Use `--morning` for next-day review only. Preserve the sensing cut-off,
+  36 centres per block, whole-observation noise exclusions and five-minute
+  processing assumption. Keep sigma nought and gamma nought separate.
+  Keep `Datasets/LandMonitoring/grd-v1/` and all new caches and reports local.

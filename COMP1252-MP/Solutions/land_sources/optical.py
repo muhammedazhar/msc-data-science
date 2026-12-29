@@ -37,7 +37,7 @@ def scenes(rows, quality, deadline):
     return selected
 
 
-def discover(client, probe, start, deadline, folder):
+def discover(client, probe, start, deadline, folder, *, receive_until=None):
     """Fetch native masks for one point on its own UTM grid, without a cloud filter."""
     from field_quality import utc
 
@@ -73,7 +73,7 @@ def discover(client, probe, start, deadline, folder):
             raise ValueError("Multiple revisions for one pass and tile")
         seen.add(tile)
         path = folder / name
-        if utc(created) <= utc(deadline) and not path.exists():
+        if utc(created) <= (receive_until or utc(deadline)) and not path.exists():
             path.write_bytes(client.get(asset))
         files.append(dict(path=name, pass_id=key, sensed=sensed, received=created))
     if not files:
