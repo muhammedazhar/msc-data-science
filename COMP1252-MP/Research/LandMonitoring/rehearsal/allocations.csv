@@ -1,0 +1,10 @@
+reader,stage,F1,F2,F3,F4,L1,L2,L3,L4,P1,P2,P3,P4
+A,initial,V1,D,D,V2,V2,H,V1,D,D,D,D,S
+A,ordinary,D,V2,D,V1,V2,H,V1,W,D,D,H,S
+A,sheet,D,D,V2,V1,V2,H,V1,W,D,D,H,S
+B,initial,V1,D,D,V2,V2,H,V1,D,D,D,D,S
+B,ordinary,D,V2,D,V1,V2,H,V1,W,D,D,H,S
+B,sheet,D,H,V2,V1,V2,H,V1,W,D,D,H,S
+C,initial,V1,D,D,V2,V2,H,V1,D,D,D,D,S
+C,ordinary,D,V2,D,V1,V2,H,V1,W,D,D,H,S
+C,manual,D,H,V2,V1,V2,H,V1,W,D,D,H,S

@@ -1,6 +1,8 @@
 # Land monitoring product research
 
-All twelve loops are complete. Start with the [final decision](../../Research/LandMonitoring/decision.md)
+The [East Anglia rehearsal results](../../Research/LandMonitoring/rehearsal/README.md)
+follow the twelve completed loops. For the original proposal see the
+[final decision](../../Research/LandMonitoring/decision.md)
 and [printable rehearsal](../../Research/LandMonitoring/field-card.md).
 The [research index](../../Research/LandMonitoring/README.md) links the full dossier.
 Preserve the [Cloud Review handoff](2026-12-28-cloud-agreement.md) and all
@@ -109,4 +111,28 @@ real discretion to redirect time.
 
 ### Loop 12 · 29 December
 
-[Recheck before changing the visit](../../Research/LandMonitoring/rounds/12.md). Complete the test by verifying a printed comparison at the point of use. If it is stale or the check cannot fit, stay with the ordinary authorised round. The offline rehearsal returned one comparison, four unknowns, three usual plans, two holds and two withdrawals. The revised 72-check budget reproduced £6,030 and £10,782. Offline checks and all 474 guarded project tests passed. The next proposed step is a fictional paper rehearsal. No launch or field work was authorised.
+[Recheck before changing the visit](../../Research/LandMonitoring/rounds/12.md). Complete the test by verifying a printed comparison at the point of use. If it is stale or the check cannot fit, stay with the ordinary authorised round. The offline rehearsal returned one comparison, four unknowns, three usual plans, two holds and two withdrawals. The revised 72-check budget reproduced £6,030 and £10,782. Offline checks and all 474 guarded project tests passed. The proposed next step was a fictional paper rehearsal. No launch or field work was authorised.
+
+## East Anglia paper rehearsal · 29 December
+
+The [comparison](../../Research/LandMonitoring/rehearsal/README.md) used the
+12 fictional dilemmas from the [facilitator guide](../../Research/LandMonitoring/09-rehearsal.md).
+This is a follow-up to the product research. The twelve-loop sequence is closed.
+Three AI sessions recorded initial and ordinary plans. Two then used a simulated
+quality sheet and one received identical facts through a simulated manual review.
+All switched the second farm check from F2 to F3. Both landowner choices and
+P4 stayed fixed. Do not count the F1 harvest report as satellite value. Keep
+F2 explicitly unassessed. No local imagery, field truth or timings were collected.
+
+From `COMP1252-MP` with the project environment active, run
+`nice -n 10 python -B Research/LandMonitoring/rehearsal/check.py` to recount
+the recorded choices. It verifies allocations and the illustrative time constraint.
+The recount, both existing offline research checks, local Markdown links and
+all 474 guarded project tests passed. Offline Chrome exercised 38 prototype
+combinations and resets. No changes were made to the source dilemmas,
+printable form, prototype, study data or models.
+
+Proposed next work is a timed, counterbalanced test of the existing tool and
+prefilled quality facts with advisers and unseen examples, subject to approval.
+Record independent outcomes for both the chosen check and the displaced check.
+Keep private records out of this repository.

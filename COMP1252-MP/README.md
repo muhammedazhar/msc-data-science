@@ -5,8 +5,9 @@ with [CONTINUE.md](./CONTINUE.md) on `codex/curated-deforestation-pilot`.
 
 The [land monitoring research](Research/LandMonitoring/README.md) compares
 four possible pilot regions and the needs of farmers, landowners and
-lawmakers. Read the [final recommendation](Research/LandMonitoring/decision.md)
-and try the [fictional decision exercise](Research/LandMonitoring/field-round.html)
+lawmakers. Read the [East Anglia rehearsal results](Research/LandMonitoring/rehearsal/README.md),
+see the [product recommendation](Research/LandMonitoring/decision.md) or
+try the [fictional decision exercise](Research/LandMonitoring/field-round.html)
 in a local browser. The proposed service remains at the discovery stage.
 
 The [project results report](./Docs/ProjectResults.md) summarises training fit,

@@ -2,7 +2,9 @@
 
 **[Read the final recommendation](decision.md)** · [Print the field sheet](field-card.md) · [12 verified loops](overnight.md) · [Interactive exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
-**Latest decision · [Loop 12](rounds/12.md).** All 12 loops are complete. Rehearse one optional field check in East Anglia, using a dated comparison that can be withdrawn. Keep the ordinary route if it cannot be revalidated. Hold commercial release and new model work until an independent trial shows the improvement justifies the cost.
+**[East Anglia paper rehearsal · results](rehearsal/README.md)** · The extra evidence moved one inspection from a narrow strip to a cloud-obscured low spot. Manual review of the same information produced identical allocations. No field outcome was observed. Try the four quality checks in the existing workflow before building a separate service.
+
+**Decision at the end of [loop 12](rounds/12.md).** All 12 loops are complete. Rehearse one optional field check in East Anglia, using a dated comparison that can be withdrawn. Keep the ordinary route if it cannot be revalidated. Hold commercial release and new model work until an independent trial shows the improvement justifies the cost.
 
 ## What I would build
 
