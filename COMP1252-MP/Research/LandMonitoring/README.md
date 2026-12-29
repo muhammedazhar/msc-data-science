@@ -1,5 +1,7 @@
 # Satellite land monitoring · product research
 
+**[Direct Sentinel-1 processing and benchmark](grd/README.md)** · Day-end coverage rose from 2 to 7 of 12. Next morning stayed at 8 of 12, including one Microsoft fallback. Two hours of added radar delay left 8 supported reviews against 5 previously.
+
 **[Morning radar results and delivery measurements](delivery/README.md)** · At 08:00 UK time, Microsoft and the direct UK archive together supported six extra radar reviews across two passes with suitable references. Historical file times give an estimate. The proposed field trial needs actual receipts.
 
 **[Free data acquisition and replay](acquisition/README.md)** · [Run the pipeline](../../Docs/Guides/LandAcquisition.md). Two of twelve comparisons were supported on time. Radar pairs for six other assessments missed the archive cut-offs.

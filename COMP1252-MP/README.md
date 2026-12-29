@@ -7,6 +7,8 @@ Use [direct Sentinel-1 processing](Docs/Guides/LandAcquisition.md#process-sentin
 to discover passes through Copernicus, read the required AWS pixels and
 calibrate and geocode them locally. Microsoft and CEDA provide fallback pairs.
 The acquisition command accepts `--direct-radar` and optionally `--morning`.
+The [matched benchmark](Research/LandMonitoring/grd/README.md) gained five
+day-end reviews. Morning coverage held at eight of twelve.
 
 The [08:00 East Anglia replay](Research/LandMonitoring/delivery/README.md)
 compares five free Sentinel-1 sources. With two radar archives, potential

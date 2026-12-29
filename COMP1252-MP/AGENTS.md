@@ -115,3 +115,5 @@
   36 centres per block, whole-observation noise exclusions and five-minute
   processing assumption. Keep sigma nought and gamma nought separate.
   Keep `Datasets/LandMonitoring/grd-v1/` and all new caches and reports local.
+  Run the [matched comparison](Research/LandMonitoring/grd/README.md#replay-and-verification)
+  offline with both verified operational runs and the original snapshots.

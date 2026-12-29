@@ -30,3 +30,22 @@ selection. Their counterparts `day02` and `morning02` used the independent
 isolated `outage` fixture, only Earth Search and CEDA requests were available.
 `fallback02` logged both missing primary sources and recovered three July
 reviews. No earlier cache was changed. The matched report follows separately.
+
+## Matched comparison checkpoint
+
+[Results and commands](../../Research/LandMonitoring/grd/README.md) cover
+the direct processor at `e5db11b` and the earlier protocol at `ad8a3d8`.
+Keep `grd-v1/verified/index.html`, the CSV and evidence locally. Day-end
+coverage rose from 2 to 7 of 12. At 08:00 both methods gave 8. With two
+hours of extra radar delay the respective morning counts were 5 and 8.
+EA2 needed Microsoft in April. Real benefits and arrival times still
+require prospective field work.
+
+The independent receipt recount agreed at both deadlines with zero, two
+and 24 hours of additional delay. The archived acquisition and delivery
+replays in `legacy01` and `prior01` matched all files except run metadata.
+`review02` and `repeat03` matched the new verified report except metadata.
+The checker rejected altered sample values, a late calibration receipt
+and a changed operational decision in disposable copies. Offline Chrome
+loaded all three dashboards, fonts and local links at widths of 320, 390,
+810 and 1190 pixels without overflow. No live monitoring was scheduled.

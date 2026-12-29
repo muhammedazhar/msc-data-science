@@ -7,6 +7,8 @@ point works for Codex, Gemini Antigravity or another agent without chat history.
 
 Start with the [direct radar handoff](Docs/Handoffs/2026-12-29-direct-radar.md)
 and [processing guide](Docs/Guides/LandAcquisition.md#process-sentinel-1-locally).
+The [direct comparison](Research/LandMonitoring/grd/README.md) reached 7/12
+at day-end and 8/12 next morning. Actual field outcomes remain unknown.
 
 The previous [morning radar handoff](Docs/Handoffs/2026-12-29-radar-delivery.md)
 and [timing results](Research/LandMonitoring/delivery/README.md) describe the archive comparison. Two pairs
