@@ -6,8 +6,9 @@ logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
 Start with the [East Anglia acquisition handoff](Docs/Handoffs/2026-12-29-land-acquisition.md)
-and [replay guide](Docs/Guides/LandAcquisition.md). The public retrieval and
-local replay are separate from the frozen MSc evaluation.
+and [replay guide](Docs/Guides/LandAcquisition.md). The [verified comparison](Research/LandMonitoring/acquisition/README.md)
+found two timely opportunities out of twelve, unchanged with radar.
+The public retrieval and local replay are separate from the frozen MSc evaluation.
 
 The [field quality handoff](Docs/Handoffs/2026-12-29-field-quality.md)
 covers the automated satellite checks and the completed [East Anglia benchmark](Research/LandMonitoring/quality/README.md).

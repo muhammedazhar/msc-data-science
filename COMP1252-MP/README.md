@@ -7,6 +7,8 @@ The [East Anglia data pipeline](Docs/Guides/LandAcquisition.md) acquires
 free imagery and local context, records provenance and replays the
 original decision deadlines offline. Run `python -B Solutions/acquire_land.py --help`
 from `COMP1252-MP` for options. New downloads require `--download`.
+Read the [comparison and verification](Research/LandMonitoring/acquisition/README.md)
+for the difference between archived and timely evidence.
 
 The [field quality tool](Docs/Guides/FieldQuality.md) checks local Sentinel-2 scene
 classifications for usable area, observation age, repeat passes and shadow.

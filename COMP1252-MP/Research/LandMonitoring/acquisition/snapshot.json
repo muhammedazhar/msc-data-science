@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "assessments": 12,
+    "decisions_changed": 0,
+    "optical_measured": 2,
+    "radar_late_only": 6,
+    "radar_on_time": 0
+  },
+  "sha256": {
+    "baseline": "7e1a759f9583e929f57eb67756aa56f226d0a1d2b5b36b53e9578c390a954a58",
+    "context": "912b156d3742bf21dbda4752450efd1ce1854fb886f4868a717b9de045d0571b",
+    "decisions": "d791decdeb90157e6ca8bd4ff75783299a263d2858ee00ce0a724d3515f5f133",
+    "inventory": "7c8f9d222efc23e6c9b7d5b8a4e5d6160dad06b77378e95ba75d0abdb70c591a",
+    "masks": "1330a090bd02346740f56e56ec632057e84d8e67f737d84c22802edf56019de9",
+    "measurements": "8ff5d014ff15886f12e79bfa0b59bfaf9f1dca59ccb90a6a51afd48e4c8c5aaa",
+    "summary": "d095942f2c0d06b47c23e7b9dde42f2b56f781b605652095d7cf9e6acbad310e"
+  }
+}

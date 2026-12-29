@@ -1,5 +1,7 @@
 # Satellite land monitoring · product research
 
+**[Free data acquisition and replay](acquisition/README.md)** · [Run the pipeline](../../Docs/Guides/LandAcquisition.md). Two of twelve comparisons were supported on time. Radar pairs for six other assessments missed the archive cut-offs.
+
 **[Read the final recommendation](decision.md)** · [Print the field sheet](field-card.md) · [12 verified loops](overnight.md) · [Interactive exercise](field-round.html) · [45-minute rehearsal](09-rehearsal.md)
 
 **[Automated field checks · benchmark](quality/README.md)** · [Run the tool](../../Docs/Guides/FieldQuality.md). It reproduced four recorded slot decisions. Two of twelve public box assessments supported a current comparison. Human effort remains unmeasured.

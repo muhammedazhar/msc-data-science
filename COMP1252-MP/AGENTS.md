@@ -102,3 +102,4 @@
   may contact providers. Keep locations, receipts, caches and reports local
   under `Datasets/LandMonitoring/`. Preserve the benchmark roster, timings
   and optical rules. Keep annual or undated evidence separate from decisions.
+  Verify complete replays with [the offline check](Research/LandMonitoring/acquisition/README.md#verification).

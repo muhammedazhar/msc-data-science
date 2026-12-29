@@ -20,4 +20,22 @@ Mac temporary path alias. Both were corrected and the stored ranges reused.
 The one-box discovery run independently retrieved four masks and all four
 digests matched the April inventory. Offline Chrome loaded the local fonts,
 tables and links in the two reports at 320, 390, 810 and 1,190 px widths.
-The next checkpoint records the full comparison and verifies the snapshot.
+The comparison checkpoint below records the full replay and snapshot.
+
+## Comparison checkpoint
+
+[Results and verification](../../Research/LandMonitoring/acquisition/README.md)
+cover all twelve deadlines and public test boxes combined. The same two
+assessments supported comparison. Radar missed the cut-off in six further
+assessments using archive timestamps. No new visit or field truth claims.
+
+Preserve `Datasets/LandMonitoring/acquisition-v1/` locally. It contains
+`baseline/`, `cache/`, the final `verified/index.html`, a matching
+`report01/` replay and the one-point `new04/` discovery. Older partial
+checks and the deliberately missing-source test remain separate. Run
+`python -B Research/LandMonitoring/acquisition/check.py Datasets/LandMonitoring/acquisition-v1/verified`
+from `COMP1252-MP`. The checker also rejected four altered copies involving
+receipt time, duplicate field, late availability and missing source.
+All eleven outputs apart from the variable run metadata repeated exactly.
+The next research question is actual first retrieval time, followed by
+independent, consented field outcomes. No recurring job was started.
